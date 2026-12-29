@@ -1,0 +1,33 @@
+[
+  {
+    "events": [
+      {
+        "event": "阿里正式发布AI音乐模型HappyShrimp 1.0(快乐虾米)，一句话即可完成从作词、作曲、编曲到演唱的全流程歌曲生成，已与太合音乐集团达成合作，面向短视频创作者和独立音乐人",
+        "event_time": "2026-08-17 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI音乐生成工具直接打开个人变现窗口：短视频BGM定制(50-200元/首)、品牌/店铺主题曲代做(500-2000元/首)、节日/婚礼定制歌曲(99-299元/首)。阿里+太合音乐背书意味着版权合规性有保障，此前Suno等海外工具在国内变现存在版权灰色地带。一人公司用此工具可快速切入AI音乐服务赛道，与AI视频/AI漫剧形成上下游协同。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.pingwest.com/a/316494",
+      "https://m.voc.com.cn/xhn/news/202608/33513440.html",
+      "https://www.aimusicpreneur.com/ai-tools-news/alibaba-happyshrimp-ai-song-generator-launch/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "字节跳动豆包8月18日正式上线'虚拟桌面'功能，AI Agent可在隔离虚拟环境中直接操作Windows电脑，无需API/插件/MCP，通过GUI识别模拟真人完成跨应用自动化操作",
+        "event_time": "2026-08-18 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "豆包虚拟桌面标志着AI Agent从'建议'进化到'替你干活'。个人可直接售卖'AI自动化办公'服务：简历批量录入(5-10元/份)、电商数据批量上架(50-200元/批)、财务数据导入(100-500元/次)。此前类似服务需要Python+RPA技术门槛，现在零技术门槛即可通过豆包GUI自动化交付。与'数字蓝领'服务模式高度契合，闲鱼/小红书可直接挂单。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://ai.zol.com.cn/1234/12345242.html",
+      "https://m.sohu.com/a/1064357723_122648095/"
+    ]
+  }
+]

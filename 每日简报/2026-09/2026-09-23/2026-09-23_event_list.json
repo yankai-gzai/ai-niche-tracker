@@ -1,0 +1,76 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI美东时间9月22日正式发布GPT-6 Sol和GPT-6 Luna两款新模型，承接中阶与轻量任务，即日在ChatGPT Work、Codex和API上线；API价格较GPT-5.6促销定价直接下调50%——Sol为每百万token输入2美元/输出10美元，Luna为输入0.10美元/输出0.50美元，官方称靠缓存和推理效率提升让利",
+        "event_time": "2026-09-23 01:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "旗舰能力下沉到中阶/轻量模型且API砍价一半，直接降低一人公司做AI产品和Agent的单位成本，属于大厂模型迭代带来的新机会窗口，可围绕更便宜的Sol/Luna重做高调用量的垂直小工具和套壳服务",
+    "source_type": "official",
+    "support_urls": [
+      "https://community.openai.com/t/announcing-gpt-6-sol-and-gpt-6-luna/1399925",
+      "https://tech.ifeng.com/c/8we4qKtiuu1",
+      "https://www.unite.ai/openai-introduces-gpt-6-sol-and-luna-with-50-lower-api-prices/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "MiniMax将编程工具MiniMax Code CLI v0.4.12以MIT协议向全球开源：覆盖终端TUI、无头CLI和ACP组件，一行命令安装，在Frontier Harness Eval取得76.7%任务通过率，可自由使用修改分发（桌面版另行分发）",
+        "event_time": "2026-09-21 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "MIT开源的编码Agent CLI给小团队提供了可自托管、可二次封装的编程Agent底座，可直接拿来做垂直编码工具、私有化部署服务或开发者工作流产品，属于开源项目带来的落地变现机会",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://technode.com/2026/09/21/minimax-open-sources-minimax-code-terminal-coding-agent/",
+      "https://36kr.com/p/3993831882291969"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "创业公司代码跳动面向商协会等社会组织推出AI组织中台，用多个Agent承接活动管理、会员续费、商机撮合等运营，获汉循基金种子轮并启动天使轮；设计三层收入结构：AI中台多版本年费订阅（毛利率55%-75%）+会员与商城提点增值服务+上下游分成/广告/金融导流生态收入，计划2026年签约100家组织",
+        "event_time": "2026-09-22 09:57",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "87.9万家社会组织靠微信群和表格运转是明确的空白市场，案例给出了可复制的产品形态、收费结构和签约目标，小团队可从本地商协会切同样的Agent代运营+年费订阅模式，符合有真实客户和变现路径的小众赛道标准",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3982948172495876"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "新华日报9月23日报道全国首个OPC创业加速社区鸿鹄汇落地杭州：59支团队参加全国首场以销售额定胜负的销售型编程马拉松，三天内有单人卖出1.8万元、团队卖出2万多元，参赛产品包括9.9元一次的恋爱分析师、陪写作业的父母分身、宠物心跳检测仪等，付费用户是唯一裁判",
+        "event_time": "2026-09-23 07:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "用真实销售额验证一人公司AI产品的打法，给出具体产品和三天变现数据，对用户判断什么AI小产品真有人买单、以及参加/复制销售型加速社区直接获客有参考价值，属于AI创业真实案例和变现数据",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.xhby.net/content/s6ab30ff9e4b04ba60ca5211c.html",
+      "http://jsnews.jschina.com.cn/jsyw/202609/t20260923_s6ab310eee4b0f22f853cee9b.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "噜咔博士9月22日云栖大会期间发布面向3-18岁儿童青少年的AI Agent平台与终端品牌CapaLeap卡灵，以灵感创造（Vibe Creating）为核心理念，由CapaStudio等组件构成，把儿童创造场景做成AI Agent平台加硬件终端",
+        "event_time": "2026-09-22 17:07",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "儿童青少年AI创造工具是家长付费意愿强的小众方向，新品牌首发说明窗口期刚开始，小团队可在其平台生态外做轻量的儿童AI创作课、模板内容或垂直陪练产品，属于AI新工具发布带来的细分变现机会",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3994354392267529"
+    ]
+  }
+]

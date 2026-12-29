@@ -1,0 +1,42 @@
+{
+  "schema": "topic_tracking.contract.v2",
+  "setup_token": "setup_b31449c8",
+  "topic": "AI小众赛道",
+  "tracking_dir": "/Coze/Drive/大黄/所有对话/主对话/热点资讯追踪/AI小众赛道",
+  "created_at": "2026-08-13T09:31:24.882993",
+  "updated_at": "2026-08-23T08:36:50.051984",
+  "topic_analysis": {
+    "definition": "每天追踪AI领域最新动态，筛选出一人公司或小团队可落地、有明确变现路径的小众赛道，给出分析和具体落地方案",
+    "in_scope": [
+      "AI新工具/新产品发布且有变现机会",
+      "GitHub Trending中AI/ML相关新项目",
+      "ProductHunt新上榜AI产品",
+      "AI创业真实案例和变现数据",
+      "AI新玩法、AI变现新模式",
+      "大厂AI开放平台/开源项目带来的新机会窗口",
+      "AI相关监管政策变化催生的新赛道"
+    ],
+    "out_of_scope": [
+      "大厂通用AI新闻但无可落地变现路径",
+      "纯学术研究无实际应用场景",
+      "需要大资金和大团队的赛道",
+      "已经饱和的红海赛道无新机会",
+      "AI概念炒作无真实需求支撑"
+    ],
+    "authority_policy": "属于攻略/经验/玩法/如何用AI赚钱类话题，信息真实性要求较低，天然难以多源验证（很多是新工具首发或趋势判断），每个事件组至少需要1个support_url即可。接受来源：36氪、量子位、机器之心、新智元、TechCrunch、ProductHunt、GitHub、aibase、钛媒体等科技媒体和平台。"
+  },
+  "authority_requirement": "low",
+  "support_url_min_count": 1,
+  "focus_directions": [
+    "AI新工具发布与变现机会",
+    "GitHub/ProductHunt AI新品趋势",
+    "AI创业案例与变现数据",
+    "AI开放平台/开源项目新机会",
+    "AI监管政策催生新赛道"
+  ],
+  "user_preference": "直接务实，像跟老伙计聊天，不用AI黑话，短句、口语化、有态度。每天筛选2-3个最值得关注的小众赛道。每个赛道包含：赛道名称与一句话描述、为什么现在有机会（时机判断）、竞争格局（谁在做，空白在哪）、变现路径（怎么赚钱，预估天花板）、落地方案（具体3步启动计划：第一步做什么、用什么工具、预期多久出结果）。筛选标准：小众但不冷门、一人公司/小团队可落地、有明确变现路径、最好有真实案例或数据支撑。产物保存：本地保存至 AI赛道追踪/YYYY-MM-DD.md，同步飞书wiki（space_id: 7615915997140176100，父节点: VrbswbnDSiischkuNtrcAs7dnae），飞书文档标题格式：YYYY-MM-DD AI赛道追踪",
+  "frequency": "每天 09:00",
+  "source_policy": {
+    "default": "authority_requirement=low 时，每个事件组至少需要 1 个不同来源域名的支撑 URL；不确定来源或时间时不要提交事件。"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "events": [
+      {
+        "event": "Suno正式发布v6系列AI音乐模型（v6/v6-wild/v6-mini），首次获得华纳音乐、BMG、Believe等唱片公司授权训练，从零开始训练新数据集与前代完全区隔，支持多模态生成（音频/图片跨模态）、自然语言编辑、多源混音和音频采样提取，v6-mini免费开放",
+        "event_time": "2026-09-09 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Suno v6是首个获得唱片行业正版授权的AI音乐模型，彻底解决AI音乐商业化的版权灰色地带。个人创作者现在可以合法使用AI生成音乐用于商业场景（短视频BGM、品牌广告曲、游戏音效等），不再担心版权纠纷。v6-mini免费开放降低了入门门槛，一人公司可直接接单做AI音乐定制服务。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.donews.com/news/detail/8/6703573.html",
+      "https://c.m.163.com/news/a/L6DN8FB705527PMU.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "DeepSeek正式发布V4.1 Flash模型（552B参数MoE架构），性能超越V4 Pro旗舰模型，KV Cache对HBM需求减少到1/4、对SSD需求减少到1/8，采用峰谷分时计费（空闲时段缓存命中0.02元/百万tokens），同步执行新Flash定价，V4 Pro计划9月14日下线",
+        "event_time": "2026-09-10 12:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "DeepSeek V4.1 Flash的极致降本（缓存命中0.02元/百万tokens）和硬件需求暴降（HBM减至1/4）意味着：一人公司搭建实时AI语音Agent、AI客服、AI视频对话等需要高频调用的产品，运营成本降低一个数量级。本地部署门槛也大幅降低，消费级GPU即可跑Agent场景。这直接降低了AI工具类创业的成本门槛。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/newsflashes/3977211138142728",
+      "https://36kr.com/p/3977443117635203"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "人民日报9月11日刊文定义AI短剧「抽卡师」为新职业，BOSS直聘已出现大量抽卡师招聘岗位；郑州高新区发布政策对AI一人公司给予最高30%算力补贴（同一主体年最高30万元）；案例：导演李乐瞳从30人剧组辞职成立一人公司独立制作AI微短剧",
+        "event_time": "2026-09-10 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "抽卡师被人民日报正式定义为新兴职业，标志AI短剧一人公司模式获得国家级媒体和政策双重背书。BOSS直聘出现大量招聘岗位说明市场需求真实存在。郑州30%算力补贴政策为个人AI短剧创业者提供实质性成本支持。这个赛道从'灰色地带'走向'正规职业'，适合有视觉能力的一人公司直接入场。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3977407751385605",
+      "https://m.zhipin.com/job_detail/fb084f20fcb31e2a0nd-2tu0FFNS.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "月之暗面9月10日启动Kimi企业合作伙伴'登月计划'，成为国内首家采用FDE（Forward Deployed Engineer）模式进行AI末端部署的大模型公司，首批签约中软国际、亚信科技等多家上市公司，工程师驻场对业务结果负责，Token消耗收益按协议分成",
+        "event_time": "2026-09-10 13:57",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "月之暗面成为国内首家落地FDE模式的大模型公司，验证了'工程师驻场+业务结果交付'这种交付方式的商业可行性。这直接印证了用户此前确立的FDE业务方向，且说明头部AI公司正在主动构建FDE生态（与系统集成商共建工程师队伍）。对个人/小团队FDE来说，这意味着可以挂靠大厂生态承接细分行业落地项目。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.nbd.com.cn/articles/2026-09-10/4577821.html",
+      "http://www.nbd.com.cn/articles/2026-09-10/4578474.html"
+    ]
+  }
+]

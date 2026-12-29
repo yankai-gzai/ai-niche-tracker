@@ -1,0 +1,18 @@
+[
+  {
+    "url": "http://m.toutiao.com/group/7675329497193792035/",
+    "canonical_url": "http://m.toutiao.com/group/7675329497193792035",
+    "reason": "freshness",
+    "label": "第2组第1个事件/AI编程工具Cursor于8月17-18日发布两项重大更新：1)Origin代码托管服务早期测试版上线，将代码仓库、Pull Request、Agent、部署和GitHub同步整合到同一产品体系；2)Cursor Router智能调度组件全面商用，自动分流AI代码请求并动态匹配最优模型，帮助企业降低30%-60% Token调用成本；3)云智能体启动速度提升3倍，8月17日起所有环境默认启用",
+    "detail": "event_time=2026-08-17 14:00 早于最早允许时间 2026-08-18 08:40",
+    "created_at": "2026-08-20T08:40:54.381284"
+  },
+  {
+    "url": "https://blog.csdn.net/chunmiao3032/article/details/163800172",
+    "canonical_url": "https://blog.csdn.net/chunmiao3032/article/details/163800172",
+    "reason": "freshness",
+    "label": "第2组第1个事件/AI编程工具Cursor于8月17-18日发布两项重大更新：1)Origin代码托管服务早期测试版上线，将代码仓库、Pull Request、Agent、部署和GitHub同步整合到同一产品体系；2)Cursor Router智能调度组件全面商用，自动分流AI代码请求并动态匹配最优模型，帮助企业降低30%-60% Token调用成本；3)云智能体启动速度提升3倍，8月17日起所有环境默认启用",
+    "detail": "event_time=2026-08-17 14:00 早于最早允许时间 2026-08-18 08:40",
+    "created_at": "2026-08-20T08:40:54.381308"
+  }
+]

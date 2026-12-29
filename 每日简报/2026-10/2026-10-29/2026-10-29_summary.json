@@ -1,0 +1,29 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-29",
+  "event_count": 5,
+  "key_events": [
+    "浙江省市场监管局等5部门10月28日印发《关于支持杭州等地人工智能OPC创新发展先行先试工作的通知》，杭州/宁波/温州/嘉兴四地先行先试，十条举措覆盖标杆OPC社区、工位注册、算力券与Token券补贴、公共数据开放、场景机会清单、政府采购订购首购、跨境数字内容出海；同日阿里巴巴、浙大科技园、中国电信浙江公司发布赋能清单",
+    "腾讯绿泡泡短剧小程序月活1.43亿、10月首周周活8968万（环比+44.1%），Q4联合发行新剧人均播放时长≥10分钟最高可拿100%收入激励（90%现金+10%广告金），剧集全部由第三方制作",
+    "长沙望城创沙洲OPC街区：长沙四五六文化传媒一部AI短剧两个月海外入账14万美元（近100万元）、冲到海外AI短剧日榜第五；街区聚焦AI+漫剧/电商/新媒体三赛道",
+    "阿里云OPC案例：独立开发者做截图/网页渲染API，0员工0融资、被调用1亿+次、1000+付费客户，2026年7月公开面板MRR约3.2万美元（约21.5万元/月），50%-60%收入来自搜索引擎自然流量",
+    "GitHub日榜10月28日：Nutlope开源hallmark设计技能包（57项反AI味检测+21套主题系统，面向Claude Code/Cursor/Codex，单日+2830星），HKUDS/DeepTutor（+1598星）、makecindy/cindy（+1465星）同榜"
+  ],
+  "sources": [
+    "http://zjnews.zjol.com.cn/yc/qmt/202610/t20261028_31994593.shtml",
+    "https://www.nfnews.com/content/Y3MpZBQPy1.html",
+    "https://36kr.com/p/4043938116376196",
+    "https://finance.sina.com.cn/jjxw/2026-10-28/doc-iniwuefy3450046.shtml",
+    "https://cswb.icswb.com/h/100040/20261028/1001825_m.html",
+    "https://developer.aliyun.com/article/1775951",
+    "https://developer.cloud.tencent.com/article/2770314",
+    "https://dev.to/its_mike_alex/is-github-trending-just-ai-agents-now-2i8a"
+  ],
+  "next_watch": [
+    "浙江四地OPC试点社区的入驻门槛、算力券/Token券申领细则落地情况",
+    "绿泡泡短剧分账激励是否延续、人均时长10分钟门槛的实际通过率",
+    "长沙创沙洲街区模式是否被其他城市复制，海外AI短剧单部收益能否稳定复现",
+    "hallmark类AI设计技能包会不会被平台内置，去AI味服务的窗口期有多长",
+    "K2 Lab/Moras的CPS模式是否被国内平台复制（本期无新增进展）"
+  ]
+}

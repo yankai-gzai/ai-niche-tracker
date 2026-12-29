@@ -1,0 +1,63 @@
+[
+  {
+    "events": [
+      {
+        "event": "11月4日中午腾讯混元Hy4正式版发布：770B MoE、1M上下文，首次引入视觉理解并支持通过图形界面与命令行操作电脑，已上线TokenHub、WorkBuddy、CodeBuddy、元宝、ima等产品；定价每百万tokens输入最低0.3元，即日起至12月31日标准API按量调用5折、至11月18日Token Plan积分2.5折、至11月12日WorkBuddy与CodeBuddy给免费额度",
+        "event_time": "2026-11-04 12:52",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「大厂AI开放平台/开源项目带来的新机会窗口」：多模态视觉+电脑操作能力第一次以0.3元/百万token的国产价开放，小团队做「看得懂屏幕、点得动鼠标」的垂直自动化小工具，模型成本从阻碍项变成可忽略项",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cloud.tencent.com.cn/developer/article/2776234",
+      "https://technode.com/2026/11/04/tencent-launches-hy4-with-vision-and-computer-use-capabilities/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月4日晚腾讯云开发者社区OPC一人公司案例第054期披露：19岁超市收银员零代码零团队做出AI摔跤教练App（上传比赛视频自动点评动作对错并给改法），总下载超10万、累计收入近20万美元约144万元，上线首月收入1.7万美元；其第一款练手App首月赚2000美元、停推后每月仍自动进账1000美元；同一人做的AI约会助手App拿到180万播放却只赚35美元（5个周订阅）",
+        "event_time": "2026-11-04 18:26",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「AI创业真实案例和变现数据」+「一人公司可落地」：给出冷门单项运动这一垂直缝隙的完整账本（订阅定价、付费墙设计、博主私信分发），并用180万播放只赚35美元的对照组证明「想法>流量」，可直接复刻到其他小众运动与技能垂类",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cloud.tencent.com.cn/developer/article/2776260"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月5日工人日报调查报道：随AI短剧与数字人直播升温，社交与招聘平台出现大量「上传几张照片、录一段声音就能签约变现」的人脸与声音授权兼职，记者实测多家平台人脸单次授权报价从50元到99999元不等，个别平台还要从用户收益中抽成，且普遍存在授权范围过宽、可二次转授、解约困难等风险",
+        "event_time": "2026-11-05 07:59",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「AI新玩法、新变现模式」与「监管/舆论变化催生新赛道」：一端是个人可卖形象声音授权的新收入项，另一端是报价差2000倍、条款不透明的信息黑箱，中间的撮合、合规审阅、授权管理正是可收费的服务空白",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://www.jcrb.com/livenews/2026/202611/t20261105_1046687.html",
+      "https://bjlove02.chinanews.com.cn/sh/2026/11-05/10726358.shtml",
+      "https://m.sohu.com/a/1097351051_121443915/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月3日上午2026世界互联网大会乌镇峰会开幕、「互联网之光」博览会对外开放（54个国家和地区670余家中外企业与机构参展），A4展区首次出现专为超级个体设的「OPC创想岛」，「直通乌镇」大赛也首次开设OPC特色赛道，官方口径称其为「一人+AI智能体」的全新创业形态；温州等地把本地OPC创业生态建设成果搬到该展区",
+        "event_time": "2026-11-03 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「AI相关监管政策变化催生新赛道」与「政策/平台资源窗口」：国家级大会首次给一人公司单设展区和赛事赛道，意味着曝光、评审、地方补贴与订单资源开始向OPC集中，围绕参赛材料、政策申报、资源对接的服务需求随之出现",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.sohu.com/a/1097350393_121345914/",
+      "https://www.wenzhou.gov.cn/col/col1217832/art/2026/art_e984842bf9464cf397c8f942a171bf75.html",
+      "http://zj.people.com.cn/n2/2026/1103/c186327-41740211.html"
+    ]
+  }
+]

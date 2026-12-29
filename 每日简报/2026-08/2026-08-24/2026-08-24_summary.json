@@ -1,0 +1,25 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-24",
+  "event_count": 4,
+  "key_events": [
+    "开源多智能体编排工具Munder Difflin于8月22日发布v0.4.5版本并登顶GitHub Trending，可将12种终端AI编程Agent包装成协作团队在本地搭建克隆人办公室，MIT协议免费，调用用户现有订阅额度",
+    "MCP协议于8月22日发布新路线图，明确五大优先方向：智能体消息原语、HTTP原生传输统一、智能体身份与企业安全（DPoP+工作负载身份联邦）、改进的原语、SDK体验，标志着MCP从工具调用格式向长时委托执行基础设施演进",
+    "Mistral AI与All Hands AI于8月22-23日联合发布Devstral开源编程模型，240亿参数Apache 2.0协议，SWE-Bench Verified得分46.8%超越GPT-4.1-mini，可在单块RTX 4090或32GB Mac本地运行",
+    "AWS于8月22-23日开源Dogwood策略语言（Apache 2.0协议），专为AI智能体工具调用设计运行时护栏，规则可回溯审查Agent已执行操作，支持自然语言描述策略后转为正式规则，已集成至AgentCore Policy"
+  ],
+  "sources": [
+    "mer.vin",
+    "techtextnews.com",
+    "nxcode.org",
+    "vuink.com",
+    "ai-damn.com",
+    "infoq.cn"
+  ],
+  "next_watch": [
+    "Munder Difflin社区生态发展及企业版功能路线图",
+    "MCP新路线图具体落地时间节点和首批实现者",
+    "Devstral在实际代码项目中的表现反馈和优化节奏",
+    "Dogwood在企业环境中的实际部署案例和策略模板积累"
+  ]
+}

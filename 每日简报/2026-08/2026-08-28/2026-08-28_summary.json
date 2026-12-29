@@ -1,0 +1,25 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-28",
+  "event_count": 3,
+  "key_events": [
+    "谷歌8月27日发布Gemini Omni 1.1 Flash视频生成模型，支持场景延伸（最长40秒）、首尾帧插值控制镜头运动、360p预览+4K直出，已通过Gemini API开放",
+    "阿里8月26日晚发布并开源Qwen3.8-Flash（125B总参/6B激活），采用Qwen4架构先导预览，API定价1元/百万Token输入；同日智谱发布并开源GLM-5.3-Flash（320B总参/18B激活），确认是海外匿名刷屏的Ox Alpha模型",
+    "Adobe 8月27日为Photoshop上线AI Assisted Editor测试版，支持自然语言提示词编辑图像，可同时调用Google/OpenAI/BFL/Firefly四家模型"
+  ],
+  "sources": [
+    "blog.google",
+    "tech.ifeng.com",
+    "alibabacloud.com",
+    "163.com",
+    "digitaltrends.com",
+    "donews.com"
+  ],
+  "next_watch": [
+    "Gemini Omni 1.1 Flash API定价和免费额度细节，影响AI视频服务利润空间",
+    "Qwen3.8-Flash和GLM-5.3-Flash在实际业务场景的稳定性和长上下文表现",
+    "Adobe AI Assisted Editor正式版上线时间和Creative Cloud定价策略",
+    "超低成本API催生的个人开发者AI应用变现案例",
+    "DeepSeek前7个月营收4.75亿/API毛利82.9%后续对开发者生态的投入动作"
+  ]
+}

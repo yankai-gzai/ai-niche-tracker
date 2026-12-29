@@ -1,0 +1,62 @@
+[
+  {
+    "events": [
+      {
+        "event": "腾讯音乐正式上线面向音乐人的AI创作平台MusicBuddy：对话写歌、自然语言分轨精修、一键发行到QQ音乐/酷狗/酷我及国内外主流平台，达标作品给激励金和深度合作，核心差异是自带分发流量而非只做生成",
+        "event_time": "2026-09-27 06:27",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂开放平台带来的新机会窗口：AI写歌零门槛+一键发行+激励金，独立音乐人和小团队可以直接用平台流量验证AI歌曲变现，符合一人可落地、有明确变现路径的筛选标准",
+    "source_type": "cross_valid",
+    "support_urls": ["https://www.faxianai.com/news/29600.html"]
+  },
+  {
+    "events": [
+      {
+        "event": "Indie Hackers披露真实FDE案例：一名无技术背景的前房地产从业者为制造商搭建从产品展示到销售的全链路AI工作流（AI数字人出镜卖货），制造商年收入因此增长约3000万美元，而他只拿到3.2万美元项目费，引发AI服务该按工时还是按成果定价的讨论",
+        "event_time": "2026-09-27 01:55",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI创业真实案例+变现数据，且直接印证用户正在做的FDE模式：非技术人员也能靠理解业务+AI交付拿到客户，同时点出固定费改成果分成的定价升级方向，强相关",
+    "source_type": "cross_valid",
+    "support_urls": ["https://www.indiehackers.com/post/a-former-real-estate-worker-built-an-ai-sales-workflow-for-a-manufacturer-they-grew-revenue-30m-year-he-got-paid-32-000-3f8471ec85"]
+  },
+  {
+    "events": [
+      {
+        "event": "AI漫剧报价半年跌约90%的行情下，00后表演系毕业生靠一人+全AI剧组2025年营收破百万、2024年获北京国际电影节AIGC单元优秀奖，2026年仍持续接项目，深度拆解其接单和生存方式",
+        "event_time": "2026-09-25 10:51",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI短剧一人剧组的真实变现案例与最新报价行情：价格崩塌后仍有个体年入百万，给出了小团队在洗牌期靠差异化接单的真实参照，符合小众可落地+有数据支撑的标准",
+    "source_type": "cross_valid",
+    "support_urls": ["https://cloud.tencent.com.cn/developer/article/2751095"]
+  },
+  {
+    "events": [
+      {
+        "event": "Meta确认Muse商业化路径：与Stripe和Shopify深度合作，Muse可代理式访问Shopify全部商品目录并直接完成交易，扎克伯格证实长期将对Muse促成的交易抽取佣金，智能体电商闭环跑通",
+        "event_time": "2026-09-26 08:01",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI新玩法/新模式：个人智能体开始按交易抽佣，意味着商家需要为Agent渠道做商品适配和代运营，一人公司可切入Agent电商入驻、目录优化等新服务，变现路径明确",
+    "source_type": "cross_valid",
+    "support_urls": ["http://news.qq.com/rain/a/20260926A02Y3D00", "https://36kr.com/p/3999313876734086"]
+  },
+  {
+    "events": [
+      {
+        "event": "GitHub仓库The Agency爆火：收录230个Claude Code专职子Agent（含UX设计师、租约律师、Reddit运营等角色），星标达15.4万，源于一条Reddit讨论帖演变成全球最大的专职Agent提示词合集之一",
+        "event_time": "2026-09-25 11:54",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "GitHub AI新品趋势：专职子Agent合集成为强需求，小团队可照此模式做垂直行业子Agent包/技能包售卖（与用户技能包经验直接协同），一人可做、可复用多次变现",
+    "source_type": "cross_valid",
+    "support_urls": ["https://dev.to/saaro_net/the-agency-230-ai-agents-for-claude-code-a-github-repository-with-154000-stars-16ni"]
+  }
+]

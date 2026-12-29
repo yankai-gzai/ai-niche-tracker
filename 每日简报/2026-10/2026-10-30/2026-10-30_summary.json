@@ -1,0 +1,28 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-30",
+  "event_count": 5,
+  "key_events": [
+    "10月29日加拿大多伦多Skillfully上线AI agent skills平台：作者/顾问/专家零代码把书、方法论、咨询经验封装成AI技能，直接在ChatGPT和Claude内按订阅售卖，平台按「读者订阅专家方法并在AI助手里执行」的出版模式运作，首批瞄准实用类非虚构创作者",
+    "10月29日下午中国计算机行业协会超级个体（OPC）工作委员会在上海张江科学城揭牌，公布九项行业标准制定清单（含OPC职业技能人才评价与能力等级评价、OPC服务能力评价、AI智能体安全可信、AI就业指导服务、高职超级个体专业建设、超级个体数据资产化等），以能力评价和职业技能等级标准为切入口、年内形成草案；《全国OPC发展观察报告（2026）》披露2026上半年全国OPC社区从95个激增至618个、覆盖24省75城、杭州AI+OPC企业超2000家，工委会已吸纳34家委员单位",
+    "10月29日阿里云开发者社区发布OPC案例：一名女作家用AI做一人内容工厂，20个月以21个笔名出版371本书、卖出超100万册、2026年至10月收入突破100万美元（约668万元）；同期公开的卖铲子业务更可核——代写书稿210-260美元/本、服务约2400名作者",
+    "10月29日英伟达宣布Nemotron 3.5 Transcribe开放权重语音模型已支持RTX Spark，本地可做语音转录、说话人识别和40种语言翻译，Liquid AI的LFM3也支持本地运行与微调，并新增GPU资源管理；RTX Spark笔记本起售2599美元、最高128GB统一内存。10月30日中信建投研报判断端侧有望成为AI下一个浪潮",
+    "10月29日36氪披露Runway三层生意结构：除API和订阅外，把自研闭源模型（如Gen-4.5）授权给企业自行私有化部署、用自己数据微调，商业收入全归企业、Runway只收授权费；ARR从4月的1亿美元涨到9月初接近2亿美元，移动端近30天月流水约270万美元，已进入Anthropic的Claude Marketplace"
+  ],
+  "sources": [
+    "https://www.einpresswire.com/article/952698782/skillfully-launches-platform-to-help-authors-create-and-sell-ai-agent-skills",
+    "https://bookspressreleases.com/agp-article/952851103-skillfully-launches-platform-for-authors-to-sell-subscription-ai-skills",
+    "http://news.qq.com/rain/a/20261029A0DYRQ00",
+    "https://developer.aliyun.com/article/1776448",
+    "https://36kr.com/newsflashes/4046159216153481",
+    "https://www.yicai.com/news/103417222.html",
+    "https://36kr.com/p/4045578693416073"
+  ],
+  "next_watch": [
+    "Skillfully首批上架作者的订阅数据与平台抽成比例是否公开，中文/垂类方法论是否有位置红利",
+    "OPC工委会九项标准草案落地节奏，尤其「OPC服务能力评价」是否变成服务商准入门槛",
+    "618个OPC社区的配套服务（课程、工具选型、供需撮合）是否已有服务商进场",
+    "端侧语音模型的中文/方言实际表现，决定本地化私有化交付能否规模化报价",
+    "国产模型厂商是否跟进Runway式「模型授权+客户自部署」，跟进了中间层交付才有量"
+  ]
+}

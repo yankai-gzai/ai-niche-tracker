@@ -1,0 +1,26 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-29",
+  "event_count": 3,
+  "key_events": [
+    "腾讯混元8月28日发布并开源Hy4 preview(770B/49B激活MoE/1M上下文/Apache 2.0)，API定价输入6元/百万Token、输出18元/百万Token、缓存0.3元/百万Token，WorkBuddy/CodeBuddy国内外版首发+两周免费，同步上线TokenHub和OpenRouter",
+    "AI Agent录制转自动化工具Caddi于8月28日登顶ProductHunt日榜第2，用户录屏+口述一次工作流即可生成生产级Agent，支持自然语言修改与完整权限日志",
+    "AI短剧出海8月密集爆出极端ROI案例：3000元成本《波斯复仇记》72小时付费50万美元(营收倍率约1200倍)、3人团队48小时《霍去病》播放量破5亿、95后转行AI编剧年入近百万、TikTok 5月AI短剧分账占比30%、DataEye预估2026年海外AI短剧市场6.5亿美元同比增550%"
+  ],
+  "sources": [
+    "stdaily.com",
+    "xinhuanet.com",
+    "datalearner.com",
+    "producthunt.com",
+    "hunted.space",
+    "36kr.com",
+    "thepaper.cn",
+    "sohu.com"
+  ],
+  "next_watch": [
+    "Hy4 preview正式版发布时间与定价是否维持当前水平",
+    "Caddi国内对标产品出现节奏(预计扣子生态/RPA厂商1-2周内跟进)",
+    "9月TikTok AI短剧分账数据是否维持650万美元/月水平",
+    "国产旗舰模型价格战下一阶段：Hy4正式版 vs GLM-5.3正式版 vs Qwen3.8正式版谁先把旗舰级打到个位数元/百万Token"
+  ]
+}

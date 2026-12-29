@@ -1,0 +1,45 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI正式发布GPT-6 Astra模型，Computer Use能力全面商用：可自主操作电脑软件、浏览网页、填写表单、更新CRM、创建网站，API定价$10/M输入/$50/M输出，105万token上下文窗口，分阶段向开发者开放",
+        "event_time": "2026-09-04 07:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "GPT-6 Astra是OpenAI首个全面商用Computer Use能力的旗舰模型，意味着个人开发者和小团队可以用它构建'帮你操作电脑'的自动化代理服务——填表、数据录入、CRM更新、网站搭建等重复性办公任务全部可以卖成服务。这是一个全新的Agent服务变现赛道，与之前追踪的Astra安全训练暂停(08-18)和达到关键级网安能力(09-01)属于不同阶段，本次是正式产品发布和API开放。",
+    "source_type": "official",
+    "support_urls": [
+      "https://openai.com/index/gpt-6-astra/",
+      "https://tech.ifeng.com/c/8w8QWV0abMf"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "阿里云9月3日正式上线Qoder眼镜版，AI编程Agent首次进入可穿戴硬件分发渠道，首批接入千问AI眼镜和乐奇AI眼镜，支持全双工语音交互免手操作编程任务",
+        "event_time": "2026-09-03 15:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "这是AI编程Agent首次进入可穿戴硬件分发渠道，标志AI编程不再局限于桌面端。对一人公司和小团队的信号：AI眼镜是新的Agent分发入口，垂直行业的语音编程助手（工地、车间、户外场景）是新的小众赛道机会。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.donews.com/news/detail/8/6696479.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Nevermined与LangChain联合发布Agent自主支付方案（9月3日），允许运营者将信用卡委托给Agent并设定消费上限，Agent可在任务执行中途自主购买API服务和数据；同期voidpay基于x402协议上线，Agent可按验证结果付费雇佣其他Agent或人类完成指定任务",
+        "event_time": "2026-09-03 16:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Agent支付基础设施集中成熟意味着'帮Agent做事赚钱'成为真实赛道：个人可以搭建API服务让Agent自动购买，也可以做Agent任务中间商。与之前追踪的AWS Bedrock AgentCore Payments(08-22)属于同一赛道不同参与者——Nevermined/voidpay面向个人开发者和LangChain生态，门槛更低更适合小团队。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.langchain.com/blog/agents-that-pay-how-nevermined-empowers-langchain-agents-to-buy-and-sell-services"
+    ]
+  }
+]

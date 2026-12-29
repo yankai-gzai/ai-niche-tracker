@@ -1,0 +1,97 @@
+[
+  {
+    "events": [
+      {
+        "event": "12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。草案共6章81条，明确国家建立人工智能协调机制、构建覆盖人工智能全生命周期的安全风险防治体系；建立分级分类治理机制以及科学有效、动态适应的监管体系，提出人工智能伦理准则和安全治理的一般规定，对关键人工智能的治理作出特别规定；对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为明确法律责任。草案尚处初审阶段，全文、处罚力度与施行时间未公开。",
+        "event_time": "2026-12-28 10:51",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "分级分类治理与关键人工智能特别规定会抬高小应用的合规说明成本，懂模型备案、标识与安全评估的人可接小单；但草案全文未公开，窗口尚未完全打开。",
+    "source_type": "official",
+    "support_urls": [
+      "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月28日，AASTOCKS报道小米正式推出 Xiaomi MiMo Token Plan，向个人用户与开发者提供四档自研大模型调用套餐，统一Credit点数体系，Lite每月39元、Standard每月99元、Pro每月329元、Max每月659元，报道称支持MiMo-V2-Pro等多款模型。小米MiMo官方文档列出的个人版月度额度为41亿、110亿、380亿、820亿Credits，支持mimo-v2.6-pro、mimo-v2.6-flash、ASR与TTS，兼容OpenCode、OpenClaw、Claude Code等工具链；非高峰期0:00—8:00按0.8倍消耗，额度耗尽即停服且不支持退款。报道与官方文档在模型名称口径上存在分歧，以官方文档为准。",
+        "event_time": "2026-12-28 09:39",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "国产模型把编程调用做成固定月费Credit套餐，小团队可按夜间0.8倍消耗与多工具共用额度重排任务，付款方与节省金额都清楚。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.aastocks.com/sc/stocks/news/aafn-con/now.1516087/ipo-news/aafn",
+      "https://mimo.mi.com/docs/zh-CN/price/token-plan"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月27日，MIT开源项目0x0funky/agent-sprite-forge连发v1.1.0、v1.1.1、v1.1.2：v1.1.0新增「Moves from words」，图像模型可直接画关键帧与中间帧，不再必须先用图生视频；另支持旋转受光物体、八方向角色与物体拆分。官方实跑记录显示，仅用Codex订阅，女巫与扫帚5张图11分钟、旋转破碎的船炮1张图6分钟、八方向宇航员6张图8分钟；v1.1.1让只用Grok的用户也能跑完整动作，v1.1.2对比四种AI工作流并注明每套只跑一次、不是排名。12月28日RepoWatch数据显示该项目单日+770星、总星8,907，列日榜第2；工具可导出Godot、Aseprite、Tiled、LDtk格式，但引擎导入仅在解析层检查过。",
+        "event_time": "2026-12-27 16:57",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "独立游戏开发者需要整套可进引擎的2D动作素材，人工外包贵；一人或小团队可用免费MIT工具加人工验收，按角色套图收费。",
+    "source_type": "official",
+    "support_urls": [
+      "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0",
+      "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2",
+      "https://repowatch.top/en/daily/2026-12-28"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月28日GitHub日榜：sergebulaev/linkedin-skills单日+679星、总星7,997，排第4、上升7位，MIT许可，提供12个Claude Code与Codex技能，用于起草领英帖子、写评论、分析信息流与安排发布节奏；同日Thysrael/Horizon单日+1,578星、总星20,963居第1，Panniantong/Agent-Reach单日+1,925星、总星126,582居第3，全站13个项目当日合计新增9,455星。",
+        "event_time": "2026-12-28 07:03",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "出海B2B企业持续需要领英内容，技能包免费但老板大多不会在终端配置，代装、选题与按月发文有明确付款方。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://repowatch.top/en/daily/2026-12-28",
+      "https://github.com/sergebulaev/linkedin-skills"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月28日，WhyItEarns按TrustMRR支付后台核验披露Heyron月经常性收入13,986美元、480个活跃付费订阅，产品于2026年2月上线，创始人为robbyhouston。SoloBiz 12月20日梳理的同一支付核验曲线显示，Heyron在2026年4月见顶62,946美元后逐月下跌，5月53,047美元、11月15,543美元；12月17日MRR 14,700美元、约510个订阅、累计约330,000美元。创始人自述10美元预售617人付款、270人转成每月29美元创始会员，自述无第三方核验。",
+        "event_time": "2026-12-28 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "托管AI助理+社群的49美元月费打包一度起量，但支付核验收入连跌七个月，可作为订阅留存与获客故事的反面证据。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://whyitearns.com/zh/p/heyron",
+      "https://solobiz.cc/zh/stories/robby-houston"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月28日，WhyItEarns月报汇总239个TrustMRR支付验证产品：月收入中位数9,303美元，本月新增+0；列出获客渠道的89个产品里56%（50个）使用SEO，月入1K—10K美元区间里内容创作最多、17个、中位数3,527美元；54个产品一个人4周以内做出第一版。",
+        "event_time": "2026-12-28 00:00",
+        "relevance_level": "相关"
+      },
+      {
+        "event": "12月28日，MissumAI引TrustMRR更新记录：Canva式AI设计工具Kodo近30天收入1,177美元、MRR 1,231美元、累计13,628美元，Stripe核验，产品2025年10月上线。",
+        "event_time": "2026-12-28 00:00",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "一人4周能做出第一版，但支付验证中位数9,303美元且56%靠SEO拿用户；通用AI设计工具Kodo只有1,231美元MRR，付款方在具体行业改图活上，不在通用生成功能上。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://whyitearns.com/zh/monthly",
+      "https://missumai.com/p/kodo"
+    ]
+  }
+]

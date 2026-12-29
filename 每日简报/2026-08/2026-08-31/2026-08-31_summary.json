@@ -1,0 +1,24 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-31",
+  "event_count": 3,
+  "key_events": [
+    "fal.ai联合MiniMax发布H3 Max视频生成模型，5秒768p视频仅需2.5-3秒生成，首次实现视频生成速度超过播放速度；8月29日接入Twitch直播流实现24/7无限AI视频连续播放，验证自动化内容频道可行性",
+    "AI数字分身授权商业化集中爆发：戚薇/王祖贤/游本昌等明星相继授权AI形象，AI虚拟演员登COSMO封面累计3.6亿播放、广告报价25.8万/条，'明星数字资产'商业模式成型",
+    "开源项目ego-lite月增11.7k星至12.8k，解决AI Agent登录态共享痛点，零配置将浏览器cookie共享给Claude Code/Codex使用，配合MCP协议和企微MCP开放标志Agent自动化基础设施趋于成熟"
+  ],
+  "sources": [
+    "traictory.com",
+    "worldnl.com",
+    "infoq.cn",
+    "m.weibo.cn",
+    "tags.sina.com.cn",
+    "github.com"
+  ],
+  "next_watch": [
+    "H3 Max权重是否开源及国内平台跟进速度（决定本地部署服务可行性）",
+    "AI数字分身授权合规边界及中小KOL数字分身服务市场启动信号",
+    "ego-lite生态发展及企业级Agent自动化代运营需求验证",
+    "Twitch/Kick对AI自动直播流的政策走向（影响24/7频道变现路径）"
+  ]
+}

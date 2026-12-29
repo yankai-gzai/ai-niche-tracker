@@ -1,0 +1,68 @@
+[
+  {
+    "events": [
+      {
+        "event": "11月6日国家网信办通报：针对利用AI技术假冒仿冒知名公众人物虚假带货、吸粉引流、误导网民等问题开展集中整治，累计清理违法违规信息4.7万余条、处置账号3961个，并公开通报部分典型案例",
+        "event_time": "2026-11-06 13:25",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "监管政策变化直接催生新赛道：AI换脸/仿声冒充真人的内容被成规模清理，意味着「AI肖像与声音授权核验」「AI内容鉴伪与溯源标识」「品牌方AI代言合规审查」这类轻资产合规服务从可选项变成刚需，一人公司用现成模型+规则库即可接单。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.cac.gov.cn/2026-11/06/c_1795720746219974.htm",
+      "https://news.cctv.cn/2026/11/06/ARTIW7no1UK7eDpEHqzXBWpg261106.shtml",
+      "http://www.stdaily.com/web/gdxw/2026-11/06/content_609615.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月6日国家广播电视总局部署新一轮微短剧专项治理（11月1日起至12月底，为期两个月），明确针对AI微短剧质量良莠不齐、AI技术助长低俗不良内容反弹问题，重点治理AI微短剧盗脸偷声、低俗擦边、换皮重复上架以及平台算法扎堆推同类内容",
+        "event_time": "2026-11-06 19:47",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "11月5日广电总局相关负责人在2026中国广播电视精品创作大会微短剧论坛上重申态度：扶持真人剧、规范AI剧，规范AI剧不是不发展而是要稳量提质，版权底线与伦理底线必须守住",
+        "event_time": "2026-11-05 21:43",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "两个月专项治理叠加官方「稳量提质」定调，AI短剧从拼产能转向拼合规，直接空出三个可落地的小生意：上线前查重去重（防换皮重复上架）、人脸与声音授权链核验、平台侧合规审核代运营，都是小团队能立刻接的活。",
+    "source_type": "official",
+    "support_urls": [
+      "http://www.nrta.gov.cn/art/2026/11/6/art_114_74410.html",
+      "https://news.southcn.com/node_47a8059d6c/e6b2a5507c.shtml",
+      "http://www.xinhuanet.com/politics/20261105/b1ca375ebade4e049920243032aff783/c.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月5日谷歌在Android开发者峰会上发布Android Intelligence System（AIS）与Android MCP：基于AppFunctions Jetpack库把App功能标准化暴露给系统级Gemini智能体，同时支持开发者自建远程MCP服务器，覆盖手机、手表、XR眼镜、电视与车机",
+        "event_time": "2026-11-05 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "新的平台级接口开放窗口：安卓App要被AI智能体调用就必须做MCP适配，这是一块刚开闸、巨头还没做、按项目收费的活儿，两三个人就能接单；顺着还能做「安卓端Agent自动化」的小工具与行业模板。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://android-mobiles.co.uk/news/google-rolls-out-android-intelligence-system-and-new-gemini-ai-tools-for-smarter-apps",
+      "https://ultimatepocket.com/from-in-app-agents-to-the-android-intelligence-system-whats-new-in-intelligent-apps-at-the-android-developer-summit/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月6日报道：29岁的以色列创业者Zohar Vanunu用Kolbo.AI做AI模型聚合平台（打包图像、视频、音乐、语音生成），近三个月月流水从3.6万美元涨到6.2万美元再到9.2万美元，全公司零雇员",
+        "event_time": "2026-11-06 06:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "一个人、零雇员、月流水9.2万美元的现成样板，把「多模型聚合+订阅」这条最容易被小团队复制的变现路径的数据摆了出来，可对照做垂直行业版或中文版。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.wireisrael.com/news/kolbo-ai-zohar-vanunu-06"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "events": [
+      {
+        "event": "19岁零编程基础开发者Vadim用AI编程工具5个月做出AI剪辑Agent产品Vugola：把长视频/播客自动切成适合传播的短视频片段，近四周MRR约11200美元、注册用户数万、付费用户约400人，目标客户是切片剪辑师、内容创作者、MCN和长内容品牌",
+        "event_time": "2026-10-11 08:22",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "典型一人公司真实变现案例：无编程经验、单人开发、5个月上线、有明确MRR和付费用户数，直接契合用户对'一人可落地+真实营收数据'的筛选标准；AI长视频切片也是小团队可复制的工具型赛道。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.starterstory.com/stories/i-m-19-and-i-built-this-11k-month-saas",
+      "https://www.texttube.ai/read/QXxESN94Y6s/19-year-olds-10kmonth-ai-app-secret"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "金融专业毕业生自称'最差实习生'，零代码用AI编程助手6个月做出一款健身App：iOS下载约2万、活跃付费订阅1000+、近28天营收约1.4-1.5万美元，单人完成开发与运营",
+        "event_time": "2026-10-11 10:21",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "又一个非技术背景单人+AI编程做垂直订阅App跑通付费的完整案例，下载/付费/营收三个关键数字齐全，可直接用于判断垂直健身订阅赛道的天花板和启动路径。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cloud.tencent.com.cn/developer/article/2758677"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "阶跃星辰旗舰模型Step 5 Preview登顶OpenRouter Trending榜并位列日榜全球第二，官方确认10月15日正式开源；该模型单任务成本仅为Claude Opus 5的约1/8，此前已在Artificial Analysis开源指数跻身全球前三",
+        "event_time": "2026-10-10 11:45",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "国产低成本旗舰模型开源是明确的机会窗口：API成本大降+可本地部署，小团队可基于它封装垂直Agent/工作流产品；OpenRouter调用热度第一代表开发者已在提前卡位，属于'大厂开源带来的新机会窗口'。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.ifanr.com/digest/1683589",
+      "http://news.qq.com/rain/a/20261010A05GUP00"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪报道AI电商素材平台'莱诺鸟'把上新素材做成一条流水线：品牌上传商品图和产品信息后，约30秒即可生成商品详情页、AI商品套图和UGC风格视频，详情页支持多语言多风格，同时面向国内电商与跨境卖家",
+        "event_time": "2026-10-10 15:12",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "电商素材代做是一人公司最直接的接单变现方向，新工具把详情页/套图/UGC视频三个原来分开付费的环节压到30秒，意味着代做服务的成本结构和报价正在重构，先上手的人能用效率差吃订单。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4004246380040323"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Open Academic Paper Gen多智能体论文工作流被报道：把从选题到导出拆成确定研究范围、检索文献、清理筛选、分析趋势、寻找切入点、列提纲、写作、核验、导出九个阶段，自动产出论文初稿，被定位为替代Ctrl+F式文献检索的全新AI论文工具",
+        "event_time": "2026-10-10 10:01",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "学术辅助是小团队可接单变现的小众赛道（文献综述、论文框架、初稿润色需求刚性且付费意愿强），九阶段标准化工作流给了可直接复制的交付SOP，非学术研究者也能照着封装成服务。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4019400560037764"
+    ]
+  }
+]

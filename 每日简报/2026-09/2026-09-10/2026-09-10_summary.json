@@ -1,0 +1,24 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-10",
+  "event_count": 4,
+  "key_events": [
+    "OpenAI正式发布GPT Image 2.5图像生成模型及Sketch功能，用户可在ChatGPT内直接画草图作为视觉引导生成图片，同步推出Flare（高速批量）和Sunburst（高精度）两款API变体，API定价较Image 2.0翻倍，延迟降低50%，每周用户生成超30亿张图片",
+    "AI短剧肖像授权从明星扩展到普通人形成完整供应链：成都出现专门录脸门店日均超10人，平台标价200元/年至500元/终身，代理公司批量收脸打包销售（1万/2万选50人肖像），中老年群体成为最大需求方",
+    "AI社交陪伴赛道收入数据集中披露：2026年Q1 AI Companion类App移动端内购收入约1.5亿美元是2023年同期12倍以上，中国公司Crushie AI半年赚880万美元进入全球Top4，LoveyDovey放弃美国市场专注亚洲月流水76万美元",
+    "智象未来旗下内容创作智能体vivago R1于9月8日正式面向全球用户上线，定位全球首个无限时长视频生成与编辑能力的多模态创作智能体"
+  ],
+  "sources": [
+    "openai.com",
+    "datastudios.org",
+    "36kr.com",
+    "jiemian.com",
+    "letschuhai.com"
+  ],
+  "next_watch": [
+    "GPT Image 2.5 Sketch功能在AI商品图实际场景中的可控性表现",
+    "AI肖像授权平台是否出现头部集中，合规要求对中小制作方成本影响",
+    "LoveyDovey等亚洲市场AI社交产品留存率和付费转化数据",
+    "vivago R1实际出片质量和连贯性表现"
+  ]
+}

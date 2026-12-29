@@ -1,0 +1,76 @@
+[
+  {
+    "events": [
+      {
+        "event": "浙江省市场监管局等5部门10月28日联合印发《关于支持杭州等地人工智能OPC创新发展先行先试工作的通知》，杭州、宁波、温州、嘉兴四地先行先试，十条举措覆盖标杆OPC社区建设、工位注册、算力券与Token券补贴、公共数据开放、场景机会清单、政府采购订购首购、跨境数字内容出海与国际互联网访问；同日阿里巴巴、浙大科技园、中国电信浙江公司发布赋能事项清单",
+        "event_time": "2026-10-28 15:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "省级政策把AI一人公司从民间玩法变成有补贴、有订单、有算力券的正式赛道，直接决定一人公司/小团队未来一年在浙江落地能拿到什么资源，符合「AI相关监管政策变化催生新赛道」和可落地变现方向",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://zjnews.zjol.com.cn/yc/qmt/202610/t20261028_31994593.shtml",
+      "https://www.nfnews.com/content/Y3MpZBQPy1.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪与新浪财经10月28日报道腾讯绿泡泡短剧小程序月活已达1.43亿、10月首周周活8968万较9月首周增44.1%，并打出激进分账：Q4联合发行新剧只要人均播放时长不低于10分钟，最高拿100%收入激励（90%现金+10%广告金配赠），剧集全部来自第三方制作方、平台只给流量和广告变现",
+        "event_time": "2026-10-28 07:24",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "红果分账暴跌后，绿泡泡用「不看播放量、只看人均时长」的100%分账抢供给，等于给AI短剧/AI漫剧小团队开了一个新的低成本分发出口，属于可立刻试的新变现窗口",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4043938116376196",
+      "https://finance.sina.com.cn/jjxw/2026-10-28/doc-iniwuefy3450046.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "10月28日长沙晚报报道，扎根望城创沙洲OPC街区（街区聚焦AI+漫剧、AI+电商、AI+新媒体三大赛道）的长沙四五六文化传媒，一部AI短剧两个月在海外入账14万美元（近100万元人民币）、最高冲到海外AI短剧日榜第五，且数据仍在持续走高",
+        "event_time": "2026-10-28 18:05",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "给出「AI短剧出海单部近百万」和「AI电商矩阵账号」两笔真实收入账，且是可复制的街区化小团队打法，符合小众、一人/小团队可落地、有明确变现路径的筛选标准",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cswb.icswb.com/h/100040/20261028/1001825_m.html",
+      "https://m.chinanews.com/wap/detail/chs/zw/10722134.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "阿里云开发者社区10月28日发布OPC案例：一名独立开发者做截图/网页渲染API小工具，0员工0融资、累计被调用1亿+次、1000+付费客户，2026年7月公开面板MRR约3.2万美元（约21.5万元/月），其中50%-60%收入来自搜索引擎自然流量",
+        "event_time": "2026-10-28 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "典型的「一个API小工具养一个一人公司」样本，产品极简、靠SEO吃自然流量、按调用量收费，对程序员出身的一人公司是最短路径的变现模板",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1775951"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "10月28日GitHub日榜出现一批可即用AI项目：Nutlope开源hallmark——面向Claude Code、Cursor、Codex的设计技能包，靠57项反AI味检测和21套主题系统生成不带模板感的UI代码，单日新增约2830星；同期HKUDS/DeepTutor个性化AI家教（单日+1598星）、makecindy/cindy开箱即用Agent（单日+1465星）同榜",
+        "event_time": "2026-10-28 07:50",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "GitHub日榜是AI新工具最早的机会窗口：hallmark这类「给AI去味」的技能包可直接用于承接设计/建站小单，DeepTutor则是可套壳的垂直教育Agent底子，都属于一人公司当天就能上手的工具型赛道",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.cloud.tencent.com/article/2770314",
+      "https://dev.to/its_mike_alex/is-github-trending-just-ai-agents-now-2i8a"
+    ]
+  }
+]

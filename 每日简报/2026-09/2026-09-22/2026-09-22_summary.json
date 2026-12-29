@@ -1,0 +1,23 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-22",
+  "event_count": 5,
+  "key_events": [
+    "判断型模型Jev 9月21日结束内测向所有人开放、免费送1.2亿token，生态工具集中上线Product Hunt并伴随分类器质疑；全天候科技190次财报实测显示单任务极便宜但会连错10次",
+    "小米9月22日凌晨发布并开源MiMo-V2.6全模态系列（Pro/Flash），Pro AA指数46分，同智能水平价格仅海外模型1/20至1/60",
+    "AI Agent运行时安全平台Arcjet 9月22日以336票登Product Hunt日榜第3，做提示注入检测、工具授权、数据脱敏和机器人拦截",
+    "36氪整理RSI赛道观点：为模型厂提供垂域数据、训练环境和验证测评是被点名的好生意，机会在通用智力之外的专业知识"
+  ],
+  "sources": [
+    "https://www.producthunt.com/products/jev-2",
+    "https://tech.ifeng.com/c/8wcMkoqYmJc",
+    "https://www.producthunt.com/products/arcjet",
+    "https://36kr.com/p/3993088800848645"
+  ],
+  "next_watch": [
+    "Jev免费token消耗节奏与生态工具能否跑通付费，分类器质疑的后续",
+    "MiMo-V2.6权重和API落地后是否出现基于它的爆款多模态产品",
+    "Agent运行时安全国内是否出现对应方案与首批企业客户",
+    "RSI垂域数据/环境/测评服务的实际定价和采购方"
+  ]
+}

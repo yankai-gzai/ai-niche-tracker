@@ -1,0 +1,32 @@
+[
+  {
+    "events": [
+      {
+        "event": "K2 Lab（攀峰智能）旗下AI电商Agent产品Moras公测首季度GMV突破1000万美元、累计注册达人近10万，半年内连续完成云时资本、华控基金、凯泰资本三轮数千万融资；产品采用纯CPS按成交分佣模式，不向达人收取订阅费或Token费，AI自动接管选品、脚本撰写、数字分身视频生成与分发全链路，达人仅需授权账号即可参与销售分佣",
+        "event_time": "2026-10-26 14:55",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "这是一个AI电商内容变现的全新商业模式案例：纯按结果付费（CPS），AI端到端接管内容电商全链路，不卖工具不卖Token，直接帮达人赚钱后抽佣。对一人公司/小团队的启示：(1)做TikTok等海外平台内容电商代运营的AI升级版，用数字分身+自动化选品+脚本生成降低中腰部达人门槛；(2)按成交分佣而非卖软件/卖Token，降低用户决策摩擦；(3)把传统MCN的重人力服务变成可规模化复制的智能经营系统。有真实GMV数据和融资验证。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/newsflashes/4042354643571842",
+      "https://www.jiemian.com/article/15238813.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "谷歌DeepMind 10月27日发布新一代世界模型Genie 4，可通过文字提示实时生成可交互的虚拟环境，支持键盘操控探索、实时自然语言改写场景（改变天气/添加角色等）、音视频同步生成（环境声/音乐/对话），模拟时长翻倍至2分钟；底层基于Gemini 3.8 Flash，已开放给Google AI Ultra订阅用户及Gemini API早期合作伙伴",
+        "event_time": "2026-10-27 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "世界模型从一次性生成画面升级为可实时操控、可听、可推理的动态模拟世界，对小团队/一人公司的机会窗口：(1)游戏原型快速验证——用自然语言在编写引擎代码前先体验可探索原型，独立开发者可低成本试错游戏创意；(2)影视场景预演——导演/创作者可实时进入AI生成的场景调整镜头/灯光/人物动作，替代昂贵的实景搭建或3D预演；(3)教育/历史场景重建——沉浸式内容创作新品类。目前有限开放，小团队可申请Gemini API早期访问。",
+    "source_type": "official",
+    "support_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+      "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    ]
+  }
+]

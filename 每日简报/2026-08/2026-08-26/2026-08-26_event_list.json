@@ -1,0 +1,48 @@
+[
+  {
+    "events": [
+      {
+        "event": "苹果8月25日突袭发布M6芯片（首款2nm工艺）和M5 Ultra芯片，新款Mac mini起售价$899（约6400元），AI性能提升最高4倍，配备双16核Neural Engine和最高160GB/s统一内存带宽；Mac Studio搭载M5 Ultra支持最高512GB统一内存，Ars Technica评价苹果正将Mac定位为'本地AI推理工作站'",
+        "event_time": "2026-08-25 08:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "M6 Mac mini $899入门价+2nm制程+双Neural Engine+最高32GB统一内存，大幅降低本地AI部署硬件门槛。一人公司可围绕新硬件提供'本地AI环境搭建'服务（帮用户部署本地大模型/RAG/Agent），类似此前帮人装Claude Code的变现路径，硬件到手即可开工",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.apple.com.cn/newsroom/2026/08/apple-unveils-powerful-mac-mini-with-m6-and-m5-pro/",
+      "https://arstechnica.com:8080/apple/2026/08/with-new-mac-studio-and-mac-mini-apple-leans-hard-into-local-ai-inference/",
+      "https://www.macstories.net/notes/the-potential-of-m6-and-m5-ultra-for-local-ai-on-macos/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "杭州8月21-23日'卖客松'营销黑客松比赛中，13岁女孩朱书浛用AI开发的虚拟陪读应用'在场'（上传家长照片生成虚拟监督者，摄像头检测玩手机/趴睡/离座自动提醒，完成后出专注力报告），48小时内获近90份订单，三天净收入超1.8万元，斩获季军；该案例8月25-26日被多家媒体广泛报道引发行业关注",
+        "event_time": "2026-08-25 16:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "真实验证案例：一人用AI做'虚拟陪读/监督学习'工具，几乎不懂编程，一年前才首次接触AI，3天赚1.8万。验证了AI教育监督工具这一小众赛道的真实付费需求——家长刚需（监督孩子写作业），闲鱼/小红书可直接变现",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://tech.ifeng.com/c/8vsfKSTynFn",
+      "https://m.sohu.com/a/1067381729_122953881/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "海艺剧场AI短剧平台8月25日获多家媒体集中报道正式上线运营，整合MiniMax H3/Seedance 2.0/2.5等多模型，提供短剧Agent和自由画布双入口一站式创作，视频生成成本低至约0.2元/秒，一集5分钟短剧生成成本约90元，支持角色资产复用、运镜复刻、AI演戏、换装等功能",
+        "event_time": "2026-08-25 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI短剧制作成本进一步降低至个人可承受水平（5分钟一集约90元），零基础可用。一人公司可用该平台接商业短剧订单（品牌宣传片/企业培训视频），或直接做AI短剧账号在抖音/快手变现。比此前Filmora.TV/TapNow门槛更低，适合快速启动",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.xhby.net/content/s6a8d510de4b0eb7bb0f9fe8b.html",
+      "https://m.sohu.com/a/1067441446_122518389/"
+    ]
+  }
+]

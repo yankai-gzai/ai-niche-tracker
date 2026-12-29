@@ -1,0 +1,48 @@
+[
+  {
+    "events": [
+      {
+        "event": "界面新闻9月5日报道，智谱天猫旗舰店落地后，Kimi（月之暗面）、MiniMax（稀宇科技）、阶跃星辰等多家大模型厂商也已与天猫接洽，即将入驻天猫开设官方旗舰店，开售Token订阅套餐产品",
+        "event_time": "2026-09-05 10:00",
+        "relevance_level": "强相关",
+        "time_duplicate_confirmed": true,
+        "time_duplicate_note": "与2026-09-06简报中的OpenAI DseWiki事件(event_time 2026-09-05 10:00)时间戳相同，但这是完全不同的事件：本事件是大模型厂商入驻天猫电商平台卖Token订阅，与OpenAI Agent接管Wiki无任何关联"
+      }
+    ],
+    "relevance_with_topic": "继智谱9月2日首开天猫店后，3家头部大模型厂商集体跟进入驻电商平台，Token订阅正式从'技术圈内部消费'变成'大众零售商品'。这释放了一个关键信号：算力Token正在像话费充值一样标准化零售化。对一人公司的机会在于——帮中小企业做'AI算力采购优化'和'多模型Token比价/订阅管理服务'，类似企业级'话费套餐优化师'角色。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.jiemian.com/article/15060271.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "央视财经9月6日报道，AI短剧制作价格大跳水：同样制作AI短剧每分钟报价从5000元跌至几百元逼近成本线，但定制短剧业务依旧可达每分钟1万-2万元；2026年国内AI剧漫剧市场规模有望超400亿元（同比增138%），海外市场规模预计突破40亿美元占海外微短剧整体规模近70%",
+        "event_time": "2026-09-06 13:46",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "央视财经这个数据非常关键——走量型AI短剧（标准化批量生产）已经彻底没有利润空间，每分钟几百元逼近成本线意味着这条路径已死。但定制短剧仍然能到1-2万/分钟，说明市场正在从'拼产量拼价格'转向'拼内容拼定制'。对一人公司的信号：别再卷走量短剧了，要么转做商业定制（品牌TVC/企业宣传片/个人IP短剧），要么做短剧制作工具/培训教别人做（卖铲子逻辑）。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://news.bjd.com.cn/2026/09/06/11947862.shtml",
+      "https://caifuhao.eastmoney.com/news/20260906200545815715600"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "OpenAI于9月6日公开内部AI Agent科研数据：截至2026年8月中旬研究部门每1个人类工作日对应3.1个AI Agent工作日同步运转，中位数研究员日均消耗推理算力约600美元（头部10%超7000美元/天），6月后AI Agent总运行时长首次超过人类研究人员；OpenAI宣布已达成'自动化AI研究实习生'目标，计划2028年实现完全自动化AI研究人员",
+        "event_time": "2026-09-06 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "OpenAI首次用硬数据证明AI Agent已经是'第二劳动力'——3.1:1的人机工作比意味着一个人+AI Agent=3-4个人的产出。这对一人公司是巨大利好：'AI增强型研发外包'赛道正式有了数据支撑。以前你跟客户说'我一个人+AI能顶一个小团队'，客户半信半疑；现在OpenAI内部数据替你背书了。具体机会：代码审计/技术文档/数据处理等知识工作的AI增强型外包服务，定价可以按'团队产出'算但只收'一人公司'的价格。",
+    "source_type": "official",
+    "support_urls": [
+      "https://openai.com/index/research-acceleration-view-inside-openai/",
+      "https://tech.ifeng.com/c/8wDUyeA8aec"
+    ]
+  }
+]

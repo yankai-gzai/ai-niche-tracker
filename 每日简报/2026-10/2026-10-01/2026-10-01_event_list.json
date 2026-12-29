@@ -1,0 +1,74 @@
+[
+  {
+    "events": [
+      {
+        "event": "36氪9月30日报道，AI虚拟生物「妙脆角猫」全网播放量超22亿次：该形象源于网友把网红小猫耳朵P掉玩梗「被生活磨平了棱角」、再被安上两只酷似妙脆角的三角耳朵，AI让它从静态表情包扩展出连续剧式「猫生」世界观（含《妙脆角猫最危险的一天》等），衍生刀盾狗等热门AI生物；围绕它持续产出AI内容的账号已变现，抖音268.6万粉的「咪的妙脆角」星图植入报价6.8万元/条、定制视频9.8万元/条，爱奇艺等平台已出现大量个人创作者用AI日更妙脆角猫剧情，热梗正从内容账号走向周边商品",
+        "event_time": "2026-09-30 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI新玩法+真实变现数据：一人一台电脑即可用AI批量产出虚拟生物剧情短视频，已有明确的商单报价（6.8万-9.8万/条）和22亿播放的流量验证，小团队/一人公司可直接复制「梗形象+AI剧情+商单/周边」路径，严格符合小众可落地、有变现路径的筛选标准",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4004352908054401"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "每日经济新闻9月29日专访披露，西班牙Magnific（原Freepik）以2.3亿美元ARR、超100万付费订阅用户、月访问约1亿次保持持续盈利且从未拿硅谷风投：公司不自研大模型，而是做「模型无关」的视觉创意编排层，已接入超40款AI模型，其中快手可灵、字节Seedance、MiniMax、阿里等中国模型是主力军，把模型能力整合成面向影视、广告行业的创作工具后以订阅变现；在OpenAI关停Sora、行业质疑AI视频高成本难落地的背景下，该案例证明应用层「编排+工作流」比自研模型更适合小团队",
+        "event_time": "2026-09-29 20:46",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI创业真实案例+变现数据：2.3亿美元ARR、100万付费用户、持续盈利，且模式核心是整合第三方（尤其中国）模型做垂直创作工具，一人/小团队可在更细分品类（电商图、广告短视频等）复制「不做模型做编排」路径，完全符合用户对真实案例和明确变现路径的偏好",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cd.nbd.com.cn/articles/2026-09-29/4594760.html",
+      "http://m.nbdpress.com/articles/2026-09-30/71976.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Sensor Tower数据显示，Meta个人AI助手Muse上线22天（9月30日）美国区下载量突破500万次，登顶美国App Store免费榜并连续12天保持榜首，破圈速度超过ChatGPT（56天）、Grok（103天）和Claude（492天）；Meta从9月16日起在自有广告位大规模投放Muse、当日下载环比增长73%，个人AI助理赛道需求被快速验证，同期腾讯Handy Bot、字节「小豆/Spell」、阿里「我的千问」均被曝加速入场",
+        "event_time": "2026-10-01 07:45",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂AI产品爆发催生生态窗口：个人助理成为超级入口后，围绕助理的连接器、技能包、垂直代办服务及代配置/代运营会出现早期红利，小团队可像早期微信生态服务商一样卡位；下载量里程碑是9月30日新发生的事实增量，非此前Muse连接器发布事件的重复",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.ithome.com/html/1008959.htm"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "虎嗅10月1日报道美妆内容已转向AI驱动的「命中率」打法：品牌用AI抓取热门内容与消费者反馈提炼卖点、把脚本/素材/生产流程标准化后批量测试，中顺洁柔一组内容任务制作从约21小时压缩到5小时，「每生产24条视频跑出3条爆品、两周做出10万粉抖音号」；特赞等厂商用AI Persona（模拟消费者）在真实投放前验证产品概念和视觉素材，排序结果与真实A/B测试一致，内容生产从「人工精做」变成「AI量产+数据筛选」的工业化流水线",
+        "event_time": "2026-10-01 05:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI变现新模式+可落地服务：中小品牌普遍缺乏「批量产内容+数据筛选爆品」的能力，一人/小团队可把这套流程打包成代运营或工具服务（按条/按月/按爆品分成收费），有明确的人效数据（21小时→5小时、24条出3条爆品）支撑商业模型，符合务实可落地标准",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.huxiu.com/article/4894574.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "柏林智能体持久化工作流基础设施公司Restate完成2000万美元A轮融资（Singular领投，Redpoint、Capital One Ventures参投，累计融资2700万美元）：其执行引擎让多步骤Agent工作流在崩溃、网络中断后仍能可靠续跑（durable execution），解决长任务Agent掉线、状态丢失、重复执行等痛点，直接对标Temporal；融资背景是常驻型Agent（Dots/Muse等）大量上线后，长时间运行任务的可靠性需求爆发",
+        "event_time": "2026-09-30 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂Agent生态催生的基础设施新机会：常驻Agent普及让「工作流持久化/状态管理/失败续跑」成为刚需，小团队可基于此类开源底座做垂直封装、私有化部署或托管运维服务卖给企业，属于明确的新机会窗口而非通用大厂新闻",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.unite.ai/restate-raises-20m-series-a-to-build-durable-infrastructure-for-ai-agents/",
+      "https://worldnl.com/restate-secures-20m-to-build-durable-infrastructure-for-ai-agents-510773.html"
+    ]
+  }
+]

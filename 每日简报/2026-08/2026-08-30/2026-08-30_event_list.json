@@ -1,0 +1,47 @@
+[
+  {
+    "events": [
+      {
+        "event": "开源AI视频制作系统OpenMontage(calesthio/OpenMontage)登顶GitHub Trending榜首，本周新增10k+星标累计32k，定位'全球首个开源Agentic视频生产系统'，提供12条制片管线(动画/纪录片/播客切片/屏幕演示等)、100+工具、700+Agent Skill文件，基于Ollama+FFmpeg实现100%本地免费运行，将AI编程助手转变为完整视频制作工作室",
+        "event_time": "2026-08-28 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "OpenMontage是端到端开源AI视频制作系统，直接解决'AI生成视频片段容易、拼接成完整可发布视频仍需大量人工'的核心痛点。一人公司可直接利用该工具零成本提供AI视频代做服务(宣传片/产品介绍/短视频)，或打包为模板套件出售。MIT协议完全免费，本地运行无API成本。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://github.com/calesthio/OpenMontage",
+      "https://m.weibo.cn/detail/5336819117852684"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI短剧市场饱和信号集中爆发：2026年Q1全行业上线微短剧约12.8万部，AI内容占比超95%，但行业亏损面超90%、爆款率不足0.1%；在播AI剧/漫剧12.78万部中破亿仅1055部(破亿率0.48%)；8月28-29日光明网、网易、头条等多家媒体集中报道并警示'走量博概率策略正在失效'",
+        "event_time": "2026-08-28 15:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI短剧/漫剧是此前多期追踪的核心赛道之一(8/15 DataEye数据、8/27出海分账数据、8/29极端ROI案例)，本次新增'国内市场90%亏损'的关键反面数据，形成完整的'机会-风险'信号闭环。对一人公司的核心启示：内容生产层已饱和(12.8万部/季度)，应转向工具/服务/运营层(平台代运营、AI短剧培训、垂直行业定制)。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3957715739671943",
+      "https://m.huanqiu.com/article/4SzLWtVN4jk"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "智谱8月28日晚正式开放GLM-5.3完整版(744B总参/40B激活参数MoE)模型权重，Apache 2.0改为GLM-5.3许可(普通开发者可下载/部署/微调/商用，年营业额超10亿需审核)，vLLM/SGLang同步支持，主打Agent编程与防御性网络安全，支持本地运行与个性化定制",
+        "event_time": "2026-08-28 22:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "GLM-5.3完整版(744B/40B)与已追踪的GLM-5.3-Flash(320B/18B, 8月26日)是不同产品，此次是旗舰级模型权重首次实际开放下载，许可证从MIT改为分层许可(年营收10亿门槛)。一人公司机会：(1)量化后本地部署旗舰模型为企业做私有化定制服务；(2)基于GLM-5.3网络安全能力做AI安全审计服务；(3)GLM-5.3在CyberGym网安测试拿下开源第一，Agent自主调用工具能力强，适合构建垂直行业Agent。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3958406037667205",
+      "https://finance.sina.com.cn/stock/t/2026-08-29/doc-inipymqv9224662.shtml"
+    ]
+  }
+]

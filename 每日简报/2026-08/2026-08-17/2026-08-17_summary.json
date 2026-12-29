@@ -1,0 +1,17 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-17",
+  "event_count": 3,
+  "key_events": [
+    "OpenAI 8月16日全量上线GPT-5.6多智能体v2，Sol/Terra/Luna三层模型可自动分层委派子任务，741轮超长对话加载时间从27.62秒压到1.66秒",
+    "Daniel Miessler 8月15日开源LifeOS项目(MIT协议)，定位Personal AI Infrastructure个人AI操作系统，三层架构(PAI+技能+记忆)打通个人目标/记忆/任务/执行链路",
+    "8月16日前后Agent安全审计工具生态集中爆发：VS Code市场AgentShield扩展(20类漏洞扫描)、Checkmarx One Assist(全球首个AI生成代码自主安全平台)、OpenAI codex-security等"
+  ],
+  "sources": ["新智元/凤凰网科技", "Crypto Briefing", "GitHub官方仓库", "Open VSX Registry", "Global Security Mag"],
+  "next_watch": [
+    "GPT-5.6多智能体v2上线后首批企业级Agent工作流编排案例和成本对比数据",
+    "LifeOS项目星数和社区活跃度，国内是否有团队跟进本土化适配",
+    "国内Agent安全领域是否出现本土化产品(尤其围绕扣子/飞书/豆包生态)",
+    "Agent服务缺口是否从'帮跑Demo'向'帮真正用起来'迁移，验证服务商窗口"
+  ]
+}

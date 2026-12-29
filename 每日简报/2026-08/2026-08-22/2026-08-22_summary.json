@@ -1,0 +1,18 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-22",
+  "event_count": 3,
+  "key_events": [
+    "DeepSeek于8月21日正式上线V4系列首款多模态视觉模型DeepSeek-V4-Flash-Vision-Exp，API价格与纯文本版一致，同步Harness 0.1.1加入视觉支持，催生AI视觉Agent自动化服务赛道",
+    "商汤科技8月21日正式开源SenseNova U1.5 Lite正式版，8B参数轻量级统一多模态模型，支持原生4K图像生成编辑，可消费级GPU本地部署，催生AI图像编辑本地化部署服务赛道",
+    "OpenAI疑似测试GPT Image 2.5早期版本luna-lisa-alpha现身LMArena，人物一致性和真实感显著提升；同日GPT Image 2 API新增透明背景生成，利好AI商品图服务赛道"
+  ],
+  "sources": ["36氪", "DoNews", "新浪财经", "凤凰网科技", "ChainCatcher"],
+  "next_watch": [
+    "DeepSeek视觉模型从实验版转正速度及社区视觉Agent案例",
+    "SenseNova U1.5 Lite在电商场景实际出图质量",
+    "OpenAI是否正式发布GPT Image 2.5及定价",
+    "AI视觉Agent服务是否出现SaaS化产品",
+    "GPT Image 2透明背景API在电商场景的实际应用反馈"
+  ]
+}

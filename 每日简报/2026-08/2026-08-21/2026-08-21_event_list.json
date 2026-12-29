@@ -1,0 +1,82 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI于8月20日正式宣布将Codex从编程工具扩展为通用Agent引擎平台，开源Codex Harness框架，开发者可将Agent集成到自有产品（客服、运维、安全等），已有试点项目利用Codex处理7000份税务申报将准备时间缩短约三分之一",
+        "event_time": "2026-08-20 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Codex Harness开源意味着任何人都可以基于OpenAI的Agent基础设施构建垂直场景产品，直接开辟'通用Agent定制服务'变现赛道，与程序员背景高度匹配",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developers.openai.com/blog/codex-as-a-platform",
+      "https://www.infoq.cn/aibriefs?theme=dark",
+      "https://www.roboactu.fr/openai-boucle-agents-codex-applications-tierces/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "稀宇科技8月20日正式推出MiniMax Design多模态创作Agent工作台，基于原生多模态视频模型H3构建，用户提出创作需求后系统自动理解目标、拆解任务、调用模型与Skills完成从素材处理到成片交付全流程，已上线design.minimaxi.com",
+        "event_time": "2026-08-20 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "MiniMax Design把商业视频内容生产门槛降到一句话，电商商品图/视频批量制作直接受益，可开辟'AI商业内容代做'服务，与电商智造项目高度协同",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.sootoo.com/content/922897.shtml",
+      "https://stock.10jqka.com.cn/20260820/c679118034.shtml",
+      "https://www.guandian.cn/m/show/587728"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Jack Dorsey旗下Block公司开源Berd桌面AI Agent管理应用（Apache 2.0协议），支持团队在一个界面统一管理多个AI Agent、文件、Skills和会话，8月19日发布后登顶ProductHunt日榜第一",
+        "event_time": "2026-08-19 16:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Berd开源为Agent部署和管理服务提供现成基础设施，可基于此搭建'Agent部署代运营'或'多Agent协作方案'服务，降低企业客户使用门槛",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://gigazine.net/gsc_news/en/20260819-berd-ai-agent/",
+      "https://coindesk.cc/block-open-sources-berd-a-desktop-app-for-ai-agent-management-102311.html",
+      "https://www.producthunt.com/leaderboard/daily/2026/8/20"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Meta于8月20日正式向美国用户推出AI小游戏创作应用Pocket，用户通过文字提示即可生成可触控、可倾斜响应的交互式小游戏（称为gizmo），基于收购的Gizmo团队技术，支持社交分享和remix",
+        "event_time": "2026-08-20 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Pocket开创'AI vibe-coding游戏'新品类，零代码即可创作互动内容，可开辟AI小游戏代做、品牌互动游戏定制、教育小游戏批量生产等服务，市场刚起步竞争极少",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.engadget.com/2241098/meta-pocket-app-for-creating-generative-ai-minigames-available-in-us/",
+      "https://www.unite.ai/meta-opens-pocket-its-vibe-coding-game-app-to-us-users/",
+      "https://soft.china.com/article/2796604.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "开源AI渗透测试工具Strix(usestrix/strix)登上GitHub Trending周榜第一，本周新增10759星标，总星标达55717，由多Agent协作完成侦察、漏洞验证、修复建议和报告生成，将传统数周渗透测试压缩至数小时",
+        "event_time": "2026-08-19 10:00",
+        "relevance_level": "强相关",
+        "time_duplicate_confirmed": true,
+        "time_duplicate_note": "与历史记录2026-08-19 10:00的MoneyPrinterTurbo事件（GitHub日榜第一）不同主体、不同事实：Strix是AI渗透测试工具周榜第一（55717星/+10759周增），MoneyPrinterTurbo是AI短视频工具日榜第一（108883星/+2304日增），两者为同一天GitHub trending上不同项目的独立事件"
+      }
+    ],
+    "relevance_with_topic": "AI安全工具爆发验证了'AI安全审计服务'赛道需求旺盛，Strix等工具让小白也能提供专业级安全检测，可面向中小企业提供网站/App安全扫描服务，客单价500-5000元",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://github.com/usestrix/strix"
+    ]
+  }
+]

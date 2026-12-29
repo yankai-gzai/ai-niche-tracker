@@ -1,0 +1,91 @@
+[
+  {
+    "events": [
+      {
+        "event": "36氪10月12日报道争议情感博主'曲曲大女人'转型AI：4月上线的AI情感对话App'美人支招'（上海美丽猪猪科技）6个多月iOS下载约21万次、七麦估算收入约54万美元（约362万元人民币），把多年情感咨询话术装进大模型做全天候AI陪伴，靠私域流量导流+分销机制变现",
+        "event_time": "2026-10-12 16:35",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "垂直领域KOL把个人IP和专业经验封装成AI对话App的真实变现案例，有具体下载和收入数据，小团队（博主+技术外包/小团队）可复制，直接命中'AI新玩法、AI变现新模式'和用户偏好的真实案例数据支撑",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4022493934604166"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "天下网商10月12日披露前Kimi AI搜索技术负责人曾歆勋放弃数千万期权创办AI婚恋App'良配'：AI红娘语音访谈生成画像后每日筛配，上线两个月注册超3.5万人、付费率近9%、1000元及以上两档会员贡献超75%营收，主打2000元会员'三年内未领证结婚全额退款'，用户注册后24小时内付款占付费用户约一半",
+        "event_time": "2026-10-12 14:45",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "高客单价垂直AI服务（婚恋）的冷启动真实数据：付费率、客单结构、对赌式退款机制都是小团队做垂直AI订阅的直接参考，命中AI创业真实案例和变现数据",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.sina.cn/news/detail/5353244370143493.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "中国青年报10月13日整版报道AI轻创业真实收入生态：90后陈永仁全职做AI视频在闲鱼卖出3000多条、个人需求几十到几百元、品牌商业宣传片报价200-300元/秒（同等效果仅为传统TVC的3-4折）；中国美院毕业生彬彬在闲鱼兼职帮人训练LoRA模型、单日最高赚1000多元；截至10月9日国内现存AI短剧相关企业2.43万家，闲鱼服贸会数据显示平台轻创业者超150万、近半年AI服务订单增长157%，AI编程、AI漫剧订单分别同比增长约17倍、14倍",
+        "event_time": "2026-10-13 07:42",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "官方媒体给出AI接单/轻创业的定价、订单增速和从业者规模的一手数据，AI视频代做、LoRA模型训练代做都是一人可起步的明确变现路径，直接对应用户'小团队可落地+真实数据'的筛选标准",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://news.cyol.com/gb/news/articles/2026-10/13/content_qbj0Q6CZbg.html",
+      "http://m.chinanews.com/wap/detail/chs/zw/10712358.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "新西兰电商媒体10月12日报道机电一体化毕业生Blake Harkness毕业不到两年创办Harkness AI：无外部融资、靠bootstrapped每月盈利，FY27前5个月做出六位数（新西兰元）收入、50多家付费客户、月收入较年初增长超4倍；模式不是卖AI工具，而是固定报价帮建筑/零售/安保/旅游等中小企业把AI接入Xero、Shopify等现有系统（如4周内做6个连接器）并培训员工上手",
+        "event_time": "2026-10-12 00:00",
+        "relevance_level": "强相关",
+        "time_duplicate_confirmed": true,
+        "time_duplicate_note": "与Perplexity CEO访谈事件仅日期同为10月12日（两篇报道均只标注日期无具体分钟），事实完全不同：本条是新西兰Harkness AI公司的经营数据报道，来源ecommercenews.co.nz；另一条是美国Perplexity CEO在Sourcery播客披露的newsletter一人公司案例，来源sourcery.vc"
+      }
+    ],
+    "relevance_with_topic": "单人技术出身做AI落地服务商（FDE模式）的海外盈利样板：固定价、接现有系统、包教会，与用户本人正在主攻的FDE业务方向高度一致，50客户/月盈利是可对标的真实经营数据",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://ecommercenews.co.nz/story/harkness-ai-tops-50-clients-as-revenue-surges-in-nz"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Perplexity CEO Aravind Srinivas在10月12日Sourcery访谈中披露一个真实一人公司案例：该客户每年在Perplexity Computer上花费超100万美元，靠帮其他企业自动化newsletter（通讯邮件）业务年入约300万美元，印证其'AI原生小型企业将是下一波增长'判断；同日Perplexity被披露年化收入约7.5亿美元",
+        "event_time": "2026-10-12 00:00",
+        "relevance_level": "强相关",
+        "time_duplicate_confirmed": true,
+        "time_duplicate_note": "与Harkness AI事件仅日期同为10月12日（两篇报道均只标注日期无具体分钟），事实完全不同：本条是Perplexity CEO Aravind Srinivas在Sourcery访谈中披露的newsletter自动化一人公司年入300万美元案例，来源sourcery.vc；另一条是新西兰Harkness AI的50客户经营报道，来源ecommercenews.co.nz"
+      }
+    ],
+    "relevance_with_topic": "AI代运营（newsletter自动化）赛道出现单人年入300万美元的标杆案例，由公司CEO亲口披露，说明'AI内容代运营+高客单B端订阅'对一人公司的天花板可以很高，命中AI变现新模式与真实数据",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.sourcery.vc/p/breaking-aravind-srinivas-perplexity"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪10月13日发布失败复盘：一名程序员辞职爆肝300多天做AI信息图工具InfographsAI，投入约2万美元积蓄，最终0用户、0收入；核心教训是闭门开创'无模板信息图'新品类、没有先验证需求和分发渠道",
+        "event_time": "2026-10-13 08:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "本话题不仅追机会也需要避坑：真实的AI独立开发失败案例，直接佐证用户'MVP先行验证真实需求、拒绝伪需求'的产品理念，可作为日报反面案例提醒小团队别闭门造工具",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.36kr.com/p/3351170233133696"
+    ]
+  }
+]

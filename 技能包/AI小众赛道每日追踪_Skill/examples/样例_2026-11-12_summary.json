@@ -1,0 +1,32 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-11-12",
+  "event_count": 5,
+  "key_events": [
+    "11月11日速卖通披露双11前7日数据：使用「潜力国家地区智能经营Agent」AI运营托管的商家日均成交同比增长近70%，该Agent 8月24日上线、9月1日起向全体商家开放、覆盖200多个潜力国家地区，可自动翻译优化详情页、按最低门槛报名各国大促、匹配物流线路并提供智能客服",
+    "11月11日腾讯云开发者社区拆解第61个一人公司案例：越南25岁工程师零员工做AI学习App（课堂录音一键出分层笔记+思维导图+20道自测题），累计37万人用、付费率约1.88%，30天收款1.93万美元（约13万元）、日均约18笔，把20美元/月改成10美元/周后转化与LTV双升、平均每笔实收35.7美元；另有会议笔记与医疗助手两款，全口径月收入约4.75万美元、纯利约3.2万美元",
+    "11月10-11日河北连发OPC政策包：《河北省支持人工智能OPC创新发展若干措施（试行）》对符合条件的OPC按算力/词元等费用30%补贴、每年最高10万元，OPC社区分档最高500万元、OPC分档最高50万元；省人社厅等18条人才措施含燕赵英才卡、创业补贴、创业担保贷款；省市场监管局10条畅通注册通道",
+    "11月11日36氪与新浪财经报道淘宝双11激进推AI主播：官方服务市场首页设「数字人直播」专区、多家服务商7-15天免费试用，淘宝官方数字人高级版499元/月、旗舰版1299元/月，行业订阅费降至约1000元；但深夜档满屏数字人、从业者反馈转化效果差，多用于填时长占坑位",
+    "11月11日海外媒体引CNBC案例：美国创业者Alex Willen不雇员工，用ChatGPT与Claude做记账、客服、库存管理和营销素材/商品图，独自运营12个线上零售品牌，预计2026年合计营收250万-300万美元"
+  ],
+  "sources": [
+    "https://36kr.com/newsflashes/4064758990410889",
+    "http://www.chinanews.com.cn/cj/2026/11-11/10730521.shtml",
+    "https://www.ithome.com/1/025/563.htm",
+    "https://cloud.tencent.com.cn/developer/article/2781184",
+    "http://gxj.qhd.gov.cn/home/details?code=OTkxODM5MzI5NTcz&id=466401",
+    "http://www.zjkxuanhua.gov.cn/xxgkcontent/42312.html",
+    "https://edu.cnr.cn/sy/sytjB/20261110/t20261110_527867682.shtml",
+    "https://hbxw.hebnews.cn/news/641036.html",
+    "https://36kr.com/p/4065304746398852",
+    "https://finance.sina.com.cn/roll/2026-11-11/doc-iniykkpv1740376.shtml",
+    "https://iceclog.com/ai-is-helping-one-person-businesses-generate-millions/",
+    "https://vnbiznews.com/mot-minh-dieu-hanh-12-doanh-nghiep-bang-ai-thu-ve-trieu-usd-moi-nam-pid1989639533"
+  ],
+  "next_watch": [
+    "速卖通AI托管近70%的成交增长在非大促期能留下多少，小卖家自己开能否复现",
+    "周付订阅在国内支付环境与平台抽成下的真实续费率与净收入",
+    "河北之外还有哪些省把算力/词元补贴写成可申领现金，申报窗口何时开",
+    "淘宝官方数字人专区跑一段时间后的真实投产比，以及商家是否回流真人混播"
+  ]
+}

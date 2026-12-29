@@ -1,0 +1,26 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-11-06",
+  "event_count": 4,
+  "key_events": [
+    "11月5日晚DeepSeek Harness团队发文：截至11月4日按官方API用户统计日活154万、日消耗Token约92万亿，第三方插件增至约3.5万个；将提升插件API稳定性与兼容性、完善插件安全机制，并建设官方插件市场，同时筹备面向插件作者的支持计划",
+    "11月5日早间OpenAI上线ChatGPT Images 2.6：首次支持一句话直出循环GIF（3×2序列帧）、逐帧查看与单帧修改、调播放速度，出图快约50%，原生支持SVG直出与API局部重绘标记；同步上线Flare（最快6秒出图）与Sunburst（编辑一致性+SVG导出）两款API模型",
+    "11月6日早间GitHub日榜（近24小时Star增量）出现可直接接单的新项目：morluto/rea逆向工程MCP（总星43.4万、单日+3585）、JuneYaooo/rea-video视频逐镜头逆向拆解并输出复刻方案与HTML报告（+982）、NVIDIA/auto-ontology企业语义图谱（+2240）、mattpocock/skills工程化AI编程技能集（+2092）、ccch1mneyyy/dsh-Go安卓端跑Harness（+1783）",
+    "11月4日下午乌镇峰会「智能体互信互联互操作」论坛上，中国信通院、华为、阿里、腾讯、蚂蚁、抖音等20家单位联合发布《智能体发展自律公约》，八条自律措施明确建立分层次可验证的智能体身份标识，共建注册解析/能力描述与发现/协议兼容互认等互联基础设施，并发展规则表达与内嵌、合规性测试技术，保障模型与插件来源可靠"
+  ],
+  "sources": [
+    "http://news.qq.com/rain/a/20261106A03H4L00",
+    "https://36kr.com/p/4056245120521090",
+    "https://developer.cloud.tencent.com/article/2777024",
+    "https://cloud.tencent.com/developer/article/2777337",
+    "https://github.com/JuneYaooo/rea-video",
+    "http://cpc.people.com.cn/n1/2026/1106/c64387-40828828.html",
+    "https://news.china.com/socialgd/10000169/20261104/49839750.html"
+  ],
+  "next_watch": [
+    "Harness官方插件市场的分成比例与插件作者支持计划细则何时公布，决定插件开发能否养活一个人",
+    "Images 2.6 的GIF/SVG能力会不会让表情包平台与素材站改审核口径、分成比例和AI内容标识规则",
+    "《智能体发展自律公约》是否出配套的身份标识技术规范与测试工具，若为大厂自家方案会压窄小服务商空间",
+    "rea-video 类视频拆解工具是否被平台判定为搬运辅助而限制使用"
+  ]
+}

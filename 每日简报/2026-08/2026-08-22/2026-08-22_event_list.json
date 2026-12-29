@@ -1,0 +1,47 @@
+[
+  {
+    "events": [
+      {
+        "event": "DeepSeek于8月21日正式上线V4系列首款多模态视觉模型DeepSeek-V4-Flash-Vision-Exp，支持图片输入和视觉理解，1M上下文/384K输出，API价格与纯文本版V4-Flash完全一致；同步DeepSeek Harness 0.1.1版本加入视觉支持",
+        "event_time": "2026-08-21 17:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "DeepSeek首次开放视觉API能力，且价格不变，意味着构建视觉Agent的成本门槛大幅降低。催生'AI视觉Agent自动化服务'小众赛道：帮企业搭建能'看懂屏幕'的AI Agent（自动化表单录入、UI巡检、设计稿比对、文档OCR等），一人公司可用DeepSeek API+Harness快速搭建，按任务/月费收费",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3949138682379651",
+      "https://36kr.com/p/3949198933032066"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "商汤科技8月21日正式开源SenseNova U1.5 Lite正式版，轻量级原生统一多模态大模型，原生支持3-4K字符超长复杂指令遵循、原生4K图像生成、精准局部编辑，8B参数量可消费级GPU本地部署，已在GitHub/HuggingFace/魔搭社区同步开源",
+        "event_time": "2026-08-21 12:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "开源轻量级多模态图像编辑模型，8B参数可本地部署，为'AI图像编辑本地化服务'赛道提供新工具基座。小团队可基于此搭建面向电商/设计公司的本地部署服务（数据不出门、隐私合规），或开发垂直图像编辑SaaS（电商换背景、产品图精修等），模型免费+服务费模式",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.donews.com/news/detail/4/6680200.html",
+      "https://cj.sina.com.cn/articles/view/5952915705/162d248f906703m09e"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "多名用户8月21日发现神秘AI图像模型luna-lisa-alpha现身LMArena测试平台，在人物一致性、图像真实感、文字生成和噪点控制方面显著优于GPT Image 2，疑似OpenAI正在测试GPT Image 2.5早期版本；同日GPT Image 2 API新增透明背景生成支持",
+        "event_time": "2026-08-21 15:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI图像生成质量持续升级信号，GPT Image 2.5在人物一致性和真实感上的突破，预示电商AI商品图质量将再次跃升。对'AI商品图服务'赛道是重大利好：更高质量=更高客单价空间，一人公司做电商商品图代生成的竞争力进一步增强。同时GPT Image 2 API支持透明背景，直接解决电商白底图/透明图需求",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://tech.ifeng.com/c/8vlwJOXPprl",
+      "https://www.chaincatcher.com/en/article/2284393"
+    ]
+  }
+]

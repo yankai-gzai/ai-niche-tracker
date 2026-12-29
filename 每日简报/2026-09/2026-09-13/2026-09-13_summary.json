@@ -1,0 +1,28 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-13",
+  "event_count": 6,
+  "key_events": [
+    "Sakana AI 发布 Fugu Max、Fugu Ultra v2 和网络安全专用 Fugu Cyber，开放多档位垂直模型供给。",
+    "OpenAI 与 Product Hunt 开启 GPT-6 Astra Challenge，5 个获胜项目各得 1 万美元 API credits、一年 ChatGPT Pro 和 OpenAI 推广。",
+    "一人运营的 Post Bridge 接入 ChatGPT 插件和 Claude connector，连续 4 天刷新注册纪录并披露约 1400 名付费客户。",
+    "Indexly 面向营销代理商推出 GEO/AI搜索可见性技术栈，按客户模块以 49/99 美元月费售卖。",
+    "Bloomiro 上线 SEO/AI可见性 MCP Server，将 GSC、AI提及、竞品提示词差距和整改建议送入 Codex/Claude/Cursor 工作流。",
+    "开源开发者工具 Cortex 登顶 Product Hunt，可把 API 规范转为文档、多语言 SDK 和 MCP Server。"
+  ],
+  "sources": [
+    "https://sakana.ai/fugu-max-release/",
+    "https://www.producthunt.com/contests/gpt-6-astra-challenge",
+    "https://www.digitaljournal.com/pr/news/globenewswire/post-bridge-lands-inside-chatgpt-1368259414.html",
+    "https://www.martechai.com/other-news/indexly-launches-ai-marketing-stack-for-agencies-to-manage-geo-and-search-3233.html",
+    "https://news.ycombinator.com/item?id=49673524",
+    "https://hunted.space/dashboard/cortex-25"
+  ],
+  "next_watch": [
+    "跟踪 ChatGPT/Claude/MCP 入口为垂直小 SaaS 带来的注册和付费转化效果。",
+    "观察 GPT-6 Astra Challenge 获奖项目中是否出现可复制的垂直 Agent 或营销/运营自动化产品。",
+    "持续关注 GEO/AI搜索可见性工具从监控报表走向 Agent 自动整改的产品化机会。",
+    "跟踪传统软件 API-to-MCP 改造需求是否形成 FDE 可交付服务包。",
+    "观察 Fugu 多档位及安全专用模型是否出现私有化部署、行业微调与安全测试案例。"
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "events": [
+      {
+        "event": "10月29日，加拿大多伦多Skillfully上线AI agent skills平台：作者、顾问、专家不用写代码，就能把书、方法论、咨询经验封装成「AI技能」，直接在ChatGPT和Claude内部按订阅售卖，平台按「读者订阅专家方法并在AI助手里执行」的出版模式运作，首批瞄准实用类非虚构创作者",
+        "event_time": "2026-10-29 15:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "知识型个人把专业经验变成可订阅的AI技能产品，零代码、零团队、直接寄生ChatGPT/Claude生态，是标准的一人公司变现路径；和已覆盖的腾讯WorkBuddy技能收费内测不是同一件事（那是国内平台内测，这是海外第三方发行平台上线），属于新出现的分发通道。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.einpresswire.com/article/952698782/skillfully-launches-platform-to-help-authors-create-and-sell-ai-agent-skills",
+      "https://bookspressreleases.com/agp-article/952851103-skillfully-launches-platform-for-authors-to-sell-subscription-ai-skills"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "10月29日下午，中国计算机行业协会超级个体（OPC）工作委员会在上海张江科学城揭牌，首批公布九项行业标准制定清单（含OPC职业技能人才评价与能力等级评价、OPC服务能力评价、AI智能体安全可信、AI就业指导服务、高职超级个体专业建设、超级个体数据资产化等），以OPC能力评价和职业技能等级标准为切入口、年内形成草案；同时披露《全国OPC发展观察报告（2026）》数据：2026年上半年全国OPC社区从95个激增至618个，覆盖24省75城，杭州AI+OPC企业已超2000家，工委会已吸纳34家委员单位",
+        "event_time": "2026-10-29 22:13",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "OPC从地方试点进入国家级行业自律框架，直接催生「OPC能力评价与认证培训」「AI工具选型评估推荐」「企业—超级个体供需对接」三类新服务生意；社区数量半年从95个涨到618个，说明配套服务的市场基数在快速变大。和10月29日已覆盖的浙江四地OPC试点政策是不同事件（那是省级政策文件，这是全国性行业组织与标准清单）。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://news.qq.com/rain/a/20261029A0DYRQ00"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "10月29日阿里云开发者社区发布OPC案例：一名女作家用AI做「一人内容工厂」，20个月以21个笔名出版371本书、卖出超100万册，2026年至10月收入突破100万美元（约668万元人民币）；同期她公开的「卖铲子」业务更可核——代写书稿210-260美元/本、服务约2400名作者",
+        "event_time": "2026-10-29 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "一人+AI把内容生产做成工厂级产能，收入结构分两层（自有书稿收入+对外代写服务），是典型的小众内容变现样本；其中代写210-260美元/本这条口径公开可核，比卖书收入更可信，对个人做垂类内容服务有直接参考价值。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1776448"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "10月29日英伟达宣布Nemotron 3.5 Transcribe开放权重语音模型已支持RTX Spark，可在本地完成语音转录、说话人识别和40种语言翻译，Liquid AI的LFM3系列也支持本地运行与微调，并新增GPU资源管理可在前台应用与后台AI智能体间分配算力；RTX Spark笔记本由华硕、戴尔、惠普、联想、微软、微星推出，起售2599美元、最高128GB统一内存。次日（10月30日）中信建投研报判断端侧有望成为AI的下一个浪潮，价值在隐私保护、即时响应、低成本和主动响应",
+        "event_time": "2026-10-29 07:38",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "开放权重语音模型落到消费级笔记本，意味着本地语音转写、会议纪要、方言/小语种翻译这类原本依赖云API的场景可以做成离线工具或私有化交付，正好是一人公司能接的垂类小生意（尤其对隐私敏感行业）；研报侧的端侧判断给出趋势背书。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/newsflashes/4046159216153481",
+      "https://www.yicai.com/news/103417222.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "10月29日36氪披露AI视频公司Runway的三层生意结构：除API和订阅外，还把自研闭源模型（如Gen-4.5）授权给企业，企业可自行私有化部署、用自己的数据微调，产生的商业收入全归企业、Runway只收授权费；其ARR已从4月的1亿美元涨到9月初接近2亿美元，移动端近30天月流水约270万美元，并已进入Anthropic的Claude Marketplace",
+        "event_time": "2026-10-29 10:20",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "「模型授权+企业自部署微调、商业收入归客户」是一条被验证的中间路线，给一人公司/小团队留出中间层生意：帮中小企业选模型、做私有化部署、按行业数据微调、把生成能力接进实际工作流并收交付费——正是FDE式落地服务的机会窗口。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4045578693416073"
+    ]
+  }
+]

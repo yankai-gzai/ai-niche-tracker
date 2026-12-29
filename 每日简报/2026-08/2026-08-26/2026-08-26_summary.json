@@ -1,0 +1,23 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-26",
+  "event_count": 3,
+  "key_events": [
+    "苹果8月25日发布M6芯片（首款2nm）和M5 Ultra，Mac mini起售$899，AI性能提升4倍，Mac Studio支持512GB统一内存，苹果明确定位Mac为本地AI推理工作站",
+    "杭州卖客松比赛中13岁女孩朱书浛用AI开发虚拟陪读应用'在场'，3天获近90份订单净收入超1.8万元，验证AI教育监督工具的真实付费需求",
+    "海艺剧场AI短剧平台上线运营，整合MiniMax H3/Seedance 2.0/2.5多模型，视频生成成本低至0.2元/秒，一集5分钟短剧生成成本约90元，零基础可用"
+  ],
+  "sources": [
+    "apple.com.cn",
+    "arstechnica.com",
+    "macstories.net",
+    "tech.ifeng.com",
+    "m.sohu.com",
+    "xhby.net"
+  ],
+  "next_watch": [
+    "M6 Mac mini发售后本地大模型实际运行表现，32GB内存可运行模型上限",
+    "AI虚拟陪读/学习监督工具赛道是否出现模仿者和产品化趋势",
+    "海艺剧场实际出片质量反馈，与Filmora.TV/TapNow等竞品成本对比"
+  ]
+}

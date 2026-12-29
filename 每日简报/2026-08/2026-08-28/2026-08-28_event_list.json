@@ -1,0 +1,54 @@
+[
+  {
+    "events": [
+      {
+        "event": "谷歌8月27日正式发布Gemini Omni 1.1 Flash视频生成模型，支持场景无缝延伸（最长40秒）、首尾帧插值控制镜头运动、360p快速预览+4K最终输出，已通过Gemini API和Google AI Studio向开发者开放",
+        "event_time": "2026-08-27 23:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Gemini Omni 1.1 Flash是专业级AI视频生成工具的重大升级，首次实现4K直出+场景延伸+镜头精确控制三合一，直接降低个人/小团队制作专业级视频内容的门槛。与历史已覆盖的Gemini 3.5 Transcribe（语音模型）完全不同，是独立的视频生成新模型。对一人公司而言，可基于此提供AI视频后期增强服务、短视频批量制作、品牌TVC级内容生产等新赛道。",
+    "source_type": "official",
+    "support_urls": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-omni-1-1-flash/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-creative-controls-google-flow/",
+      "https://sqmagazine.co.uk/adobe-photoshop-ai-assisted-editor/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "阿里8月26日晚发布并开源Qwen3.8-Flash（125B总参/6B激活参数），采用下一代Qwen4架构先导预览，训练成本较Qwen3.7-Plus降近90%，API定价1元/百万Token输入、3元/百万Token输出，性能超越Claude Opus 4.6",
+        "event_time": "2026-08-26 23:00",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "智谱8月26日晚发布并开源GLM-5.3-Flash（320B总参/18B激活参数），确认就是此前在海外匿名刷屏的Ox Alpha模型，原生多模态、自主拆解复杂目标调用工具完成工作流，已开放API和ZCode编码平台",
+        "event_time": "2026-08-26 22:25",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "两大国产旗舰Flash模型同日发布，将API调用成本压到史低（Qwen3.8-Flash仅1元/百万Token），且均开源可本地部署。对一人公司/小团队意味着：AI应用的推理成本断崖式下降，此前因成本不可行的AI应用（如实时客服Agent、批量文档处理、自动化工作流）现在变得利润空间极大。特别是Qwen3.8-Flash用6B激活参数超越Claude Opus 4.6，验证了'小模型大能力'路线，为个人开发者打开超低成本AI SaaS赛道。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://tech.ifeng.com/c/8vvgqvFRDWv",
+      "https://www.alibabacloud.com/blog/alibaba-releases-qwen3-8-flash-with-innovative-model-architecture-delivering-optimal-price-performance_603503",
+      "https://www.163.com/tech/article/L5B02LT100097U7T.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Adobe 8月27日为Photoshop正式上线'AI Assisted Editor'测试版，支持自然语言提示词驱动图像编辑，Prompt to Edit功能可同时调用Google/OpenAI/Black Forest Labs/Adobe Firefly四家模型，新增AI标记、提示词蒙版、非破坏性光线调整等功能",
+        "event_time": "2026-08-27 22:05",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Photoshop占全球专业图像编辑市场绝对主导地位，AI Assisted Editor让不会PS的人也能用自然语言完成专业修图。对一人公司的机会：1）'AI修图培训'新赛道——教传统设计师/电商美工转型使用AI编辑流程；2）'AI修图代工'效率翻倍——一人可接原来需要3-5人的修图单量；3）基于Prompt to Edit的电商主图批量制作服务。与历史已覆盖的微信小微AI修图功能（C端灰度）完全不同，这是Adobe专业级工具的新能力。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.digitaltrends.com/computing/photoshop-is-getting-a-separate-ai-editor-for-people-whod-rather-prompt-than-learn-photoshop/",
+      "https://www.donews.com/news/detail/8/6688522.html"
+    ]
+  }
+]

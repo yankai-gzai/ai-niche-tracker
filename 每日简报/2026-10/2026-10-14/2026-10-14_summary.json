@@ -1,0 +1,31 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-14",
+  "event_count": 5,
+  "key_events": [
+    "张家口经开区模数空间OPC创业社区订单池模式：免费工位+算力券+四赛道派单，已聚24家一人公司；林凯峰轩染科技120分钟AI短剧4万元首单、开业一个多月两部剧进账8万多、扩到12人",
+    "红果整治高频AI脸倒逼买脸合规生意：深圳ActID、成都New Claw等平台素人肖像授权99-500元/部，新爪AIGC 511条素材报价500-10000元、平台抽成约30%；《宝庆码头》37人授权、12集投入超200万元",
+    "卖脸兼职调查：普通人单部授权约100元、专业演员500-10000元，有银行职员3天赚2500元宣传口径，但业内指需求集中于明星网红、普通人一单未接普遍且有肖像泄露风险",
+    "智谱Z.ai发布法律垂域模型GLM-Legal（基于GLM-5.3-Flash）：Harvey LAB 19.2%全通过率、较基座+12.5pp，LegalBench/PLawBench比肩闭源旗舰，gated beta，上Hacker News热榜",
+    "漳州琨擎启序成立不到半年靠自研AI工具做TikTok中视频计划账号矩阵，单账号收益1000美元/月（福建省政府网报道）",
+    "a16z首份按月收入Top50 toC AI应用榜：TOPVIEW靠数字人拿起/穿上商品拿下欧莱雅安踏Anker、完成850万美元A轮；Evoto影棚精修5-10美分/张；Reface系BitePal月流水300万美元；n8n ARR约1亿美元"
+  ],
+  "sources": [
+    "https://hebei.ifeng.com/c/8xBy5g2Yhrg",
+    "https://e.gmw.cn/2026-10/12/content_39040528.htm",
+    "https://politics.gmw.cn/2026-10/13/content_39042481.htm",
+    "https://36kr.com/p/4022967370764168",
+    "https://z.ai/blog/glm-legal",
+    "https://www.marktechpost.com/2026/10/13/zai-glm-legal-harvey-lab-legal-ai-model/",
+    "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202610/t20261013_7223950.htm",
+    "https://www.itopmarketing.com/info23549"
+  ],
+  "next_watch": [
+    "各地OPC/AI创业社区订单池模式扩散情况、订单结算周期与小团队实际毛利",
+    "面孔授权平台素人真实成交率、授权协议合规细则及监管动向",
+    "GLM-Legal开放自助API或开源时间表，及法律垂直封装小团队案例",
+    "数字人持商品/穿戴展示能力是否被可灵即梦等通用工具快速平权",
+    "TikTok中视频计划补贴政策变化与AI矩阵账号封号风险",
+    "Step 5在10月15日开源后的实测、部署成本与垂直封装机会"
+  ]
+}

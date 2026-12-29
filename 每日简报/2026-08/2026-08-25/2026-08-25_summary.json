@@ -1,0 +1,22 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-25",
+  "event_count": 3,
+  "key_events": [
+    "阿里巴巴于8月24日正式上线Wan3.0视频生成大模型，首推文档转视频能力，支持doc/xls/ppt/pdf/md等办公文档直接作为输入，单次可生成30秒视频，输出分辨率达1080p",
+    "GitHub Trending项目ai-job-search于8月23日上榜，基于Claude Code构建的AI求职框架，支持评估职位、定制简历、撰写求职信、准备面试全流程",
+    "8月24日行业报告显示Claude Code工作场所使用率从2025年初的3%跃升至2026年中期的39%，超越GitHub Copilot(21%)成为开发者首选AI编程工具"
+  ],
+  "sources": [
+    "help.aliyun.com",
+    "eweek.com",
+    "ainave.com",
+    "github.com",
+    "digitaltoday.co.kr"
+  ],
+  "next_watch": [
+    "Wan3.0文档转视频的实际用户反馈和企业级定价策略",
+    "Claude Code生态爆发后的插件市场和第三方服务机会",
+    "AI求职类垂直应用的用户付费意愿和转化数据"
+  ]
+}

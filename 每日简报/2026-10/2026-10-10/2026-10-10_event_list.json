@@ -1,0 +1,64 @@
+[
+  {
+    "events": [
+      {
+        "event": "Manus母公司蝴蝶效应宣布完成超5亿美元（约33.5亿元人民币）新一轮融资，博裕投资、IDG资本领投，腾讯、红杉中国、真格基金继续加持，为国内AI Agent原生创业公司迄今最大单笔融资，目标估值约40亿美元",
+        "event_time": "2026-10-08 15:05",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Manus是通用Agent赛道标杆，其ARR在不到一年内从约1亿美元涨到4-5亿美元，这笔国内Agent最大单笔融资验证了Agent应用层的付费市场，对一人公司/小团队判断Agent赛道窗口和配套服务（技能包、垂直工作流、代部署）有直接参考价值",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4017148924350598",
+      "http://news.qq.com/rain/a/20261008A09BO400",
+      "https://cj.sina.com.cn/articles/view/1887344341/707e96d502001we5u"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "彭博社报道TypeSafe AI完成约8.7亿美元融资、估值达75亿美元，a16z领投、红杉与DCVC跟投；其9月15日发布的Jev是非文本决策模型（System One），单次调用0.114秒、约0.000081美元，自称已被三分之一财富500强企业采用、扣除成本后已盈利，团队仅约20人",
+        "event_time": "2026-10-09 09:21",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Jev把“结构化决策”从通用大模型里单独拆出来，比同档LLM快约193倍、便宜约444倍，20人团队靠一个小切口模型做到75亿美元估值并已盈利，说明高频决策/判断类任务的垂直模型与封装层是小团队可切入的新机会，LangChain已用其做Agent评估器，生态刚起步",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://runtimewire.com/article/typesafe-jev-reported-870m-financing",
+      "https://superintelligencenews.com/ai-fields/large-language-models/non-text-ai-jev-raises-870m/",
+      "https://cloud.tencent.com/developer/article/2756623"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "前Square工程师Brandon Thomas带4人团队用Claude Opus 5.5和Rust连造7款开源应用（ArtCraft项目，MIT/Apache-2.0），分别对标Photoshop、Illustrator、Premiere、Lightroom、After Effects、InDesign和Acrobat Pro，项目登上GitHub热榜，目前为早期Alpha版",
+        "event_time": "2026-10-09 00:45",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "4人小团队靠AI编程快速复刻Adobe全家桶并开源走红，是“vibe coding+老牌订阅软件替代”的真实样本，对小团队做垂直设计工具、开源+增值服务变现及教程/接单生态有直接示范意义",
+    "source_type": "official",
+    "support_urls": [
+      "https://github.com/storytold/artcraft",
+      "https://36kr.com/p/4018489962565769"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "95后双学位创业者解散4人团队单干做AI作文批改工具：注册用户突破2万、付费转化率13-14%（行业均值约10%），订阅收入两个月翻一倍、月入近5万元，主打K12语文/英语老师批改刚需",
+        "event_time": "2026-10-08 10:09",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "真实一人公司变现案例，一人+AI做出2万用户、月入近5万的垂直教育工具，证明K12老师刚需+订阅制是小团队可复制的路径，数据具体、门槛清晰，符合用户要真实案例和落地方案的偏好",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1768450",
+      "https://cloud.tencent.com/developer/article/2756430"
+    ]
+  }
+]

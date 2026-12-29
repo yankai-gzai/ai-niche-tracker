@@ -1,0 +1,30 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-12-27",
+  "event_count": 6,
+  "key_events": [
+    "12月26日 Antigravity Apps 开放从远程 Agent 一键部署带 Cloud Run、Firestore 与 Google 登录的线上应用，符合条件的个人 Pro/Ultra 账号最多10个免费应用，发布帖与文档资格口径有分歧",
+    "12月26日 figoca 首次在 TrustMRR 挂牌要价35,000美元，Stripe 核验 MRR 616美元、47订阅，主打「送评回本测算」",
+    "12月26日 BULKR 首次挂牌要价34,900美元，RevenueCat 核验 MRR 1,550美元、472订阅、试用转付费38%，创始人自述养不活全职",
+    "12月26日 PlaySafe 的 Stripe 核验账本更新：累计44,672美元、MRR 756美元、67订阅，靠约15欧元代寄 SACEM 挂号解约信获客，但不担保 SPRE 邻接权",
+    "12月26日 OpenRouter 上 DeepSeek V4.1 Flash 输入 $0.13→$0.05、缓存输入 $0.002→$0.018（每百万 tokens），官方直连价未同步下调",
+    "12月27日央视新闻披露广州互联网法院生效判决：博主将1700字文档交AI扩写成约1.5万字长文、标原创未标AI，判赔1万元"
+  ],
+  "sources": [
+    "https://antigravity.google/docs/apps",
+    "https://news.qq.com/rain/a/20261227A08BNQ00",
+    "https://trustmrr.com/startup/figoca",
+    "https://makergain.com/en/reports/playsafe-analysis",
+    "https://trustmrr.com/startup/bulkr",
+    "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=779515208636558562&channelId=1215",
+    "https://makergain.com/zh",
+    "https://usagebox.com/tools/ai-price-tracker",
+    "https://aiagentswatch.com/posts/deepseek-v4-1-flash-pricing"
+  ],
+  "next_watch": [
+    "Google 何时统一 Antigravity Apps 的口径：Varun Mohan 说「所有用户」，官方文档仍限个人 Google AI Pro/Ultra；看免费档与 Plus 账号能否在 1 个月内拿到部署入口",
+    "figoca 的 35,000 美元挂牌是否成交，Stripe 核验订阅数能否从 47 涨到 100；若 1 个月无成交，说明高倍数要价仍无人接",
+    "PlaySafe 的 SPRE 邻接权争议是否出现书面担保或判例，67 个活跃订阅在下一次核验里是增是减",
+    "OpenRouter 上 DeepSeek V4.1 Flash 缓存输入价能否从 $0.018/百万回落，DeepSeek 官方直连峰谷价是否同步调整"
+  ]
+}

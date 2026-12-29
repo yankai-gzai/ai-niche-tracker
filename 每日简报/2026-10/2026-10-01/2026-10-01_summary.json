@@ -1,0 +1,28 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-01",
+  "event_count": 5,
+  "key_events": [
+    "AI虚拟生物「妙脆角猫」全网播放超22亿：从网友P图玩梗到AI连续剧世界观，头部账号「咪的妙脆角」268.6万粉、星图植入6.8万/条定制9.8万/条，衍生刀盾狗等角色并走向周边",
+    "西班牙Magnific（原Freepik）披露2.3亿美元ARR、超100万付费用户、月访问1亿、持续盈利且未拿风投：不自研模型，做模型无关的视觉创意编排层，接入40+模型且中国模型（可灵/Seedance/MiniMax/阿里）为主力",
+    "Sensor Tower：Meta Muse上线22天美国下载破500万、连续12天App Store免费榜第一，快于ChatGPT（56天）/Grok（103天）/Claude（492天）；腾讯Handy Bot、字节小豆（Spell）、阿里我的千问同期加速入场",
+    "美妆内容转向AI命中率打法：AI抓热点+卖点标准化批量测试，中顺洁柔一组内容21小时→5小时，24条跑出3条爆品、两周起10万粉号；AI Persona预筛结果与真实A/B测试一致",
+    "柏林Restate获2000万美元A轮（累计2700万）：Agent持久化工作流（durable execution）引擎，崩溃断网可续跑，对标Temporal"
+  ],
+  "sources": [
+    "https://36kr.com/p/4004352908054401",
+    "https://cd.nbd.com.cn/articles/2026-09-29/4594760.html",
+    "http://m.nbdpress.com/articles/2026-09-30/71976.html",
+    "https://m.ithome.com/html/1008959.htm",
+    "https://m.huxiu.com/article/4894574.html",
+    "https://www.unite.ai/restate-raises-20m-series-a-to-build-durable-infrastructure-for-ai-agents/",
+    "https://worldnl.com/restate-secures-20m-to-build-durable-infrastructure-for-ai-agents-510773.html"
+  ],
+  "next_watch": [
+    "字节小豆、腾讯Handy Bot正式上线时间与技能/连接器开放规则，早期生态卡位窗口",
+    "妙脆角猫等AI梗IP的周边授权与商标归属，新AI热梗生物的涌现",
+    "Magnific模式在国内垂直品类的复制情况，模型厂给应用层伙伴的分成条件",
+    "AI批量内容流水线打法向美妆外行业渗透及代运营付费数据",
+    "Agent持久化/可靠性需求在常驻Agent放量后的企业采购与开源采用动态"
+  ]
+}

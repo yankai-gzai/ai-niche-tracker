@@ -1,0 +1,25 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-25",
+  "event_count": 4,
+  "key_events": [
+    "Meta Connect推出Horizon Create/Studio两款AI游戏生成工具，提示词在手机上做完整2D/3D手游，FB/IG信息流即点即玩分发，支持游戏内变现和Horizon创作者基金",
+    "Meta高管Friedman承认Muse产品设计受开源框架OpenClaw启发但代码自研；OpenClaw累计超38.7万GitHub星，为史上增长最快代码库之一，开源Agent范式获大厂背书",
+    "AI法律OPC按结果收费（没赔到不收）：两个月营收6万元、40+付费案件，客单价中位1488元，获客成本10元，毛利率65%",
+    "抖音创始团队成员创办数美万物，通过造好物/Hitems+自研图生3D+广东供应链，打通AI设计到实物生产交易闭环"
+  ],
+  "sources": [
+    "https://www.digitaltrends.com/gaming/meta-will-let-you-create-games-from-simple-ai-prompts-right-on-your-phone/",
+    "https://finance.sina.com.cn/tech/digi/2026-09-25/doc-inisyywf7815797.shtml",
+    "https://www.unite.ai/meta-introduces-horizon-create-and-horizon-studio-ai-game-tools/",
+    "https://36kr.com/p/3997075859935105",
+    "https://developer.cloud.tencent.com/article/2750483",
+    "https://letschuhai.com/72ea5b13"
+  ],
+  "next_watch": [
+    "Horizon Create/Studio正式开放时间及游戏内变现、创作者基金分成细则",
+    "Muse带火后OpenClaw生态是否出现模板/托管/垂直方案等第三方服务",
+    "AI法律按结果收费模式是否向其他行业复制",
+    "数美万物Hitems平台AI创作者真实出单与分成数据"
+  ]
+}

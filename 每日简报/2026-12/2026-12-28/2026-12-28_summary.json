@@ -1,0 +1,32 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-12-28",
+  "event_count": 6,
+  "key_events": [
+    "12月28日《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共6章81条，建立分级分类治理机制并对关键人工智能的治理作特别规定，全文与施行时间未公开",
+    "12月28日小米推出 Xiaomi MiMo Token Plan 固定月费套餐，Lite 39元、Standard 99元、Pro 329元、Max 659元，官方文档列41亿至820亿Credits并支持mimo-v2.6-pro/flash，AASTOCKS所述MiMo-V2-Pro与官方口径有分歧",
+    "12月27日 MIT 开源项目 0x0funky/agent-sprite-forge 连发 v1.1.0—v1.1.2，新增「Moves from words」让图像模型直接画关键帧和中间帧，官方实测单Codex订阅5到11分钟出一个动作；12月28日单日+770星、总星8,907居日榜第2",
+    "12月28日 GitHub 日榜第4是 sergebulaev/linkedin-skills，单日+679星、总星7,997、上升7位，MIT许可，内置12个Claude Code与Codex技能用于起草领英帖子、评论与分析信息流；同日13个项目合计新增9,455星",
+    "12月28日 WhyItEarns 按 TrustMRR 支付后台核验 Heyron MRR 13,986美元、480活跃订阅，SoloBiz 12月20日曲线显示其4月见顶62,946美元后连跌七个月；创始人自述预售617人付款、270人转29美元创始会员，无第三方核验",
+    "12月28日 WhyItEarns 月报汇总239个支付验证产品月收入中位数9,303美元、本月新增+0，列渠道的89个产品里56%靠SEO；MissumAI 引TrustMRR记录通用AI设计工具Kodo MRR 1,231美元、近30天1,177美元"
+  ],
+  "sources": [
+    "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+    "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0",
+    "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2",
+    "https://repowatch.top/en/daily/2026-12-28",
+    "https://github.com/sergebulaev/linkedin-skills",
+    "https://whyitearns.com/zh/p/heyron",
+    "https://solobiz.cc/zh/stories/robby-houston",
+    "https://missumai.com/p/kodo",
+    "https://whyitearns.com/zh/monthly",
+    "https://www.aastocks.com/sc/stocks/news/aafn-con/now.1516087/ipo-news/aafn",
+    "https://mimo.mi.com/docs/zh-CN/price/token-plan"
+  ],
+  "next_watch": [
+    "人工智能法草案全文公开后，「关键人工智能」的认定范围，以及是否把已备案的小应用纳入分级目录",
+    "小米 MiMo Token Plan 39元 Lite 档在真实编程任务下能跑多少轮，以及 AASTOCKS 所述 MiMo-V2-Pro 与官方文档 mimo-v2.6-pro 的口径分歧何时统一",
+    "Agent Sprite Forge 的 Godot / Aseprite / Tiled 导入能否从解析层检查走到真实引擎回读通过，以及 12月28日单日 +770 星的热度一周后能否留住",
+    "Heyron 支付核验 MRR 能否止跌，12月28日的 480 订阅与 12月17日约 510 订阅之间的差额，在下一次快照里是继续缩小还是回补"
+  ]
+}

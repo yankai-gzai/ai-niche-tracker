@@ -1,0 +1,27 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-25",
+  "event_count": 5,
+  "key_events": [
+    "国务院办公厅10月23日印发《关于适应人工智能技术发展助力构建就业友好型发展方式的意见》：6方面18项任务，首提AI领域就业创业新模式（开源社区创业、四种「+创业」模式、AI新职业开发、转岗培训），国办级政策首次系统定调",
+    "国产AI 3D模型Hi3D于10月23日开源V1.0（首个经生产验证的开源AI 3D模型，1536³网格、3D打印切片成功率约90%、免费商用）；赛道头部Meshy ARR 9月底破1亿美元、VAST/影眸ARR数千万美元，三家90后公司半年融资超80亿元",
+    "双11前媒体集中曝光电商AI商品图/AI模特乱象（三只手、没头、假实拍，律师称或涉虚假宣传），AI图成本仅十几元较传统一两千元压缩90%、品牌裁美工，催生AI图质检/纠错/合规新机会",
+    "全职宝妈塔塔案例：非程序员用AI批量做二三十款小程序（拍照姿势小程序3小时上线获几十万浏览），免费小工具引流+内容账号混合变现，月入超2万元",
+    "Anamana落子日本做AI短剧文化原生供给：《The Playboy Got Knocked Up》第一季算力成本仅4000美元、贡献平台25%收入、73%用户看完全部30集，第二季14天完成，区别于译制搬运的出海新打法"
+  ],
+  "sources": [
+    "https://www.gov.cn/yaowen/liebiao/202610/content_7084113.htm",
+    "https://www.cls.cn/detail/2513630",
+    "https://www.prnewswire.com/news-releases/hi3d-v1-0-goes-open-source-the-first-production-validated-open-source-ai-3d-model-302917973.html",
+    "http://www.shobserver.com/staticsg/res/html/web/newsDetail.html?id=1199804&sid=11",
+    "http://news.china.com.cn/2026-10/23/content_118746693.shtml",
+    "https://developer.cloud.tencent.com/article/2767347",
+    "https://4g.stockstar.com/detail/IG2026102300022306"
+  ],
+  "next_watch": [
+    "国办AI就业创业意见的地方配套细则：新职业目录、培训补贴、创业孵化落地城市与申报口径，OPC/AI培训服务卡位机会",
+    "Hi3D开源后社区部署、微调与基于开源3D模型的套壳工作流/素材店，AI 3D小团队服务定价",
+    "双11期间平台与监管对AI商品图虚假宣传的处置案例、是否强制AI图标注，电商智造质检功能需求验证",
+    "Anamana文化原生AI短剧模式在日本外市场（东南亚/西语）复制情况，非投流承制方真实收入"
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI于8月16日正式上线GPT-5.6多智能体v2版本，主Agent可自动把子任务委派给Sol/Terra/Luna三层模型，每个子Agent支持独立设置推理强度；Codex负责人同日披露741轮超长对话加载时间从27.62秒降至1.66秒",
+        "event_time": "2026-08-16 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "多智能体自动分层调度上线，意味着'帮企业/个人搭Agent工作流'的细分服务需求将爆发：一人公司可专门做'Agent编排咨询+落地'，按单套工作流收3000-30000元；也可做跨模型成本优化服务(帮客户把80%步骤切到便宜模型)，按节省金额分成。此前需手动选模型，现在自动分发=Agent工作流进入工业化阶段，落地服务商机会窗口打开。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://tech.ifeng.com/c/8valEJF1gP9",
+      "https://www.coindesk.cc/openai-ships-multi-agent-v2-update-adding-support-for-luna-model-101208.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "美国安全作家/开发者Daniel Miessler(danielmiessler)在GitHub开源LifeOS项目，MIT协议，定位为'Personal AI Infrastructure'(个人AI基础设施/个人AI操作系统)，打通个人目标、记忆、任务与执行链路，三层架构(PAI底层+技能+记忆)",
+        "event_time": "2026-08-15 18:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "LifeOS是'个人AI操作系统'方向的代表性开源项目，切中当下AI工具零散无法串联的痛点。变现路径清晰：① 基于LifeOS做'个人AI中枢'定制化部署服务，面向创业者/高管/自由职业者，客单价3000-15000元；② 开发LifeOS垂直插件/技能包(如目标追踪、习惯养成、个人知识库)，走GitHub Sponsors或订阅；③ 做LifeOS教程/陪跑社群，结合'一人公司'叙事吃AI+个人效率红利。Daniel Miessler自带KOL流量(1.7万跟随者)，项目热度高、窗口期短，先做服务再沉淀产品。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://github.com/danielmiessler/LifeOS"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Agent安全审计工具生态在8月16日前后集中爆发：GitHub ai-security主题出现MCP安全扫描器(检测Claude Code/Codex/MCP skills的命令注入/SSRF/凭据泄漏/提示词注入)、OpenAI官方发布codex-security仓库、VS Code上架AgentShield扩展、Checkmarx发布全球首个AI生成代码自主安全平台One Assist",
+        "event_time": "2026-08-16 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Agent安全审计是AI工程化下半场的蓝海赛道。Claude Code Auto模式默认开启后已曝出多起敏感数据访问/生产环境破坏事故(博客园8月15日报道)，开发者对Agent工具的安全审查需求暴增。一人公司/小团队切入点：① 基于现有开源扫描器做'Agent安全审计SaaS'，按项目/按扫描次数收费，客单价500-5000元/次；② 面向中小企业做Agent部署安全合规咨询(类似Web2时代的等保测评)，客单价5000-30000元/单；③ 做MCP/Agent Skills安全审计白名单服务，吃生态看门人红利。Onyx Security 4个月估值6.4亿美元已验证赛道天花板。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://open-vsx.org/extension/aiconnai-vs/agentshield",
+      "https://www.globalsecuritymag.com/checkmarx-lance-la-1%CA%B3%E1%B5%89-plateforme-autonome-pour-securiser-le-code-genere-par-l.html"
+    ]
+  }
+]

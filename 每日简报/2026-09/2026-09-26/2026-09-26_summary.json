@@ -1,0 +1,21 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-26",
+  "event_count": 2,
+  "key_events": [
+    "Google发布Gemini 3.8 Flash TTS/Flash-Lite TTS：自然语言设计音色、30秒音频克隆声音，Hume AI语音设计基准60.8分第一，AI配音/译制/有声书门槛大幅降低",
+    "Forbes披露Pocket FM数据：93%内容AI参与、成本降低约80倍，55万创作者、5人分成破百万美元，付费用户250万，12个月营收约4亿美元，单部音频剧《我的吸血鬼系统》收入近9000万美元"
+  ],
+  "sources": [
+    "https://www.geeky-gadgets.com/gemini-3-8-flash-tts-features/",
+    "https://elchapuzasinformatico.com/2026/09/gemini-3-8-tts-ia-crea-replica-voces/",
+    "https://36kr.com/p/3997184622186372",
+    "http://news.qq.com/rain/a/20260924A0CCD700"
+  ],
+  "next_watch": [
+    "Gemini 3.8 TTS API定价、商用授权及声音克隆合规边界",
+    "国内是否出现类Pocket FM音频剧平台及创作者分成政策",
+    "AI音频剧中文赛道的早期玩家和出单数据",
+    "声音克隆服务在出海译制、数字人定制场景的真实付费转化"
+  ]
+}

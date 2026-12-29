@@ -1,0 +1,51 @@
+[
+  {
+    "events": [
+      {
+        "event": "智谱8月14日正式发布新一代基座模型GLM-5.3，总参数7430亿，编程能力较GLM-5.2提升50%，CyberGym网安测试拿下开源第一，宣布两周后开源权重",
+        "event_time": "2026-08-14 13:00",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "GLM-5.3登顶8月15日ProductHunt日榜第一，成为当日最受关注的开源编码模型",
+        "event_time": "2026-08-15 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "GLM-5.3是最新开源编程模型，权重即将开放，一人公司可基于此做编程Agent定制服务、网安渗透测试服务。PH登顶验证了海外开发者需求强烈。符合'AI新工具发布+开源项目机会窗口'定义。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://www.stdaily.com/web/gdxw/2026-08/14/content_564134.html",
+      "https://36kr.com/p/3938994639617159",
+      "https://www.producthunt.com/leaderboard/daily/2026/8/15"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "DataEye发布2026年上半年AI漫剧数据：新剧突破22.19万部，破亿播放1055部（破亿率仅0.48%），市场规模预计超400亿同比增长138%，从业者突破50万",
+        "event_time": "2026-08-15 10:39",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI漫剧赛道最新行业数据揭示红海化现实（爆款率0.16%），但垂直细分如游戏角色漫剧仍有月入5万+案例。符合'AI创业真实案例和变现数据'定义，有具体数据支撑。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3938564540759430"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "DeepSeek Harness开源后插件生态爆发，发布24小时内社区带dsh-plugin标签的插件仓库达288个，所有功能可插拔设计，只做单一垂直插件即可上架生态变现，国内微信/飞书插件生态目前空白",
+        "event_time": "2026-08-15 09:17",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Harness插件生态为一人公司提供低成本变现路径（做单一垂直插件），国内生态空白意味着先发优势。符合'开源项目带来的新机会窗口'定义。注意：Harness开源本身8月13日已追踪，但'插件生态爆发+288个插件+国内空白'是新的事实增量。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com:443/article/1755970"
+    ]
+  }
+]

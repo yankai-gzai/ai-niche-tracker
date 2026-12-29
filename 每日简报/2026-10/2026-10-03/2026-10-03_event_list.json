@@ -1,0 +1,61 @@
+[
+  {
+    "events": [
+      {
+        "event": "Meta正式开源Muse Gadgets：发布ESP32固件和Linux设备SDK，开发者可把Muse个人智能体接到显示屏、按钮、传感器和执行器上自制AI外设，同时推出免费的Muse Home Link USB-C设备将Muse接入家庭网络（美国订阅用户限量免费）",
+        "event_time": "2026-10-02 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂（Meta）开放平台+开源硬件SDK带来的新机会窗口：ESP32+树莓派门槛极低，小团队/创客可围绕Muse生态做AI外设套件、DIY教程、成品硬件销售和智能家居集成服务，有明确变现路径；属于'大厂开源项目催生新赛道'的关注方向，与此前已覆盖的Muse下载量、Muse小企业版等事件是不同的全新官方动作。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.unite.ai/meta-open-sources-muse-gadget-sdks-for-diy-ai-hardware-devices/",
+      "https://www.digitaltrends.com/computing/meta-now-lets-you-build-your-own-ai-gadgets-running-muse-agent-for-free/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Suno正式推出Speech公测版：号称首个把人声旁白和原创背景音乐生成在同一条音轨里的音频模型，用户输入文案即可生成带配乐的口播音频，支持Simple/Advanced模式、最长8分钟，经一个月小范围测试后在网页端和移动端向所有用户开放",
+        "event_time": "2026-10-02 04:35",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI新工具首发且有直接变现机会：一条指令同时出旁白+配乐，短视频博主、播客、有声书、广告口播、知识付费课程的配音成本被进一步打平，小团队可借此做配音代制作、有声内容批量生产或垂直音频号，符合用户'新玩法、新模式、可落地变现'的偏好。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.unite.ai/suno-launches-speech-beta-pairing-voice-and-music-in-one-model/",
+      "https://www.progressiverobot.com/2026/10/02/suno-speech-ai-voice-music-spoken-word-beta/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Napster联合创始人Sean Parker与CEO Prem Akkaraju首次公开Stability AI转型方向：公司拿到索尼、华纳、环球参与的7600万美元融资并授权其曲库训练，已发布三款音频模型和配套AI音乐编辑软件（Stable Audio 3.0，开放权重），可按文字提示生成整段乐器音轨，后续还支持哼旋律、嘴打节奏引导生成",
+        "event_time": "2026-10-02 16:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "版权曲库授权+开放权重音频模型，给小团队带来合规AI音乐工具的新机会窗口：可用开放权重模型做本地化部署、编曲辅助工作流、短视频/广告配乐服务，且因全部训练数据已授权，规避版权风险，适合做音乐人生意的小团队；与Suno Speech是不同公司、不同模式的独立事件。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.aphnetworks.com/news/32298-sean-parker-rebuilding-stability-ai-around-music",
+      "https://www.aitoolsoasis.com/en/news/stability-ai-rebuilds-around-music-with-76m-sony-warner-1790978425556"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "真实OPC案例披露：一名21岁大四学生用AI编程工具一周做出吉他音色参数查询工具（选歌后AI拆解失真/混响/延迟整条音色链，输出适配3600多款设备、5万多首歌的参数配方），上线首月仅卖出6份，靠每天3条垂直内容零广告冷启动，半年后滚动四周流水约2.5万美元、15万吉他手在用",
+        "event_time": "2026-10-02 10:38",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI创业真实案例且有明确变现数据：完美符合用户偏好的'具体人群+具体痛点+小团队可复制'路径（把老师傅隐性经验结构化、AI一周出V1、垂直内容当漏斗、订阅制收费），并给出从首月6份到月流水18万的完整踩坑过程，可直接指导用户复制到其他'经验玄学型'垂直查询工具。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1767594"
+    ]
+  }
+]

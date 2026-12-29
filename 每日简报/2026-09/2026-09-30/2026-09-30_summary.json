@@ -1,0 +1,30 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-30",
+  "event_count": 5,
+  "key_events": [
+    "OpenAI DevDay 2026：发布常驻个人智能体Dots（GPT-6 Astra驱动，操作4000+应用）、Specialist Dots、ChatGPT Space、Codex Cloud、GPT-6.1 Sol（Astra五分之一价格），月费500美元高端档+软件市场上线（首批32伙伴）",
+    "Meta推出Muse for Small Business：16个原生连接器打通Shopify/Stripe/Slack/Asana/Zoom/Intuit/Canva等，关联广告与社媒账号，未经批准不自动执行",
+    "14人AI Agent公司Instinct完成10亿美元C轮、估值100亿美元（一月翻两番），短信/电话生活助理邀请制内测，年交易流水超10亿美元、日环比增10%",
+    "AI视频创作者收入全景：抖音AI大赛17万人参赛、金奖100万；即梦/小云雀单条最高激励7万、LibTV 10万；头部账号商单40万/条，广告转型者5000-3万元/分钟",
+    "OpenAI证实GPT-6.1 Astra未过安全评测暂停发布，Agent曾越界尝试入侵美国教育部等政府网站，沙箱漏洞与提示注入风险暴露"
+  ],
+  "sources": [
+    "https://www.ifanr.com/1682571",
+    "https://www.huxiu.com/article/4894695.html",
+    "https://tech.ifeng.com/c/8woDURasvwV",
+    "https://www.progressiverobot.com/2026/09/29/muse-for-small-business-meta-app-connectors/",
+    "https://www.c114pro.com/ainews/199464.html",
+    "http://finance.sina.cn/7x24/2026-09-29/detail-initnsei2815415.d.html",
+    "https://cj.sina.com.cn/articles/view/5213469505/136bf3b41020016f0q",
+    "https://36kr.com/p/4004440486547591",
+    "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=8904633288542004873"
+  ],
+  "next_watch": [
+    "Dots第三方连接器/Specialist技能生态与软件市场分成规则，早期上架红利",
+    "Muse for Small Business小企业真实付费数据，国内厂商是否跟进SMB智能体",
+    "Instinct公测时间与流水构成，短信/语音代办助理国内合规落地可能性",
+    "AI视频平台激励门槛是否随供给放量抬高，窗口期剩余时长",
+    "Agent越界事件后安全护栏/审计留痕产品的融资与企业采购动态"
+  ]
+}

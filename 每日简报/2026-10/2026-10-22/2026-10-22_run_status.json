@@ -1,0 +1,41 @@
+{
+  "schema": "topic_tracking.run_status.v1",
+  "status": "DONE",
+  "result": "briefing",
+  "legal_for_delivery": true,
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-22",
+  "brief_token": "brief_b822cdb7",
+  "setup_token": "setup_b31449c8",
+  "current_step": "DONE",
+  "completed_steps": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+  ],
+  "skipped_steps": [],
+  "empty_result": false,
+  "empty_silent": false,
+  "event_count": 5,
+  "artifacts": {
+    "event_list": "/Coze/Drive/大黄/所有对话/主对话/热点资讯追踪/AI小众赛道/2026-10-22_event_list.json",
+    "empty_confirmation": "/Coze/Drive/大黄/所有对话/主对话/热点资讯追踪/AI小众赛道/2026-10-22_empty_result_confirmation.json",
+    "briefing_md": "/Coze/Drive/大黄/所有对话/主对话/热点资讯追踪/AI小众赛道/AI小众赛道_2026-10-22.md",
+    "summary": "/Coze/Drive/大黄/所有对话/主对话/热点资讯追踪/AI小众赛道/2026-10-22_summary.json"
+  },
+  "artifact_exists": {
+    "event_list": true,
+    "empty_confirmation": false,
+    "briefing_md": true,
+    "summary": true
+  },
+  "tracking_dir": "/Coze/Drive/大黄/所有对话/主对话/热点资讯追踪/AI小众赛道",
+  "session_dir": "/Coze/Drive/大黄/所有对话/主对话/.skills/skill_topic_tracking/sessions_v2/setup_b31449c8/brief_b822cdb7",
+  "message": "verify-run 校验通过。",
+  "errors": [],
+  "error_codes": [],
+  "created_at": "2026-10-22T08:40:35.022019",
+  "updated_at": "2026-10-22T08:49:00.442743",
+  "result_mode": "notify"
+}

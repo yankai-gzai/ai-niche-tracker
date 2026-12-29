@@ -1,0 +1,23 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-02",
+  "event_count": 4,
+  "key_events": [
+    "OpenAI在ChatGPT全球上线虚拟试穿和商品收藏功能，用户可上传自拍、全身照或商品截图生成服装/配饰试穿效果，并把商品与试穿图存入资料库",
+    "Meshy宣布ARR突破1亿美元，不到两年从100万美元增长100倍，注册用户超1500万、企业和学校客户超3000家、累计生成3D模型超1亿个，并同步推出iOS和Android应用",
+    "Photon获得450万美元种子轮融资，提供iMessage、WhatsApp、SMS、邮件和语音等消息渠道的AI Agent开发基础设施",
+    "微软发布MAI-Transcribe-2-Streaming、MAI-Voice-2.1和MAI-Voice-2.1-Flash，补齐60种语言实时转写、23种语言跨语言同一声线合成和低延迟语音输出能力"
+  ],
+  "sources": [
+    "https://www.engadget.com/2275295/chatgpt-can-now-help-you-virtually-try-on-clothes/",
+    "https://www.prnewswire.com/news-releases/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years-302894078.html",
+    "https://techfundingnews.com/vercel-backed-photon-raises-4-5m-to-put-ai-agents-inside-imessage-and-whatsapp/",
+    "https://news.microsoft.com/source/latam/company-news-es/nuestro-primer-modelo-de-transcripcion-de-streaming-debuta-en-el-numero-1-en-analisis-artificial/"
+  ],
+  "next_watch": [
+    "ChatGPT虚拟试穿的移动端和网页端实际体验，以及商家自有商品接入规则",
+    "Meshy移动端带动的3D打印、游戏资产、电商3D展示和教育素材服务机会",
+    "Photon等消息渠道Agent SDK、计费能力和早期设计伙伴进展",
+    "微软低延迟语音模型在教育、客服、外贸和本地生活语音Agent中的落地案例"
+  ]
+}

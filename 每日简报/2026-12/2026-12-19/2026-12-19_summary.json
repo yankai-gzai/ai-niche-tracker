@@ -1,0 +1,33 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-12-19",
+  "event_count": 6,
+  "key_events": [
+    "12月19日张家口印发OPC八项举措：首次入驻市级OPC社区一次性领5000元算力券，稳定经营满半年按算力/数据费用30%补贴、年度算力最高100万元、数据最高50万元，社区工位首年免费次年半价，试行期一年",
+    "12月19日厦门词元出海措施公开征求意见至12月25日：算力投入补贴最高不超过50%、每家每年最高不超过1000万元，OPC出海生态社区分三档最高500万/200万/100万元；同日雄安办OPC专场解读算力券与场景补贴申报路径",
+    "12月19日The AI Receipts更新一人公司收入表：17家一人AI生意月经常性收入中位数12800美元，Stencil AI月收入49200美元、1800订阅、每订阅约28美元（TrustMRR支付数据核验），CallCloud每订阅约170美元",
+    "12月18日腾讯云第95个OPC案例：不会写代码的讲师用两周AI重做焦虑App，近30天进账14726美元、1118人订阅，定价24.99美元/季与49.99美元/年，每月付500美元请博主发视频（当事人自述、无第三方核验）",
+    "12月19日澎湃报道视频模型混战：HappyWan 12月8日上线、API每秒0.3元起、当天40多家平台接入，上线一周推动阿里视频模型单日收入暴增250%；12月14-16日可灵Kling 4.5、PixVerse V7、Seedance 2.6接连发布；ARR口径为年化、不等同已确认营收",
+    "12月19日谷歌发布Gemini Helium：智能评分55分追平Claude Opus 5.5，单任务成本3.8美元对11.99美元（32%），API价格未降、输出token减少超40%，但幻觉率由8%升至18%、最低档位59%"
+  ],
+  "sources": [
+    "https://finance.sina.cn/2026-12-19/detail-inkerrvq5557681.d.html",
+    "https://www.taihainet.com/news/xmnews/ldjj/2026-12-19/2874335.html",
+    "https://www.bjnews.com.cn/detail/1797692099019148.html",
+    "https://theaireceipts.com/one-person-ai-businesses/",
+    "https://cloud.tencent.com/developer/article/2814616",
+    "https://news.qq.com/rain/a/20261218A08Y2E00",
+    "https://e.thecover.cn/shtml/hxdsb/20261218/255920.shtml",
+    "https://www.thepaper.cn/newsDetail_forward_34732105",
+    "https://www.stcn.com/article/detail/4386186.html",
+    "https://finance.sina.com.cn/stock/t/2026-12-19/doc-inkerrvq5519085.shtml",
+    "https://githubtrending.today/archive/2026-12-19",
+    "https://devpress.csdn.net/aibjcy/6b25ec84e5f4ca4eff9903ef.html"
+  ],
+  "next_watch": [
+    "厦门词元出海措施12月25日征求意见结束后，正式稿是否保留算力50%补贴和OPC社区最高500万元补助",
+    "张家口5000元算力券从申领到到账要多久，有没有非社区入驻的一人公司真拿到钱",
+    "Stencil AI 的49200美元/月（12月17日核验）在下一次TrustMRR同步后是否守住",
+    "HappyWan上线后单日收入250%的增长在12月底是否回落，阿里是否披露新的视频模型收入"
+  ]
+}

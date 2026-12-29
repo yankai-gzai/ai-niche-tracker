@@ -1,0 +1,27 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-11-05",
+  "event_count": 4,
+  "key_events": [
+    "11月4日中午腾讯混元Hy4正式版发布：770B MoE、1M上下文，首次引入视觉理解并支持通过图形界面与命令行操作电脑，已上线TokenHub/WorkBuddy/CodeBuddy/元宝/ima等产品；每百万tokens输入最低0.3元，至12月31日标准API按量调用5折、至11月18日Token Plan积分2.5折、至11月12日WorkBuddy与CodeBuddy给免费额度",
+    "11月4日晚OPC一人公司案例第054期：19岁超市收银员零代码做出AI摔跤教练App（传比赛视频自动点评动作对错给改法），总下载超10万、累计收入近20万美元约144万元、上线首月1.7万美元；第一款练手App首月2000美元、停推后每月仍进账1000美元；同一人的AI约会助手180万播放只赚35美元（5个周订阅），成为「想法>流量」对照组",
+    "11月5日工人日报调查：AI短剧与数字人直播升温带动「上传照片+录声音就能签约变现」的人脸声音授权兼职，记者实测人脸单次授权报价从50元到99999元不等，个别平台还从用户收益抽成，普遍存在授权范围过宽、可二次转授、解约困难等风险",
+    "11月3日上午乌镇世界互联网大会开幕、「互联网之光」博览会开放（54个国家和地区670余家参展），A4展区首次设专为超级个体准备的「OPC创想岛」，「直通乌镇」大赛首次开设OPC特色赛道，官方称其为「一人+AI智能体」创业形态；温州等地把本地OPC创业生态成果搬到该展区"
+  ],
+  "sources": [
+    "https://cloud.tencent.com.cn/developer/article/2776234",
+    "https://technode.com/2026/11/04/tencent-launches-hy4-with-vision-and-computer-use-capabilities/",
+    "https://cloud.tencent.com.cn/developer/article/2776260",
+    "http://www.jcrb.com/livenews/2026/202611/t20261105_1046687.html",
+    "https://bjlove02.chinanews.com.cn/sh/2026/11-05/10726358.shtml",
+    "https://m.sohu.com/a/1097351051_121443915/",
+    "https://m.sohu.com/a/1097350393_121345914/",
+    "https://www.wenzhou.gov.cn/col/col1217832/art/2026/art_e984842bf9464cf397c8f942a171bf75.html",
+    "http://zj.people.com.cn/n2/2026/1103/c186327-41740211.html"
+  ],
+  "next_watch": [
+    "「冷门单项运动+5秒看懂功能+博主私信分发」这套打法会在钓鱼、台球、拳击、乐器、改装车哪个垂类先被复制出来，国内平台环境能否复刻订阅制付费墙",
+    "人脸与声音授权是否出现平台级标准合同或监管细则，那决定合规审阅与授权经纪能不能从灰色差价变成正规收费服务",
+    "Hy4 的 5 折与免费额度三个到期节点（11月12日 WorkBuddy/CodeBuddy、11月18日 Token Plan 2.5折、12月31日 API 5折）之后，按 token 计价的视觉+电脑操作自动化小工具还剩多少毛利"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-04",
+  "event_count": 3,
+  "key_events": [
+    "OpenAI正式发布GPT-6 Astra模型，Computer Use能力全面商用，API定价$10/$50每百万Token，105万上下文窗口，可自主操作电脑完成复杂工作流",
+    "阿里云9月3日上线Qoder眼镜版，AI编程Agent首次进入可穿戴硬件分发渠道，支持全双工语音交互免手操作",
+    "Nevermined与LangChain联合发布Agent自主支付方案，Agent可自主购买API服务和数据；voidpay基于x402协议上线，Agent可按验证结果付费雇佣其他Agent或人类"
+  ],
+  "sources": [
+    "openai.com",
+    "tech.ifeng.com",
+    "donews.com",
+    "langchain.com"
+  ],
+  "next_watch": [
+    "GPT-6 Astra API实际开放时间和速率限制，Computer Use在复杂任务中的稳定性和成本",
+    "Qoder眼镜版开发者生态建设速度，是否有API开放给第三方应用",
+    "Nevermined/LangChain Agent支付方案的实际采用率和首批成功案例",
+    "voidpay x402协议的Agent雇佣市场能否跑通"
+  ]
+}

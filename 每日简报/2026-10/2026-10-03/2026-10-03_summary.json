@@ -1,0 +1,24 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-03",
+  "event_count": 4,
+  "key_events": [
+    "Meta开源Muse Gadgets：发布ESP32固件和Linux设备SDK，开发者可自制接入Muse的AI外设，同步推出免费Muse Home Link USB-C设备接入家庭网络",
+    "Suno推出Speech公测版：首个把人声旁白和原创背景音乐生成在同一条音轨的音频模型，支持最长8分钟，网页端和移动端全面开放",
+    "Sean Parker主导Stability AI转型：获索尼华纳环球参与的7600万美元融资并授权曲库，已发布三款音频模型和Stable Audio 3.0开放权重模型",
+    "真实OPC案例：21岁学生用AI编程一周做出吉他音色参数查询工具，首月仅卖6份，靠垂直内容零广告冷启动，半年滚动四周流水约2.5万美元、15万吉他手使用"
+  ],
+  "sources": [
+    "https://www.unite.ai/meta-open-sources-muse-gadget-sdks-for-diy-ai-hardware-devices/",
+    "https://www.digitaltrends.com/computing/meta-now-lets-you-build-your-own-ai-gadgets-running-muse-agent-for-free/",
+    "https://www.unite.ai/suno-launches-speech-beta-pairing-voice-and-music-in-one-model/",
+    "https://www.aphnetworks.com/news/32298-sean-parker-rebuilding-stability-ai-around-music",
+    "https://developer.aliyun.com/article/1767594"
+  ],
+  "next_watch": [
+    "Muse Gadgets第三方套件/成品外设销售情况及官方硬件认证或分成计划",
+    "Suno Speech商用授权规则和中文口播实际质量",
+    "Stable Audio 3.0开放权重模型本地部署门槛和商用授权细则",
+    "玄学经验结构化查询模式在咖啡、路亚、摄影、客制化键盘等其他垂直领域的复制案例"
+  ]
+}

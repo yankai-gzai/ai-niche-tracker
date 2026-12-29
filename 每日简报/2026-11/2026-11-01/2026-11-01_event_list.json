@@ -1,0 +1,62 @@
+[
+  {
+    "events": [
+      {
+        "event": "10月30日Xmax AI发布新一代实时视频模型X2.1：30FPS、1080p、200ms毫秒级延迟，在直播流中实时换角色/换服装/换环境/召唤物体，不依赖预渲染；官方口径1080p调用成本0.0056元/秒、约为海外竞品Decart的1/20（一个用户实时交互一小时成本约20元），并同步给出三条变现路径——电商虚拟试穿WearNow、互动直播XLive Studio、视频通话换脸FaceNow",
+        "event_time": "2026-10-30 16:18",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI新工具发布且直接把能力翻译成商业清单：成本降一个数量级后，虚拟试穿、互动直播、换脸插件这类以前只有大团队能自建实时视频管线的场景，一人公司/小团队只要调API就能接单，符合「小团队可落地+明确变现路径」",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/4048091562703361"]
+  },
+  {
+    "events": [
+      {
+        "event": "10月30日钛媒体、新浪财经集中披露Anthropic于7月收购的美国生物医药公司Mithril Medicine：全公司只有创始人Cody Tranbarger一名全职员工，靠Claude协调11家外部实验室、处理实验数据与合同后勤，不到18个月推进两种罕见遗传病药物研发、其中一项已在小鼠实验取得初步成果；他把这套打法命名为「一人管线」（Pipeline-in-a-Person），被收购后继续负责原有两条研发管线并准备启动更多罕见病项目",
+        "event_time": "2026-10-30 09:25",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "一人公司范式的极端样本，给出「一个人+AI+外部外包资源」做高门槛行业的真实路径与数据，属于AI创业真实案例，直接支撑一人公司可落地判断",
+    "source_type": "cross_valid",
+    "support_urls": ["https://www.tmtpost.com/8186498.html", "https://finance.sina.com.cn/roll/2026-10-30/doc-iniwysmz4690828.shtml"]
+  },
+  {
+    "events": [
+      {
+        "event": "10月30日晚商汤科技宣布开源SenseNova Loop-9B-Preview：采用Looped Transformer架构，32层解码器中24层连续跑两遍形成56次层计算，用「循环计算」增加有效计算深度而不堆参数，仅9B参数媲美27B模型，权重放Hugging Face、代码放GitHub、Apache 2.0许可，面向长文档理解、编程与外部工具交互",
+        "event_time": "2026-10-30 20:39",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂开源新架构带来新基座窗口：9B规模就能拿到27B效果、Apache 2.0可商用，意味着小团队本地/私有化部署的硬件门槛和推理成本明显下降，属于开源项目新机会",
+    "source_type": "cross_valid",
+    "support_urls": ["http://finance.sina.cn/2026-10-30/detail-iniwziir8135422.d.html"]
+  },
+  {
+    "events": [
+      {
+        "event": "10月31日晚DeepSeek团队公开Super-agent架构探索并放出开源原型dsh-superagent：Router与Worker双层架构，面向单个GitHub仓库，可监听GitHub与飞书消息，在获授权人员派任务后建工作项、用独立会话和目录执行、再回原对话反馈结果（如提交PR），网页面板展示需人工处理的节点；团队称内部已有实例持续跑问题复现、代码审查与自身迭代，但该原型仅验证技术路线、非正式产品",
+        "event_time": "2026-10-31 21:37",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "开源Agent编排新范式，给做代码/仓库协作类Agent服务的小团队提供现成脚手架，属于开源项目带来的新机会窗口",
+    "source_type": "cross_valid",
+    "support_urls": ["http://news.qq.com/rain/a/20261031A0D9IB00"]
+  },
+  {
+    "events": [
+      {
+        "event": "10月31日每日经济新闻/长江云报道武汉光谷企业传神语联用自研TaiHow Video做短剧出海译制：已译制超2万部短剧输往北美、东南亚、中东，链路为拆分—建世界观—AI批量翻译—交叉检验—人工纠正—技术文化合规六环节，人声分离、语境翻译、原声克隆、轨道重组一键自动化，1小时出多语言版本，测试版1-2天、精品3-5天交付（传统纯人工至少两周）；海外单部剧付费几美元到二三十美元、部分爆款北美播放上亿，北美偏言情奇幻、东南亚偏家庭剧、中东偏爱情与遗产继承",
+        "event_time": "2026-10-31 12:36",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI短剧出海链条里的「卖铲子」生意：不自己做剧，只做多语种译制与本地化，给出2万部量级、单部定价与交付周期的真实数据，属于小团队可复制的变现路径",
+    "source_type": "cross_valid",
+    "support_urls": ["https://cj.sina.com.cn/articles/view/5953190046/v162d6789e06703vytc"]
+  }
+]

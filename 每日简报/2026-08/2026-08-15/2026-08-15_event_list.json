@@ -1,0 +1,46 @@
+[
+  {
+    "events": [
+      {
+        "event": "阿里通义千问8月14日晚正式开源Qwen3.8-27B原生多模态稠密模型，Apache 2.0协议，量化后17GB显存即可本地运行，原生支持262K上下文(YaRN可扩展至1M)，编程与办公真实场景表现出色，整体超越Qwen3.7-Plus",
+        "event_time": "2026-08-14 20:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "27B稠密模型首次达到Plus级效果且家用显卡可跑，Apache 2.0允许商用，是一人公司本地部署AI Agent服务、垂直行业微调模型、端侧AI应用的黄金窗口。与历史已覆盖的Nemotron 3.5/Qwen3.7等不同，是全新模型发布。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.donews.com/news/detail/8/6672048.html",
+      "https://m.thepaper.cn/newsDetail_forward_33785371"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "百度8月14日在AI Day开放日上将通用智能体工具GenFlow正式官宣中文名'库库AI'并推出独立办公端(PC客户端/网页端/小程序/企业版)，AI办公月活已超2500万，可调用多个Agent完成复杂任务",
+        "event_time": "2026-08-14 14:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "百度入局垂直AI办公Agent赛道，从通用助手收窄到专业办公场景，AI办公月活超2500万验证需求。一人公司可围绕库库AI做Skill/模板开发、行业Agent配置、工作流代搭建等服务，与已覆盖的腾讯WorkBuddy/飞书豆包生态形成不同赛道。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.ithome.com/html/989703.htm",
+      "https://m.ebrun.com/633600.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪8月14日发文复盘'第一批靠AI Agent赚到钱的人'真实案例：40个Agent月入8200美元内容套利、FDA监测Agent月收3.6万美元周维护仅4小时，并分析FDE(Field Deployment Engineer)新角色与Agent坠落风险",
+        "event_time": "2026-08-14 17:47",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "直接提供可复制的Agent变现真实数据与路径，验证Agent-as-a-Service商业模式已可落地，FDE新角色是一人公司新定位参考。与已覆盖的AI创业案例不同，聚焦Agent自动化服务具体变现数据。",
+    "source_type": "official",
+    "support_urls": [
+      "https://36kr.com/p/3939139683112838"
+    ]
+  }
+]

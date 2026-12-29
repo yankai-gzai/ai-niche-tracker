@@ -1,0 +1,32 @@
+[
+  {
+    "events": [
+      {
+        "event": "Google发布Gemini 3.8 Flash TTS与Flash-Lite TTS两款语音API：支持用自然语言描述从零设计音色、仅需30秒音频克隆声音，多语言配音与风格控制，在Hume AI语音设计基准以60.8分排第一",
+        "event_time": "2026-09-24 14:48",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂开放平台带来的新机会窗口：30秒克隆+自然语言定制音色把AI配音/有声书/多语种译制的门槛和成本打到地板，一人团队可基于该API直接包装配音服务、声音克隆工具包和出海内容本地化服务，变现路径明确，且与用户正在做的数字人带货、AI短剧业务直接协同。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.geeky-gadgets.com/gemini-3-8-flash-tts-features/",
+      "https://elchapuzasinformatico.com/2026/09/gemini-3-8-tts-ia-crea-replica-voces/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Forbes披露Pocket FM最新经营数据：93%内容由AI参与生产、新内容占比99%，AI将部分内容成本降低约80倍；平台55万创作者入驻、至少5位创作者收入破百万美元，付费用户超250万，过去12个月营收约4亿美元（年化运行率5亿美元），单部音频剧《我的吸血鬼系统》4192集、收入近9000万美元",
+        "event_time": "2026-09-24 17:33",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI音频微短剧（听小说）赛道被真实营收数据验证：AI语音+UGC创作者分成+按集解锁付费的完整闭环跑通，个人创作者可零成本量产长篇音频剧赚取分成，一人团队还可做AI音频剧制作工具/教程/代产服务；有具体变现数据和创作者收入标杆，严格符合用户要真实案例数据、小团队可落地的筛选标准。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3997184622186372",
+      "http://news.qq.com/rain/a/20260924A0CCD700"
+    ]
+  }
+]

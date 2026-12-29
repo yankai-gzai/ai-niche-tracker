@@ -1,0 +1,58 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI在ChatGPT全球上线虚拟试穿和商品收藏功能，用户可上传自拍、全身照或商品截图生成服装/配饰试穿效果，并把商品与试穿图存入资料库",
+        "event_time": "2026-10-02 06:27",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI购物从聊天推荐进入穿搭决策环节，小团队可围绕服装商家做试穿素材生成、商品图适配、AI穿搭导购和私域转化，不需要自研基础模型，变现路径明确。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.engadget.com/2275295/chatgpt-can-now-help-you-virtually-try-on-clothes/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Meshy宣布ARR突破1亿美元，不到两年从100万美元增长100倍，平台注册用户超1500万、企业和学校客户超3000家、累计生成3D模型超1亿个，并同步推出iOS和Android应用",
+        "event_time": "2026-09-30 11:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI 3D生成已经有真实订阅收入和大规模用户验证，适合小团队从游戏资产、3D打印、电商3D展示、教育培训素材等垂直场景切模板和服务，商业化信号强。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.prnewswire.com/news-releases/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years-302894078.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Photon获得450万美元种子轮融资，推出面向iMessage、WhatsApp、SMS、邮件和语音等消息渠道的AI Agent开发基础设施，让开发者不用另做App也能部署智能体服务",
+        "event_time": "2026-10-01 13:13",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "消息渠道Agent是个人和小团队可快速交付的新入口，能为本地商家、咨询服务、客服销售等场景搭建WhatsApp/iMessage智能体，按项目费或月维护费变现，启动成本低。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://techfundingnews.com/vercel-backed-photon-raises-4-5m-to-put-ai-agents-inside-imessage-and-whatsapp/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "微软发布MAI-Transcribe-2-Streaming、MAI-Voice-2.1和MAI-Voice-2.1-Flash三款语音模型，分别覆盖60种语言实时转写、23种语言跨语言同一声线合成和低延迟低成本语音输出，并接入Foundry等开发者入口",
+        "event_time": "2026-10-01 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "实时听、实时说的成本继续下降，小团队可给客服、外贸、教育、本地生活商家做语音Agent和多语言接待，按部署费、月订阅或话术流程定制收费，落地窗口明确。",
+    "source_type": "official",
+    "support_urls": [
+      "https://news.microsoft.com/source/latam/company-news-es/nuestro-primer-modelo-de-transcripcion-de-streaming-debuta-en-el-numero-1-en-analisis-artificial/"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-12",
+  "event_count": 5,
+  "key_events": [
+    "19岁零编程基础开发者Vadim用AI工具5个月做出AI剪辑Agent Vugola：长视频自动切片，近四周MRR约11200美元、数万注册、约400付费用户",
+    "金融专业毕业生零代码6个月做出健身App：iOS下载约2万、付费订阅1000+、近28天营收约1.4-1.5万美元",
+    "阶跃Step 5 Preview登顶OpenRouter Trending、日榜全球第二，官方确认10月15日开源，单任务成本约Claude Opus 5的1/8",
+    "莱诺鸟AI电商素材流水线被报道：上传商品图约30秒生成详情页+商品套图+UGC视频，支持多语言多风格，面向国内电商与跨境",
+    "Open Academic Paper Gen九阶段多智能体论文工作流被报道：从选题到导出全自动产出论文初稿"
+  ],
+  "sources": [
+    "https://www.starterstory.com/stories/i-m-19-and-i-built-this-11k-month-saas",
+    "https://www.texttube.ai/read/QXxESN94Y6s/19-year-olds-10kmonth-ai-app-secret",
+    "https://cloud.tencent.com.cn/developer/article/2758677",
+    "https://www.ifanr.com/digest/1683589",
+    "http://news.qq.com/rain/a/20261010A05GUP00",
+    "https://36kr.com/p/4004246380040323",
+    "https://36kr.com/p/4019400560037764"
+  ],
+  "next_watch": [
+    "Step 5在10月15日开源后的实测效果、可部署性与真实API成本，及第三方垂直封装案例",
+    "AI切片工具/代做在国内的复制情况与报价是否因工具普及下滑",
+    "垂直订阅App（健身等）1000付费模型在国内定价下的真实转化率",
+    "电商素材30秒流水线是否开放API/分销及代做服务商利润空间",
+    "AI学术辅助合规服务（文献整理/润色/排版）的接单平台与客单价"
+  ]
+}

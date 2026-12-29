@@ -1,0 +1,23 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-07",
+  "event_count": 3,
+  "key_events": [
+    "智谱天猫店后Kimi/MiniMax/阶跃星辰集体跟进入驻天猫卖Token订阅套餐，算力Token零售化从单点变行业趋势",
+    "央视财经报道AI短剧制作价格大跳水：每分钟报价从5000元跌至几百元逼近成本线，但定制短剧仍可达1-2万元/分钟，走量模式已死",
+    "OpenAI公开内部AI Agent科研数据：每1个人类工作日对应3.1个AI Agent工作日，中位数研究员日均消耗600美元推理算力，计划2028年实现完全自动化AI研究"
+  ],
+  "sources": [
+    "jiemian.com",
+    "news.bjd.com.cn",
+    "caifuhao.eastmoney.com",
+    "openai.com",
+    "tech.ifeng.com"
+  ],
+  "next_watch": [
+    "天猫上各大模型厂商Token定价竞争走向，是否催生Token比价/采购优化服务需求",
+    "AI短剧定制市场客户来源——品牌方/MCN/个人IP谁会先规模化",
+    "OpenAI 3.1:1人机工作比数据是否推动企业接受AI增强型外包交付模式",
+    "Anthropic IPO推迟至10月中旬后的市场反应及对AI行业估值的影响"
+  ]
+}

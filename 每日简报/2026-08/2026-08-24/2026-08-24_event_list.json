@@ -1,0 +1,60 @@
+[
+  {
+    "events": [
+      {
+        "event": "开源多智能体编排工具Munder Difflin于8月22日发布v0.4.5版本并登顶GitHub Trending，该工具可将Claude Code、Codex、Grok、Gemini CLI等12种终端AI编程Agent包装成协作团队，在本地机器搭建克隆人办公室自主协同完成办公任务，Hacker News单日获277分，MIT协议完全免费，调用用户现有订阅额度",
+        "event_time": "2026-08-22 22:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "直接符合AI新工具发布且有变现机会方向：多Agent协同办公是2026下半年确定性趋势，一人公司可基于此工具提供AI员工团队定制服务、Agent编排咨询、企业多Agent工作流搭建等高客单价服务",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://mer.vin/news/munder-difflin-turns-coding-agents-into-a-self-running-office/",
+      "https://www.techtextnews.com/munder-difflin-lets-you-manage-ai-agent-clones"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "MCP协议于8月22日发布新路线图，明确五大优先方向：智能体消息原语（长时循环/流式推送/中途转向）、HTTP原生传输统一（远程与本地服务器共用Streamable HTTP）、智能体身份与企业安全（DPoP+工作负载身份联邦）、改进的原语（统一工具结果契约/渐进式发现）、SDK体验，标志着MCP从工具调用格式向长时委托执行基础设施演进",
+        "event_time": "2026-08-22 20:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "直接符合大厂AI开放平台/开源项目带来的新机会窗口方向：MCP成为AI Agent生态事实标准后，围绕MCP的连接器开发、Agent身份管理、企业级MCP网关、MCP安全审计等形成新赛道，一人公司可切入垂直场景MCP连接器开发",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.nxcode.org/et/resources/news/mcp-roadmap-agent-identity-tasks-tool-discovery-2026",
+      "https://vuink.com/post/oybt-d-dzbqrypbagrkgcebgbpby-d-dvb/posts/mcp-roadmap"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Mistral AI与All Hands AI于8月22-23日联合发布Devstral开源编程模型，240亿参数Apache 2.0协议，SWE-Bench Verified得分46.8%超越GPT-4.1-mini，可在单块RTX 4090或32GB Mac本地运行，API定价输入$0.1/百万Token、输出$0.3/百万Token，已上架Hugging Face和Ollama",
+        "event_time": "2026-08-22 23:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "直接符合GitHub/ProductHunt AI新品趋势方向：消费级硬件可运行的开源编程模型降低本地AI编程服务门槛，一人公司可基于Devstral提供本地化AI编程助手私有部署服务、代码审查SaaS、企业内网AI编程工具定制等",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://ai-damn.com/mistral-ai-launches-devstral-a-powerful-open-source-coding-model-1747955906921"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AWS于8月22-23日开源Dogwood策略语言（Apache 2.0协议），专为AI智能体工具调用设计运行时护栏，与Cedar不同之处在于规则可回溯审查Agent已执行操作，支持用自然语言描述审批流程/时间窗口/累计额度/人工审批后转为网关外部执行的正式规则，已集成至AgentCore Policy",
+        "event_time": "2026-08-23 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "直接符合AI监管政策催生新赛道方向：Agent安全与合规是2026下半年企业采购硬门槛，围绕Agent策略语言开发咨询/审计/定制服务形成新赛道，一人公司可提供Agent合规审计服务、Dogwood策略模板包、企业Agent治理咨询",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.infoq.cn/article/cwj5Ikvhqu5mKH22zKsO"
+    ]
+  }
+]

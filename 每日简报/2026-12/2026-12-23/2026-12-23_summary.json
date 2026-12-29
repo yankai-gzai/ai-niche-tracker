@@ -1,0 +1,34 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-12-23",
+  "event_count": 6,
+  "key_events": [
+    "12月23日上海公开发布《实施意见》（落款12月18日）及「沪十条」：OPC词元补贴每月最高5000元、每家总计最高5万元，免申即享、即用即补；社区每年最高奖励500万元，工位登记开办1天办结",
+    "12月23日百度智能云超级智能体大会：百度搭子覆盖70多个行业场景、7000余家企业、160多家伙伴、1800多项专业能力，开发者经Skill/MCP接入最快3天上线，行业软件厂商可经Mate+保留自身品牌并自主定价",
+    "12月23日GitHub日榜google/GNM第2、单日+2312星、总星8538；Apache 2.0明确可商用，含GNM Head、12月21日GNM Body预览与GNM Head Prediction",
+    "12月23日新疆网报道乌鲁木齐铁虎一人公司：1名实体员工+5名数字员工，标注学习10万张样本图像训练玻璃瓶检测模型，8个月公司收益超过20万元（媒体报道、未见第三方核验）",
+    "12月23日河北新闻网报道邢台太行数创空间OPC社区免费入驻37家OPC；井邑互娱达成承接6000部海外转绘AI剧合作意向，称可降低50%以上制作成本",
+    "12月23日Mistral官宣Vibe Max订阅74.99美元/月（Pro 14.99美元/月的5倍）；MakerGain同窗口24个AI产品MRR合计+0.23%，11涨13跌；多知报道Nate Herk自述前11个月收入超500万美元、证书未获雇主广泛认可"
+  ],
+  "sources": [
+    "https://www.news.cn/local/20261223/b19ae844ff73446ba2b5a8f96fb0d874/c.html",
+    "https://www.shanghai.gov.cn/zhengce/detail?businessId=57b7e1f7214842e1b39cb06ede790937&siteId=0001",
+    "https://www.ssme.sh.gov.cn/public/news!loadNewsDetail.do?id=2c9e8831a27c900901a2a17826e12084",
+    "https://www.yzwb.net/news/ch/202612/t20261223_425319.html",
+    "https://www.cnstock.com/commonDetail/846792",
+    "https://www.producthunt.com/",
+    "https://www.xinjiangnet.com.cn/yclm/202612/t20261223_37769916.html",
+    "https://hebei.hebnews.cn/2026-12/23/content_9595630.htm",
+    "https://githubtrending.today/archive/2026-12-23",
+    "https://github.com/google/GNM",
+    "https://aicoder.com/news/news-20261223-mistral-vibe-max-plan-74-99-5x-pro-usage",
+    "https://makergain.com/zh/studies/mrr-cohort-2026-11-to-12/",
+    "http://www.duozhi.com/industry/insight/2026122319071.shtml"
+  ],
+  "next_watch": [
+    "上海「沪十条」每月5000元词元额度何时在市级数智云端社区平台真正可领可用，首批入选社区名单什么时候公布",
+    "百度搭子「最快3天上线」的Skill/MCP接入是否放出公开文档与分成规则，Mate+贴牌产品的自主定价范围有多大",
+    "google/GNM的GNM Body预览版何时转正式版，以及是否出现围绕Apache 2.0授权的第三方商用资产报价",
+    "邢台井邑互娱承接的6000部海外转绘AI剧能否按期交付、单部结算价是否公开"
+  ]
+}

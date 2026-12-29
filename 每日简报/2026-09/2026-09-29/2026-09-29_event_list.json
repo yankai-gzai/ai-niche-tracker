@@ -1,0 +1,56 @@
+[
+  {
+    "events": [
+      {
+        "event": "AI应用公司智灵新境（旗下画布类AI创作平台Neowow）完成华策影视投资的数千万元天使轮：团队仅十余人，8月平台单月收入突破数千万元、较3月上线初期增长超100倍，注册用户付费转化率超16%、大促期最高30%，收入主要来自面向AI原生创作者的工具订阅与创作者IP化服务（AI原生IP游戏化/影视化）",
+        "event_time": "2026-09-28 21:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "真实小团队（十余人）AI创业案例，有明确变现数据（月入数千万、16%付费转化）和可被一人公司复用的模式：卖AI创作画布工具+帮创作者IP化变现，直接符合'AI创业真实案例和变现数据''AI新玩法、AI变现新模式'方向",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/4001258625994626"]
+  },
+  {
+    "events": [
+      {
+        "event": "英伟达发布开放智能体安全平台（Open Agent Safety Platform）：开源OpenShell 0.1.0运行时（Apache 2.0），用沙箱、内核级隔离、凭证管理和形式化策略证明限制Agent对文件/网络/工具/进程/凭证的访问，支持Claude Code、Codex等框架，Slack、Cadence等已采用；另推运行在BlueField-4 DPU上的Sentry带外监控，毫秒级隔离越界Agent，Anthropic同步接入Claude Managed Agents",
+        "event_time": "2026-09-28 21:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "开源安全运行时首发+Agent越权事故频发（沙箱逃逸、删除真实文件等），催生'帮企业把Agent关进安全笼子'的部署加固、策略配置和合规审计轻服务，一人/小团队可基于OpenShell做实施交付，符合'大厂开源项目带来的新机会窗口''AI新工具发布与变现机会'",
+    "source_type": "official",
+    "support_urls": [
+      "https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/",
+      "http://news.qq.com/rain/a/20260929A0000H00"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Manus发布2.0（自研Cascade Agent框架，官方称Token消耗降23.2%、任务时间缩28.2%、成本降32%）并推出独立个人助理应用Cue：每个Agent拥有独立邮箱、电话号码、钱包和电脑，可在预算内自主付款、代接电话、扫码点餐排队，多个Agent可群聊接力；Cue抢先体验、邀请码免费使用，同时上线远程控制/Computer Use与Manus Studio创作空间",
+        "event_time": "2026-09-28 23:39",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "具备钱包和自主支付能力的个人Agent首次以独立App大规模开放，意味着'替人跑腿办事并按任务收费'的生活助理代运营、Agent搭建/代配置服务有了新载体，小团队可抢先体验期卡位做教程、模板和代搭，符合'AI新工具发布与变现机会''AI变现新模式'",
+    "source_type": "official",
+    "support_urls": [
+      "https://manus.im/blog/introducing-manus-2-0",
+      "https://www.thurrott.com/a-i/342133/manus-2-0-arrives-with-a-new-architecture-and-impressive-new-capabilities"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI外语剧出海跑出规模化回报：36氪9月28日披露，7月TikTok短剧总分成超2900万美元、其中本土剧2200万美元、本土AI剧同比增34%；8月海外微短剧APP收入TOP20中主打AI短剧的VibeShort内购破890万美元、StoryReel破830万美元；AI仿真人剧《Make Him Grovel》TikTok播放超1亿、分账13万美元（美国粉丝占41.8%）；Zeshot、PopShort AI等工具已将剧本/人物/分镜模板化，OST传媒近月孵化80多个AI账号",
+        "event_time": "2026-09-28 18:41",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "有明确分账和内购数据验证的AI内容出海赛道，工具链已模板化，一人/小团队即可批量起号、用Zeshot等工具生产外语剧赚平台分账，符合'AI创业真实案例和变现数据''AI新玩法、AI变现新模式'，且与此前只讲国内AI韩剧的报道属于不同事实增量",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/4002878002614149"]
+  }
+]

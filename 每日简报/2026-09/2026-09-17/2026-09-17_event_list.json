@@ -1,0 +1,82 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI于9月16日正式推出首个付费广告形态Sponsored Agents（赞助智能体）：用户点击ChatGPT内广告后可直接与品牌赞助的AI代理对话并跳转企业网站，同步发布面向广告主的AI营销工具套件，HubSpot成为首家CRM合作伙伴、Shopify成为首家电商合作伙伴（美国9月3日已上线商家接入免费App、9月23日起向所有ChatGPT Ads覆盖的国际市场推广），计费支持CPM等模式，Best Buy等品牌参与测试",
+        "event_time": "2026-09-16 14:07",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "AI搜索营销（GEO）初创公司Profound宣布完成1.8亿美元D轮融资、估值18亿美元，由红杉与Kleiner Perkins共同领投，距上轮9600万美元C轮仅7个月，公司成立于2024年、累计融资超3.35亿美元，主业是帮品牌调整在ChatGPT/Gemini等AI回答中的营销策略；同期日本GEO公司QueryLift获1亿日元种子轮（JAFCO等投资），geoSurge获Passion Capital等Pre-Seed轮，AI搜索可见性优化赛道全球密集获资本押注",
+        "event_time": "2026-09-15 23:55",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "同一主题下的两个独立新事实，共同指向一人公司/小团队可切入的AI营销新赛道：一边是ChatGPT内赞助Agent+商家接入工具刚开放（Shopify商家可快速接入），帮中小商家搭建/代运营品牌赞助Agent是新服务窗口；一边是GEO（生成式引擎优化）被18亿美元估值公司验证，中小商家普遍不会做AI搜索可见性，国内杭州等地已出现轻量化代运营套餐，小团队可低成本切入。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.aichatdaily.com/ai-business/openai-unveils-sponsored-agents-first-paid-advertising-format",
+      "https://netguide.io/news/en/2026/09/16/openai-tests-sponsored-ai-agents-in-chatgpt-with-best-buy-and-shopify/",
+      "https://36kr.com/newsflashes/3986736353819396"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "生数科技9月16日正式发布并全量开放Vidu S2双模型：S2-Avatar实时交互数字角色输出提升至720P/25-42FPS，支持舞蹈等大幅度动作并可在互动中随时加入人物/服装/道具/场景参考图；S2-Editing支持摄像头或视频流实时编辑，在保留姿态和肢体运动的同时即时换风格/换穿搭/换主体/换背景，并探索VR头显实时空间视频生成，发布当天网页端即可零门槛体验",
+        "event_time": "2026-09-16 09:27",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "实时互动数字人+视频流实时换装/换背景把预录制数字人直播推进到实时交互阶段，且发布即全量开放、零门槛可用：一人团队可基于其能力做电商实时虚拟试穿/换装直播、实时数字人讲解/客服、互动娱乐直播等垂直场景封装，属于大厂开放能力带来的新机会窗口，符合用户偏好的工具红利类赛道。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://tech.ifeng.com/c/8wSe0osjxtI",
+      "https://news.qq.com/rain/a/20260916A06AO400"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "vivo在9月16日2026开发者大会上宣布应用商店正式开放个人开发者通道：仅需个人实名认证、无需企业资质即可注册上架，将有序开放AI应用、蓝河（BlueOS）应用、IoT应用三类权限，首批覆盖智能交互等高频场景；蓝心智能开放平台同步升级支持Agent/Skill/MCP及原子技能快速接入、全面开放端侧推理与训练引擎，为个人AI应用提供开发调试测试全流程服务",
+        "event_time": "2026-09-16 11:52",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "主流安卓厂商首次系统性向个人开发者开放AI应用上架通道，直接降低一人公司/独立开发者的分发门槛：Vibe Coding搓出的AI小工具/小应用过去卡在企业资质和上架环节，现在个人实名即可进入vivo预装应用商店分发，配合端侧推理引擎可做轻量AI应用付费下载/订阅，是明确的渠道红利窗口。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.ithome.com/1/003/146.htm",
+      "https://www.c114pro.com/terminalnews/195659.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪9月16日报道批量手搓AI韩剧跑通独立付费闭环：账号@海底蟹黄堡凭AI韩剧《漂亮的恶意》两集播放超8000万、点赞550万、首集后涨粉至107万（OST传媒制作、单集成本约4000元）；更新最快的AI韩剧《错位人生》（又名《我和黑帮大佬互换身体了》）16集播放3220万，已开启超前点映——进粉丝群付费抢先看，AI短剧首次在平台分账之外验证粉丝群直接付费模式",
+        "event_time": "2026-09-16 19:35",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "与用户自身AI短剧/AI导演账号业务直接相关的新变现事实：此前时间线覆盖的红果降保、DramaBuddy接单都依赖平台，本次是创作者用4000元级成本作品通过粉丝群超前点映直接向粉丝收费的新路径，且AI韩剧/AI美剧等异国题材被验证为真人拍不出的差异化空白，一人团队可复制，符合小众但不冷门、有真实数据支撑的筛选标准。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3985794347013766"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "腾讯云在官方GitHub组织（tencentcloud/octop）开源自托管AI助手Octop，采用MIT协议：支持多用户、多Agent并行，可为不同Agent配置独立工作区、模型和角色，内置私有知识库、MBTI人格设定、多平台IM接入，模型可自由接入任意厂商，支持ACP协议对接本地CLI Agent，所有数据本地留存；提供Windows桌面安装包，定位团队/家庭的私有化AI协作中枢，与腾讯SaaS版WorkBuddy形成双线布局",
+        "event_time": "2026-09-15 12:38",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂以MIT协议开源完整多Agent自托管套件，小团队可零授权成本拿来做中小企业/家庭的私有化AI助手代搭建、知识库配置、IM接入和本地部署服务——数据不出本地正中律所/医疗/中小企业隐私痛点，是典型的开源项目催生的新服务型机会，一人团队可落地。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.36kr.com/p/3986712042322947",
+      "https://c.m.163.com/news/a/L6SA3LDK0556I5F3.html"
+    ]
+  }
+]

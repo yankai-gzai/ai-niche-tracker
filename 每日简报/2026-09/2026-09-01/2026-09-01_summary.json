@@ -1,0 +1,24 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-01",
+  "event_count": 3,
+  "key_events": [
+    "OpenClaw发布2.0版本（v2026.8.1），引入Active Memory长期记忆、Shared Cloud Sessions多Agent协作、安全权限体系，从个人Agent工具向团队级协作平台扩展",
+    "科大讯飞9月1日开源星火X2.5-4B和X2.5-1.7B端侧通用大模型，原生1M token上下文，面向车载/智能硬件/IoT端侧场景，9月7日发布293B基座模型",
+    "OpenAI宣布ChatGPT广告业务年化收入突破10亿美元，推出仅约200天，覆盖40+国家、数万广告主"
+  ],
+  "sources": [
+    "36kr.com",
+    "itbear.com.cn",
+    "jiemian.com",
+    "10jqka.com.cn",
+    "openai.com",
+    "finance.sina.com.cn"
+  ],
+  "next_watch": [
+    "OpenClaw 2.0实际稳定性和社区反馈（决定是否值得押注做部署服务）",
+    "星火X2.5端侧模型的实际性能表现和硬件兼容性",
+    "ChatGPT广告模式是否开放给第三方AI产品接入",
+    "Agent Skills生态变现模式进一步验证（GitHub热度持续上升）"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-08",
+  "event_count": 5,
+  "key_events": [
+    "Anthropic发布Claude Haiku 5.5：平均成本降75%、10万Token内API降价90%（0.10/0.50美元每百万Token），首个可调推理强度小模型，可做子智能体；Sonnet缓存价砍半，Max/Team每月送100-500美元API额度",
+    "Mistral发布约1.05万亿参数开放权重旗舰Mistral Large 4（490亿激活、原生多模态、100万上下文、160+语言），API开放预览、权重月底放出，主打网安/金融/法律/制造企业负载",
+    "TwelveLabs发布Pegasus 1.6：自动理解并标注第一人称作业视频，把机器人训练数据清洗标注自动化，当日登顶Product Hunt每日榜",
+    "text-to-cad v0.7.15登上GitHub Trending：MIT协议约1.8万星，给AI代理装上基于build123d/Open CASCADE的自然语言CAD建模、URDF与本地查看器技能",
+    "00后AI卖铲人OPC案例：云服务器+AI智能客服一站式交付，77元首单做到年入近200万、服务10万用户，内容信任前置+技能卖两遍"
+  ],
+  "sources": [
+    "https://www.anthropic.com/claude-haiku-5-5",
+    "https://tech.ifeng.com/c/8x2zsJwwhS7",
+    "https://www.unite.ai/anthropic-releases-claude-haiku-5-5-cutting-small-model-api-prices/",
+    "https://finance.sina.com.cn/tech/digi/2026-10-06/doc-iniuiexc5397878.shtml",
+    "https://www.techsir.com/a/202610/94460.html",
+    "https://www.usecarly.com/blog/ai-news-2026-10-07/",
+    "https://zdnet.co.kr/view/?no=20261007094031",
+    "https://www.aitimes.com/news/articleView.html?idxno=216022",
+    "https://www.producthunt.com/leaderboard/daily/2026/10/7",
+    "https://github.com/earthtojake/text-to-cad",
+    "https://mygit.top/repository/1217522067",
+    "https://lobehub.com/skills/aradotso-trending-skills-text-to-cad-harness",
+    "https://developer.aliyun.com/article/1768281"
+  ],
+  "next_watch": [
+    "Mistral Large 4月底权重实际开放进度，国内金融/法律/网安行业私有化首单",
+    "Haiku 5.5降价后批量判断/客服类小产品的真实付费与利润数据",
+    "Pegasus 1.6 API定价、中文与复杂工业场景标注准确率，国内数据标注接单案例",
+    "text-to-cad中文版或面向国内加工厂的二次封装产品",
+    "AI卖铲人模式（算力+客服+部署打包）是否出现更多OPC复制案例"
+  ]
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "events": [
+      {
+        "event": "Anthropic发布Claude Haiku 5.5：官方称迄今最便宜、最快、最强小模型，平均运行成本较Haiku 4.5降约75%，10万Token以内请求API价格降90%（输入0.10美元/输出0.50美元每百万Token），首次加入可调节推理强度，可作为Opus 5.5/Sonnet 5.5的子智能体跑高频摘要、分类、数据库查询、实时客服和浏览器任务；同步把Sonnet 5.5缓存读取价砍半（多数智能体任务便宜约20%），Max和Team订阅用户每月获赠100-500美元API额度",
+        "event_time": "2026-10-08 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂开放平台价格断崖式下调，直接把高并发子智能体、实时客服、批量分类等小团队应用的成本门槛打穿，是典型的平台降价催生新机会窗口，小团队可基于此重做此前因模型成本跑不通的薄利自动化产品。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.anthropic.com/claude-haiku-5-5",
+      "https://tech.ifeng.com/c/8x2zsJwwhS7",
+      "https://www.unite.ai/anthropic-releases-claude-haiku-5-5-cutting-small-model-api-prices/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "法国Mistral发布新一代旗舰Mistral Large 4（ML4，代号le Chonk）公开预览：约1.05万亿总参数、约490亿激活的MoE原生多模态模型，支持100万Token上下文和160多种语言，在网络安全、金融、法律、制造等企业负载上自称开源模型SOTA，由3800块英伟达Grace Blackwell GPU在其欧洲自建数据中心从零训练，当天API向所有用户开放，权重计划本月底开放下载",
+        "event_time": "2026-10-06 21:56",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "又一个万亿级开放权重旗舰，且主打网安、金融、法律、制造等垂直企业负载，权重月底放出后小团队可在其强垂直能力上做私有化部署、行业微调和代实施，属于开源项目带来的新机会窗口。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://finance.sina.com.cn/tech/digi/2026-10-06/doc-iniuiexc5397878.shtml",
+      "https://www.techsir.com/a/202610/94460.html",
+      "https://www.usecarly.com/blog/ai-news-2026-10-07/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "TwelveLabs发布视觉语言模型Pegasus 1.6：专门理解和自动标注第一人称（egocentric）作业视频，自动把工人操作拆成步骤、标注每个动作的时间点、涉及物体和执行顺序，把物理AI/机器人训练数据的人工清洗标注流程自动化；同日以第一名登上Product Hunt每日榜",
+        "event_time": "2026-10-07 08:40",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "具身智能爆发后，训练数据采集标注是被反复点名的小切口生意；该模型让小团队能承接制造业、机器人公司的第一人称视频数据结构化订单，一人即可交付，变现路径明确。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://zdnet.co.kr/view/?no=20261007094031",
+      "https://www.aitimes.com/news/articleView.html?idxno=216022",
+      "https://www.producthunt.com/leaderboard/daily/2026/10/7"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "earthtojake/text-to-cad发布v0.7.15并登上GitHub Trending：MIT协议、约1.8万星，给AI编程代理装上工业级CAD技能——基于build123d和Open CASCADE 7.9用自然语言生成参数化零件，自带机器人URDF描述技能和免后端本地CAD查看器，配套cadgen包已上架PyPI",
+        "event_time": "2026-10-06 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI+CAD是硬件创客、机械加工、机器人小团队的真实刚需，开源技能集让一人公司可以打包成自然语言出图服务或为中小制造企业做代实施，小众但付费意愿明确。",
+    "source_type": "official",
+    "support_urls": [
+      "https://github.com/earthtojake/text-to-cad",
+      "https://mygit.top/repository/1217522067",
+      "https://lobehub.com/skills/aradotso-trending-skills-text-to-cad-harness"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "真实OPC案例被拆解披露：一名00后做AI云服务“卖铲人”，把云服务器和AI智能客服打包成一站式企业交付服务，7年前第一单仅77元、打电话一个月零成交，转做透明产品测评视频后爆单，如今年收入近200万元、服务10万用户；第二曲线是在OPC社区做技术负责人教其他一人公司做云部署，入驻社区后月均营业额提升30%以上",
+        "event_time": "2026-10-07 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "一人公司可复制的真实变现案例：不碰终端产品、卖AI刚需工具，内容信任前置+技能卖两遍，完全符合用户偏好的真实案例与变现数据参考。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1768281"
+    ]
+  }
+]

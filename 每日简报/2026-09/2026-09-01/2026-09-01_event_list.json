@@ -1,0 +1,47 @@
+[
+  {
+    "events": [
+      {
+        "event": "开源个人AI助手OpenClaw发布2.0版本（v2026.8.1），史上最大更新：引入Active Memory长期记忆机制和后台记忆整合、Shared Cloud Sessions多人多Agent协作、敏感凭证保护和安全审计，933位贡献者提交16000+个PR，从个人Agent工具向团队级Agent协作平台扩展",
+        "event_time": "2026-08-31 12:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "OpenClaw是388k星标的顶级开源AI助手项目，2.0版本新增长期记忆和多Agent协作直接开辟新品类——'Agent协作部署与定制服务'。一人公司可基于OpenClaw为企业客户做团队级Agent部署、记忆系统配置和Skills开发，属于AI新工具发布带来的变现机会。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3963044991564937",
+      "http://m.itbear.com.cn/html/2026-08/1533575.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "科大讯飞宣布9月1日开源星火X2.5-4B和星火X2.5-1.7B两款端侧通用大模型，原生支持1M token上下文窗口，重点提升智能体交互、数学计算和通用理解能力，面向车载、智能硬件、万物互联等端侧场景；9月7日还将正式发布星火X2.5(293B)基座模型",
+        "event_time": "2026-08-31 11:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "端侧大模型开源意味着模型可以跑在车机/智能硬件/IoT设备上，数据不出设备、零API成本。结合MHS等硬件标准，'端侧AI集成方案商'成为新赛道——帮企业把开源端侧模型部署到具体硬件场景（车载语音、智能终端），一人公司可以做轻量级集成方案。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://stock.10jqka.com.cn/20260831/c679438494.shtml",
+      "https://www.jiemian.com/article/15032915.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "OpenAI宣布其广告业务年化收入已突破10亿美元，ChatGPT广告业务2月开始在美国测试，推出仅约200天即达此里程碑",
+        "event_time": "2026-08-31 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI产品流量变现模式被超级案例验证：200天做到年化10亿美元。这给AI工具产品化提供直接参考——'AI工具+内容/流量变现'模式可行，对一人公司做AI工具站、AI内容站有信号意义。同时也说明AI产品的用户规模和粘性正在快速提升。",
+    "source_type": "official",
+    "support_urls": [
+      "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+      "https://finance.sina.com.cn/stock/t/2026-08-31/doc-iniqfqsp8769101.shtml"
+    ]
+  }
+]

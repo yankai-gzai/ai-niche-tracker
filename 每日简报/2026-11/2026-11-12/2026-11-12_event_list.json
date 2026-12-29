@@ -1,0 +1,79 @@
+[
+  {
+    "events": [
+      {
+        "event": "11月11日速卖通披露双11期间数据：使用「潜力国家地区智能经营Agent」AI运营托管的商家日均成交同比增长近70%，该Agent于8月24日上线、9月1日起向全体商家开放，覆盖200多个潜力国家地区，可自动翻译并优化商品详情页、按最低门槛自动报名各国大促、匹配物流线路并提供智能客服，让商家在无暇顾及的长尾市场自动出单",
+        "event_time": "2026-11-11 10:52",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "平台级AI托管工具把跨境长尾市场变成可自动接单的生意，一人公司无需雇人即可覆盖200多个小众国家市场，属于典型的「AI开放平台新机会+小团队可落地」，且给出了可量化的效果数据（日均成交同比+近70%）。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/newsflashes/4064758990410889",
+      "http://www.chinanews.com.cn/cj/2026/11-11/10730521.shtml",
+      "https://www.ithome.com/1/025/563.htm"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月11日腾讯云开发者社区拆解第61个一人公司案例：越南25岁工程师辞职单干，零员工做出「课堂录音一键转分层笔记+思维导图+20道自测题」的AI学习App，累计37万人用过、付费率约1.88%，后台30天收款1.93万美元（约13万元人民币）、日均约18笔付费；关键不在功能而在计价单位——把20美元/月改成10美元/周（四周实收40美元反而更贵）后转化率与LTV双升，平均每笔实收35.7美元；他另做会议笔记工具与医疗方向助手，全口径月收入约4.75万美元、纯利约3.2万美元",
+        "event_time": "2026-11-11 10:33",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "完整拆解了一人公司可复制的定价结构与获客路径（周付、商店关键词、几十个账号铺量、让AI问答引用海外论坛帖子），是明确可落地的AI小众产品变现样本，含具体收入与付费率数据。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cloud.tencent.com.cn/developer/article/2781184"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月10日至11日河北省连发OPC政策包：《河北省支持人工智能OPC创新发展若干措施（试行）》明确对符合条件的OPC按使用算力、词元等服务费用的30%、每年给予不超过10万元资金支持，省级年度综合评价后对OPC社区分档给单个最高500万元、对OPC分档给单个最高50万元，并鼓励市县发算力券、词元券、模型券、语料券；同期省人社厅、省教育厅、省财政厅联合印发18条《支持人工智能OPC人才发展若干措施》（含燕赵英才卡、创业补贴、创业担保贷款），省市场监管局另出10条畅通注册通道、降低准入成本",
+        "event_time": "2026-11-10 11:35",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "省级真金白银的算力/词元补贴与一次性资金支持，直接降低一人公司的AI成本与启动门槛，是「AI监管与政策催生新赛道」里可立刻申领的窗口；河北此前未被本话题覆盖，属新增省份政策增量。",
+    "source_type": "official",
+    "support_urls": [
+      "http://gxj.qhd.gov.cn/home/details?code=OTkxODM5MzI5NTcz&id=466401",
+      "http://www.zjkxuanhua.gov.cn/xxgkcontent/42312.html",
+      "https://edu.cnr.cn/sy/sytjB/20261110/t20261110_527867682.shtml",
+      "https://hbxw.hebnews.cn/news/641036.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月11日36氪与新浪财经报道淘宝双11期间激进推AI主播：官方服务市场首页出现「数字人直播」专区，多家服务商提供7—15天免费试用，淘宝自有官方数字人高级版499元/月、旗舰版1299元/月，行业数字人主播订阅费已降至约1000元；但深夜档满屏数字人让消费者直呼诡异，多位从业者反馈实际转化效果差，AI主播更多被用来填时长、占坑位",
+        "event_time": "2026-11-11 18:20",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "官方亲自下场把数字人直播压到499元/月，工具本身已无溢价，机会转移到「帮商家把数字人播得像人、能出单」的运营与内容侧；同时明确提示了只卖工具的低价陷阱，符合用户对竞争格局与空白点的关注。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4065304746398852",
+      "https://finance.sina.com.cn/roll/2026-11-11/doc-iniykkpv1740376.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月11日海外媒体报道CNBC案例：美国创业者Alex Willen不雇任何员工，用ChatGPT与Claude承担记账、客服、库存管理和营销素材/商品图生成，独自运营12个线上零售品牌，预计2026年合计营收250万—300万美元；其中品牌Lone Trail在用AI后收入结构明显改善",
+        "event_time": "2026-11-11 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "「一人+AI改造枯燥旧生意」的规模化样本，验证了用通用AI工具替代运营岗位、多品牌并行的路径，属于AI创业真实案例与变现数据。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://iceclog.com/ai-is-helping-one-person-businesses-generate-millions/",
+      "https://vnbiznews.com/mot-minh-dieu-hanh-12-doanh-nghiep-bang-ai-thu-ve-trieu-usd-moi-nam-pid1989639533"
+    ]
+  }
+]

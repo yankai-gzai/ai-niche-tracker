@@ -1,0 +1,94 @@
+[
+  {
+    "events": [
+      {
+        "event": "国家广电总局网络视听司司长王小亮9月17日国新办发布会披露：今年全国上线微短剧约43万部、其中AI剧占比约九成，全国微短剧用户超8亿、2025年市场规模破千亿；监管态度明确为「鼓励AI创新+守住底线」（AI剧必须打内容标注、严守肖像声音授权、全流程人工把关），同时深入实施微短剧精品创作传播计划，指导各平台开设「真人剧」专区、拿出真金白银扶持精品真人剧，让好作品有市场有回报",
+        "event_time": "2026-09-17 11:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "这是AI短剧赛道最关键的政策风向：AI剧占九成意味着粗制AI剧供给已彻底泛滥，平台和资金反向托举精品（真人剧专区+专项资金），小团队的机会从「批量产AI烂剧」转向「用AI给真人剧组降本」和「AI精品剧」两条路，直接决定一人团队要不要继续all in批量AI短剧，对严总关注的AI导演/漫剧方向有直接赛道校准价值",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://sdxw.iqilu.com/share/YS0yMS0xNzQwMTA4NQ.html",
+      "http://www.ce.cn/culture/gd/202609/t20260918_3221672.shtml",
+      "http://t.m.youth.cn/transfer/index/url/news.youth.cn/gn/202609/t20260918_16875533.htm"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "成都市市场监管局9月18日发布中西部首个《AI生成广告合规指引》：要求AI生成广告在标明「广告」基础上还须显著标注「本广告由AI技术生成」「本广告含AI虚拟场景」「AI虚拟人」等标识，列出负面清单——未经同意不得用AI生成合成可识别特定自然人的虚拟数字形象用于广告营销、不得用AI编造涉时事政治/社会民生谣言内容等，为广告主、经营者、发布者划清合规边界",
+        "event_time": "2026-09-18 17:46",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "紧跟9月17日广电AI内容标识红线之后，第一个落地到广告场景的地方合规细则，且中西部首个意味着各城市会快速跟进；大量中小商家已经在用AI数字人、AI素材投广告但完全不懂标识和肖像授权要求，「AI广告合规改造+标识代办+素材审核」成为一人团队可立刻接单的新服务型赛道，门槛低、离钱近",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cbgc.scol.com.cn/news/7968803",
+      "https://m.sohu.com/a/1077884648_121106884/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "蓝鲸财经/极光月狐9月18日发布行业深度报道定调2026为「AI选秀元年」：B站「AI偶像出道季」吸引近万名创作者参与，截至8月底话题浏览量达3.3亿、讨论量40万；抖音「12星练赛」话题播放量达2亿次，《星光108》《AI偶像出道季》《MBTI人格出道战》等AI选秀节目扎堆上线，虚拟角色已拥有姓名、性格、主题曲并经历练习/评级/投票/出道完整偶像工业流程，豪士面包、星光L SUV、曼秀雷敦等品牌已赞助入局，评论区出现应援、拉票与粉丝二创",
+        "event_time": "2026-09-18 18:11",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "继AI短剧之后又一个被验证的AI内容新形态，且品牌赞助已经进场、平台给流量扶持，一人团队可用AI生图/AI视频/AI音乐工具完整生产一个虚拟偶像的连续内容，变现路径（平台流量激励、品牌植入、粉丝付费、IP授权）清晰，目前处于早期红利窗口、竞争远小于AI短剧",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.lanjinger.com/d/1789531468626328484",
+      "https://finance.sina.com.cn/stock/relnews/hk/2026-09-17/doc-inisefvv0347697.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "9月17日阜博集团（03738.HK）在温州发布一站式「AI内容创作+IP资产化全球变现」产业平台SeeBay并落地温州龙湾，打造服务全国的AI内容合规出海枢纽：平台整合DreamMaker AI影视创作、Vobile MAX版权确权与数字资产交易、超创之家创作者服务三大体系，聚合AI内容创作、IP运营、AI数字人授权、算力底座、多模态大模型、确权保护和全球交易能力，打通「AI创作-版权确权-资产运营-全球交易」全链路，解决小微创作团队权属举证难、资产保护难、全球变现难",
+        "event_time": "2026-09-17 19:04",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI短剧/漫剧出海的最大堵点一直是版权确权和海外发行交易，现在出现政府背书+上市公司运营的一站式基础设施，小团队第一次能低成本完成AI内容确权和挂平台全球变现；对做AI漫剧、AI导演内容的一人团队是直接的新渠道红利，也催生「帮创作者代理入驻SeeBay+确权申报」的服务机会",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.wenzhou.gov.cn/col/col1229574963/art/2026/art_256c9c6a2a667a26ec978b901e57f395.html",
+      "http://www.zj.xinhuanet.com/20260918/7519492178bb4cd68037bc13f5f992bc/c.html",
+      "https://tidenews.com.cn/news.html?id=3561767"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "OpenAI于北京时间9月18日正式推出法律行业垂直平台Astra for Law：基于旗舰GPT-6 Astra配置专属法律检索索引（覆盖超2.3亿条URL的美国判例、制定法、法规、法院规则）、法律分析与写作定制指令、权限管控和工作流工具，定位是给律所和法律科技公司搭建自家产品与工作流的行业底座，官方称这是其对法律行业长期投入的开端，主打降低虚构判例等幻觉问题",
+        "event_time": "2026-09-18 01:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "继金融版之后OpenAI再落垂直行业底座，验证「大厂做底座、小团队做垂直应用与交付」的分工机会；国内法律AI市场同样分散且付费力强，小团队可参考其形态用国产模型+法规库做本地法律垂直助手，或为律所/法务团队做定制化AI工作流代搭建（FDE模式），与严总正在转型的FDE驻场交付方向直接呼应",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://m.chinanews.com/wap/detail/chs/zw/jw689317.shtml",
+      "https://www.unite.ai/openai-introduces-astra-for-law-with-legal-search-and-trusted-access/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪9月18日报道江苏扬州系统落地AI一人公司（OPC）创业生态：在省内率先推出算力券与Token券补贴企业用模成本，首批推出24个OPC生态社区构建「10分钟办公生活圈」，提供算力、工具、数据、场景、融资配套；扬州数据产业园数智OPC社区已有8家企业注册、计划三年集聚OPC超200家，邗江已培育「光点π」「智萌」等6个OPC社区，市司法局还出台49项OPC法律服务清单，广陵将闲置古建改造成「戏曲文脉+数字创业」OPC社区已集聚近20家主体",
+        "event_time": "2026-09-18 11:26",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "继安徽、天津、河北、郑州后，经济大省江苏的地级市把OPC扶持做成含算力券、社区载体、法律清单的成体系工程，且24个社区同时铺开带来短期窗口：社区运营方需要引入AI工具培训、代注册、政策申报、落地服务商，一人团队可承接OPC配套服务（注册代办+补贴申报+AI工具链搭建），严总自身就是OPC样板，跨城复制服务包可行",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3988339622427653",
+      "https://finance.sina.com.cn/roll/2026-09-18/doc-inisfazn8673136.shtml"
+    ]
+  }
+]

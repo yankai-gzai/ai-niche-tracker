@@ -1,0 +1,62 @@
+[
+  {
+    "events": [
+      {
+        "event": "11月2日晚8点52分，千问办公CEO陈宇森做客李佳琦直播间，首次把AI算力商品搬进头部直播间：原价28元的千问办公个人会员月卡砍到0.01元，开卖半小时售出10万份、累计约2万亿Token，同场还上架AI电脑、钉钉A1等AI硬件，Token首次以零售商品形式进入普通消费者购物车",
+        "event_time": "2026-11-02 20:52",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "严格符合「AI新玩法、AI变现新模式」：算力/Token从企业采购品变成可零售、可直播带货的消费品，直接催生Token分销、企业算力代采、AI会员卡代销这类一人公司可做的小生意，且有明确成交数据支撑。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://finance.sina.com.cn/wm/2026-11-02/doc-inixkmat9173410.shtml",
+      "https://news.qq.com/rain/a/20261103A03E8J00"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月3日36氪发布AI主播商业化复盘，披露造梦次元联合生数科技Vidu S2打造的虚拟IP「紫樱」48小时直播挑战成绩：开播不到5分钟涌入2万人、峰值在线4万人、累计31万人次观看、重开24次，总营收4.2万元，远超「2小时赚8000元」的初始KPI；同篇指出这类成功高度依赖特定IP、技术与资本关系，行业尚无标准答案",
+        "event_time": "2026-11-03 07:48",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "属于「AI新玩法+真实变现数据」：AI主播从念稿工具人升级为可实时弹幕互动、可变装点歌的直播主体，并跑出可量化的打赏营收，为小团队做虚拟IP代运营、AI直播代播、专场分成提供可复用样本，同时点明「高配案例不可无脑复制」的竞争现实。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4052704606098306",
+      "https://m.chinaz.com/2026/1030/1785253.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月2日AIX财经/36氪报道AI陪伴商业化考题：海外头部Character.AI坐拥2800万用户仍难养活（2026年8月广告收入约250万美元、订阅收入约280万美元）；同期国内冷门向陪伴产品「天之灵AI」累计注册约11.1万人、付费会员约2000-3000人、常见会员价99元/年，产品较新但已实现盈利，行业判断机会在更冷门的人群与更轻的产品形态",
+        "event_time": "2026-11-02 21:31",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "对应「AI创业真实案例和变现数据」：大盘子（泛陪伴）被证明养不活，小而冷门的垂直陪伴反而能靠99元/年订阅+极低获客实现盈利，是典型的小团队可落地、成本可控的小众赛道，并给出可验证的收入结构。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4052556500652935",
+      "https://36kr.com/p/4051001127687043"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月1日ArtCraft团队开源发布Craft Anything（Rust编写、clean-room模式）：指向任意网站、App或游戏，先用真实检查工具研究原作，再由Claude Code按你指定的技术栈重建一个你的版本，并对照原作反复打磨；代码10月31日上GitHub，11月2日早上已近2000星，登上11月2日GitHub日榜（storytold/craft-anything）",
+        "event_time": "2026-11-02 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「GitHub Trending新项目+可落地变现」：把「复刻任意产品」做成开源工具，小团队可直接用于竞品拆解、快速做同类产品、给客户做定制复刻交付，是低门槛的新机会窗口；同时Anthropic此前刚要求Claude Code停止复刻现有产品，合规边界本身就是可做的服务切口。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://madrobot.blog/2026/11/02/craft-anything-clone-any-website-app-game/",
+      "https://ghtrends.dev/daily/2026-11-02/"
+    ]
+  }
+]

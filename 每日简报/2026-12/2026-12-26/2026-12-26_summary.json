@@ -1,0 +1,29 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-12-26",
+  "event_count": 6,
+  "key_events": [
+    "12月25日 DeepSeek Search API 支持以文搜图、以图搜图与局部区域搜图，每1000次成功请求5元、最多返回50条、搜不到不收费",
+    "12月25日腾讯云拆解 UnderpricedAI：约9,900注册、约350付费、MRR约4,500美元，加扫描包月流水约5,000—5,500美元（受访者提供口径）",
+    "12月25日京东AI办公电商版上线，前1000家报名商家限时免费，全店共用 ME豆池按用量付费，4周32家试点",
+    "12月25日 TrustMRR 直连 Stripe 核验 Lyro Music：MRR 4,883美元、309订阅，14—24美元/月订阅另售29美元一次性礼物歌",
+    "12月26日 MakerGain 引 TrustMRR 核验 FaceKit：MRR 26,261美元、6,471订阅，65万美元挂牌7个月未成交",
+    "12月25日 TrustMRR 核验 AI Casa Design：MRR 996美元、26订阅，近30天收入环比 -46.4%、MRR 环比 -22.0%"
+  ],
+  "sources": [
+    "https://api-docs.deepseek.com/zh-cn/updates/",
+    "https://tech.ifeng.com/c/8zAay3kVqsK",
+    "https://cloud.tencent.com/developer/article/2821052",
+    "https://d.youth.cn/newtech/202612/t20261225_17032572.htm",
+    "https://makergain.com/en/cases/lyro",
+    "https://whyitearns.com/p/lyro",
+    "https://makergain.com/en/reports/facekit-analysis",
+    "https://agentmoneylist.com/e/aicasadesign-com"
+  ],
+  "next_watch": [
+    "DeepSeek 图片搜索 API 的每千次5元与50条上限，在二手估价类小工具跑满一个月后，圈局部搜图的命中率和实际调用成本会不会把毛利吃掉",
+    "京东 AI 办公电商版前1000家限时免费结束后，ME豆的实际单价、商家续费比例，以及京麦 AI 工具市场对服务商的分成规则",
+    "Lyro Music 的29美元一次性礼物歌在生日季之外的占比，以及未披露的模型账单会不会吃掉14—24美元月订的毛利",
+    "FaceKit 的65万美元挂牌是否成交，以及 AI 达人号矩阵在平台限流后还能不能靠1,300条视频的量级拿到同样流量"
+  ]
+}

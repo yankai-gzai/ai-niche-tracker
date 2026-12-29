@@ -1,0 +1,49 @@
+[
+  {
+    "events": [
+      {
+        "event": "腾讯混元8月28日发布并开源新一代大语言模型Hy4 preview，总参数770B、激活参数49B(MoE)、上下文突破1M，Apache 2.0协议；API定价输入6元/百万Token、输出18元/百万Token、缓存命中0.3元/百万Token，已在WorkBuddy/CodeBuddy国内外版、元宝、ima首发并开放两周免费体验，同步上线腾讯云TokenHub和OpenRouter",
+        "event_time": "2026-08-28 14:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "国产开源大模型重大更新，770B MoE架构+1M上下文+18元/百万Token定价给一人公司API套利、长文档Agent服务、超长上下文RAG带来新的成本窗口。WorkBuddy免费两周可直接低成本搭建demo接单，与上期GLM-5.3-Flash、Qwen3.8-Flash形成国产模型价格战连续信号",
+    "source_type": "official",
+    "support_urls": [
+      "http://www.stdaily.com/web/gdxw/2026-08/28/content_571433.html",
+      "http://www.xinhuanet.com/tech/20260828/b12d8417291b4193ba9e5d435a1a40db/c.html",
+      "https://www.datalearner.com/ai-models/pretrained-models/hy4-preview"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI Agent录制转自动化工具Caddi登上8月28日ProductHunt日榜第2名，用户通过录屏+口述一次工作流程即可生成可生产级Agent，支持自然语言修改，每次运行都有完整日志与权限范围，区别于传统RPA和workflow builder需要开发介入",
+        "event_time": "2026-08-28 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "PH日榜验证的「录屏生成Agent」新范式，把RPA/自动化的交付门槛从「需要开发+多次调试」压到「演示一次即可」。严总程序员背景可直接基于此工具做「企业后台Agent代搭建」服务：录客户工作流→产出Agent→收搭建费+月维护费，单客户3000-20000元",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.producthunt.com/leaderboard/daily/2026/8/28",
+      "https://hunted.space/dashboard/caddi-3"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI短剧出海8月密集出现极端ROI案例：有创作者3000元成本制作短剧《波斯复仇记》，72小时用户付费达50万美元(营收倍率约1200倍)；3人团队48小时3000元成本AI短剧《霍去病》播放量破5亿；95后转行AI出海短剧编剧年入近百万、平均2天出一篇初稿；TikTok 5月总分账2100万美元创新高、AI短剧占30%；DataEye预估2026年海外AI短剧市场6.5亿美元、同比增550%",
+        "event_time": "2026-08-28 13:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "多个权威媒体(36氪/澎湃/搜狐/南方周末)集中披露AI短剧出海真实变现数据，从「百万成本缩至万元」进入「千元搏百万美元」极端ROI阶段。一人公司可直接切入的环节：AI短剧编剧(2天/篇,年入百万验证)、AI短剧代工(3人团队48小时模式)、TikTok分发账号矩阵。与上期AI漫剧/短剧出海报道(8月27日)角度不同：上期是市场规模与平台激励政策，本期是真实ROI数据与个人案例",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3957715739671943",
+      "https://m.thepaper.cn/newsDetail_forward_33966588",
+      "https://m.sohu.com/a/1068349391_122935688/"
+    ]
+  }
+]

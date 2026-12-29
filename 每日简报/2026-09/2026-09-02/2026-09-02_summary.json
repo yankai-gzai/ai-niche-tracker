@@ -1,0 +1,29 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-02",
+  "event_count": 5,
+  "key_events": [
+    "影眸科技9月1日发布世界生成模型Hyper3D WorldGen实现单图生成完整可编辑3D场景，VAST同日完成约30亿元B/B+轮融资并发布Tripo P2.0旗舰模型，AI 3D AIGC赛道迈入场景级生成产业化分水岭",
+    "字节跳动开源桌面自动化项目UI-TARS-desktop上线GitHub即获38k+星标，基于多模态视觉模型实现看懂屏幕+自主操控桌面软件，Apache 2.0协议完全免费",
+    "Anthropic 9月1日发布Claude Fable 5.1并实施'性能跃迁+成本腰斩'组合拳，缓存读取价格从1美元/百万Token直降到0.25美元(-75%)，8项公开基准测试全部夺冠",
+    "谷歌宣布9月4日发布Gemini 3.8 Flash，内部测试编码能力已优于Anthropic Opus",
+    "Manus 9月1日正式宣布恢复独立公司运营，原创始团队重新掌舵，标志中国AI Agent创业公司走过资本整合周期"
+  ],
+  "sources": [
+    "donews.com",
+    "163.com",
+    "github.com/bytedance/UI-TARS-desktop",
+    "36kr.com",
+    "tech.ifeng.com",
+    "coindesk.cc",
+    "thepaper.cn",
+    "global.chinadaily.com.cn"
+  ],
+  "next_watch": [
+    "影眸WorldGen正式开放API的定价和限流策略，决定一人公司能否低成本跑通3D代工",
+    "UI-TARS-desktop在Windows上的稳定性和企业级能力补齐（多账号/审计/权限）",
+    "Fable 5.1反蒸馏机制对第三方Agent服务的影响",
+    "Manus恢复独立后的产品方向和生态合作信号",
+    "Gemini 3.8 Flash正式发布后的实际性能和定价细节"
+  ]
+}

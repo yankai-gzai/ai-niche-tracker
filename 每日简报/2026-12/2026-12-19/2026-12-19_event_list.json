@@ -1,0 +1,100 @@
+[
+  {
+    "events": [
+      {
+        "event": "12月19日张家口印发《张家口市支持人工智能OPC创新创业发展若干举措（试行）》，试行期一年：首次入驻市级OPC社区并实现实质性运营的主体可一次性申领5000元算力券；稳定经营满半年的主体可享算力、数据使用费用30%补贴，年度算力补贴最高100万元、数据补贴最高50万元；市级OPC社区工位首年免费、次年半价。",
+        "event_time": "2026-12-19 11:15",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "12月19日台海网报道，厦门市工信局就《厦门市培育词元出海新业态新模式若干措施》公开征求意见，截至12月25日，共11条举措：对词元出海企业购买智能算力服务给予最高不超过算力投入50%的支持、每家每年最高不超过1000万元；模型聚合平台分三档最高500万、300万、100万元补助；在AI短剧、跨境电商、远程教育等领域打造的词元出海OPC社区分三档最高500万、200万、100万元补助。",
+        "event_time": "2026-12-19 08:45",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "12月19日下午，2026年「雄才说」·OPC专场活动在雄安图书馆举行，雄安新区一人公司发展促进中心干部现场解读OPC政策：孵化社区认定与引育奖励、入驻办公用房租金补贴、初创期免费算力与算力券、场景应用补贴、超级个体与运营主体激励，以及一日办结、集体注册、一照多址等政务服务安排。",
+        "event_time": "2026-12-19 14:00",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "同一天三个城市把算力券、词元券、场景补贴明确写到一人公司（OPC）名下，付款方与金额清楚、申报窗口有具体截止日；懂AI业务又能写申报材料的小团队可立刻接单，属于典型的政策信息差窗口。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://finance.sina.cn/2026-12-19/detail-inkerrvq5557681.d.html",
+      "https://www.taihainet.com/news/xmnews/ldjj/2026-12-19/2874335.html",
+      "https://www.bjnews.com.cn/detail/1797692099019148.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月19日The AI Receipts更新一人公司收入表：在其追踪的90家已核验AI生意中，有17家由一人创办或仍列为一人团队，月经常性收入中位数12800美元。Stencil AI（把客户参考照片转成可印刷纹身描图、按月卖给纹身师）月收入49200美元、1800个付费订阅、每订阅约28美元，收入经TrustMRR支付数据核验；CallCloud（浏览器拨号器）每订阅约170美元；Postiz月收入559000美元但团队规模为创始人自述。表格明确区分Verified与Self-reported。",
+        "event_time": "2026-12-19 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "给出了按支付数据核验的一人公司收入分布与客单价，可直接反推「某个手艺里重复的一步 + 按月收费」的产品结构，付款方、价格带、可复制性都有硬数据。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://theaireceipts.com/one-person-ai-businesses/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月18日腾讯云开发者社区发布第95篇OPC一人公司案例：英国一位不会写代码的课程讲师接手朋友的旧项目，用AI编程工具重做一款焦虑管理App，前后约两周。该App把缓解焦虑拆成15天音频课，定价24.99美元/季、49.99美元/年；最近30天进账14726美元、1118人在付费订阅；前任版本月收入约5000美元；他每月付500美元请一位心理学博主隔天发一条视频。营收与效果为当事人自述，无第三方核验。",
+        "event_time": "2026-12-18 11:28",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "完整拆解了「非技术背景 + AI重做旧App + 垂直内容获客」的可复制结构，含定价、订阅数、获客成本等具体数字；收入为自述需标注，但产品与计价路径对一人公司有直接参考价值。",
+    "source_type": "self_report",
+    "support_urls": [
+      "https://cloud.tencent.com/developer/article/2814616"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月19日澎湃新闻报道：阿里HappyWan于12月8日上线，支持最长45秒单次生成、最多70组全模态参考素材，官方API每秒0.3元起，发布当天40多家创作平台接入；12月17日消息显示其上线一周推动阿里视频模型单日收入暴增250%，阿里MaaS ARR突破300亿元（ARR为年化口径，不等同已确认营收）。12月14日晚快手可灵发布Kling 4.5 Preview（45秒、16000 Tokens），15日爱诗科技发布PixVerse V7（60秒Beta），16日字节发布Seedance 2.6。紫讯技术案例显示接入LinkFox后调参次数明显减少、符合广告投放规范的成片比例提高。",
+        "event_time": "2026-12-19 16:40",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "视频模型密集上新把生成成本压低，但企业真正承担的是返工与筛选成本；空位在「按合格成片交付」的服务层，一人或三五人可用多模型路由 + 行业模板接单，付款方是电商、短剧和广告团队。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.thepaper.cn/newsDetail_forward_34732105",
+      "https://www.stcn.com/article/detail/4386186.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月19日报道，谷歌当地时间12月18日发布Gemini Helium：据Artificial Analysis的Intelligence Index v5.1，最高思考档位得55分，与Claude Opus 5.5持平；平均完成一项测试任务需3.8美元，Claude Opus 5.5需11.99美元，前者仅为后者的32%。API价格未下调（每百万输入token 1.5美元、输出7.5美元），节省来自输出token减少超过40%；medium档编程预估成本降低20%至30%。同一评测中Helium幻觉率由上一代8%升至18%，最低档位达59%。",
+        "event_time": "2026-12-19 10:31",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "单位任务成本被模型厂商自己压到约三分之一，构成明确的反对信号：靠打包转售token差价的套壳生意被挤没，机会转向交付结果；同时幻觉率上升提示无人值守高风险场景不可用。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://finance.sina.com.cn/stock/t/2026-12-19/doc-inkerrvq5519085.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月19日GitHub日榜：mattpocock/skills单日新增1243星、累计352317星，是可安装到Claude Code、Codex、Cursor等编码代理的技能集合；shanraisshan/claude-code-best-practice单日新增1184星、累计73780星；google-gemini/gemini-skills单日新增718星、累计6698星；openai/plugins单日新增1136星、累计12004星。这些技能包均可免费安装。",
+        "event_time": "2026-12-19 09:00",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "技能包集中霸榜说明「给编码Agent装技能」已是公开免费供给，靠打包开源skill收费的窗口关闭；可作为冷静信号提示机会在实施服务侧而非售卖技能包本身。",
+    "source_type": "media",
+    "support_urls": [
+      "https://githubtrending.today/archive/2026-12-19",
+      "https://devpress.csdn.net/aibjcy/6b25ec84e5f4ca4eff9903ef.html"
+    ]
+  }
+]

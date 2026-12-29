@@ -1,0 +1,26 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-27",
+  "event_count": 5,
+  "key_events": [
+    "腾讯音乐上线MusicBuddy：对话写歌+分轨精修+一键发行到QQ音乐/酷狗/酷我+达标激励金，自带分发流量",
+    "Indie Hackers披露FDE案例：非技术背景者为制造商搭AI数字人全链路销售工作流，工厂年增收约3000万美元，本人仅得3.2万美元固定费，引发成果定价讨论",
+    "AI漫剧报价半年跌约90%，00后一人全AI剧组2025年营收破百万、2026年仍接单",
+    "Meta确认Muse商业化：接入Stripe/Shopify全部商品目录，直接促成交易并长期抽佣金，Agent电商闭环跑通",
+    "GitHub仓库The Agency收录230个Claude Code专职子Agent、星标15.4万，垂直角色Agent合集需求被验证"
+  ],
+  "sources": [
+    "https://www.faxianai.com/news/29600.html",
+    "https://www.indiehackers.com/post/a-former-real-estate-worker-built-an-ai-sales-workflow-for-a-manufacturer-they-grew-revenue-30m-year-he-got-paid-32-000-3f8471ec85",
+    "https://cloud.tencent.com.cn/developer/article/2751095",
+    "http://news.qq.com/rain/a/20260926A02Y3D00",
+    "https://36kr.com/p/3999313876734086",
+    "https://dev.to/saaro_net/the-agency-230-ai-agents-for-claude-code-a-github-repository-with-154000-stars-16ni"
+  ],
+  "next_watch": [
+    "MusicBuddy激励金规则、AI内容标识与版权细则",
+    "Muse抽佣比例、首批商家成交数据及其他智能体平台是否跟进交易抽佣",
+    "FDE成果分成模式在国内客户中的接受度和回款情况",
+    "AI歌曲发行赛道早期玩家的出单和激励收入数据"
+  ]
+}

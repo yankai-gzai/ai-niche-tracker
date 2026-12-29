@@ -1,0 +1,70 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI于8月21日宣布未来三个月将GPT-5.6 Sol模型API开发者定价下调逾20%：输入Token从5美元降至4美元/百万（-20%），输出Token从30美元降至20美元/百万（-33.3%），缓存输入从0.50降至0.40美元/百万（-20%），适用于API及ChatGPT Work和Codex使用额度",
+        "event_time": "2026-08-21 19:41",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "DeepSeek于8月22日宣布8月23日00:00起优化API峰谷计费规则：周六周日全天不再区分峰谷时段、统一按低谷时段价格计费；此前8月17日已生效的V4系列峰谷定价中V4-Pro高峰时段输出价达27元/百万Token、空闲时段13.5元",
+        "event_time": "2026-08-22 21:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "全球两大主流AI模型API同步降价，直接降低一人公司和小团队的AI服务开发成本。GPT-5.6 Sol输出降33%对Agent/编程/自动化工作流影响最大，综合推理成本降近三成；DeepSeek周末全低谷对批量任务处理（如AI表情包批量生成、AI短视频脚本批量生产）形成成本红利窗口。开发者可用更低成本构建AI客服、AI编程助手、AI内容生产等小众服务，毛利率空间显著扩大。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://community.openai.com/t/20-price-reduction-for-gpt-5-6-sol-api-codex-credits-and-chatgpt-work/1391726",
+      "https://www.faxianai.com/news/28255.html",
+      "https://m.bjnews.com.cn/detail/1787441749129630.html",
+      "https://finance.sina.com.cn/jjxw/2026-08-22/doc-inipfkxk2928865.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "杭州上城区鸿鹄汇OPC社区8月21日举办首届'卖客松'创业比赛，50余位AI智能体方向超级个体入驻，提供5万美元启动资金+1-20人免费工作空间+算力网络、不占股权；同日西湖区发出首张OPC工位营业执照；杭州发布护航十条政策含1亿元Token券、最高60%算力补助；鸿鹄汇发布《2026一人公司洞察报告》显示非技术背景OPC创业者占75%、每投入1元AI成本等效替代72元开发人力支出",
+        "event_time": "2026-08-21 15:44",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "杭州OPC一人公司生态从政策扶持走向实战验证：鸿鹄汇50+AI创业者入驻、卖客松比赛验货、10亿产业基金+1亿年度扶持+5万美元启动金，形成完整的'超级个体'创业基础设施。75%非技术背景创业者说明AI降低了技术门槛，1元AI成本=72元人力等效成本验证了一人公司模式的经济性。严总的电商智造和AI获客工具项目完全适配OPC模式，且杭州政策（算力券/Token券/免费工位）可直接降低运营成本。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://nginx-hzwcm.hangzhou.com.cn/hzwcm/site3/mweb/ja9ul/content_9285799.html",
+      "https://m.11467.com/product/d54091477.htm",
+      "https://opcservice.cn/policy/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "HuggingFace于8月23日发布PRISM 1.4B文本转动作(text-to-motion)模型，输入文本描述即可按顺序生成精确人体动作序列（如'一个人向前走然后坐在地板上'），输出SMPL-X参数可直接应用于自定义3D角色，配合此前腾讯HY-Motion 1.0开源动作生成模型形成完整动作生成工具链",
+        "event_time": "2026-08-23 06:37",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "文本转3D动作生成模型进入轻量化可商用阶段：PRISM 1.4B参数小、可本地部署、输出标准SMPL-X格式可直接接入游戏/动画/虚拟人流水线。叠加腾讯HY-Motion 1.0（200+预置动作类别、直接导出Unity/Unreal/Maya/Blender），一人公司可构建'文字→3D角色动画'自动化内容管线。变现方向：短视频AI数字人动作生成服务、游戏角色动画外包、虚拟主播动作定制，客单价500-5000元/条。此前已追踪的AI短剧/AI漫剧赛道可叠加此工具降低动作制作成本。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.infoq.cn/aibriefs",
+      "https://github.com/topics/text-to-motion?o=desc&s=updated"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI Agent行业2026年下半年出现收费模式重大转型：从按席位/按Token计费转向按业务结果抽成，印度IT外包巨头TCS/Infosys/Wipro/HCL/Cognizant正在重新设计合同从工时制转为业务成果制；亚马逊AWS于8月19日宣布Amazon Bedrock AgentCore Payments正式GA，AI Agent可在用户授权和预算限制下自主购买付费API/MCP服务/数字内容/模型推理能力",
+        "event_time": "2026-08-22 19:10",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI Agent从'卖Token'转向'按结果收费'是2026下半年最关键的商业模式变革，直接影响一人公司变现策略。按结果抽成模式让小团队可以按'帮客户多赚了多少/省了多少'来定价，溢价空间远大于按Token/按席位收费。AWS Bedrock AgentCore Payments的GA意味着AI Agent具备了自主付费能力，催生'Agent为Agent付费'的新型服务生态。严总的AI获客工具可从'按月订阅'升级为'按线索质量/按成交抽成'的定价模式，客单价天花板大幅提升。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://guba.eastmoney.com/news,-1.cfhpl,1762841093.html",
+      "https://forkast.news/anthropics-q2-revenue-overtook-openai-for-the-first-time-and-reached-its-first-positive-operating-income/"
+    ]
+  }
+]

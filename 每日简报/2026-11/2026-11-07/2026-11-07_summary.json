@@ -1,0 +1,28 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-11-07",
+  "event_count": 4,
+  "key_events": [
+    "11月6日国家网信办通报：针对利用AI技术假冒仿冒知名公众人物虚假带货、吸粉引流、误导网民开展集中整治，累计清理违法违规信息4.7万余条、处置账号3961个，并公开通报典型案例",
+    "11月6日国家广播电视总局部署新一轮微短剧专项治理（11月1日至12月底，为期两个月），明确针对AI微短剧质量良莠不齐、AI技术助长低俗不良内容反弹，重点治理盗脸偷声、低俗擦边、换皮重复上架及平台算法扎堆推同类内容；11月5日总局负责人已重申「扶持真人剧、规范AI剧，稳量提质，守住版权与伦理底线」",
+    "11月5日谷歌在Android开发者峰会发布Android Intelligence System（AIS）与Android MCP：基于AppFunctions Jetpack库把App功能标准化暴露给系统级Gemini智能体，支持自建远程MCP服务器，覆盖手机、手表、XR眼镜、电视与车机",
+    "11月6日报道：29岁以色列创业者Zohar Vanunu的AI模型聚合平台Kolbo.AI（打包图像、视频、音乐、语音生成）月流水从3.6万美元到6.2万美元再到9.2万美元，全公司零雇员"
+  ],
+  "sources": [
+    "https://www.cac.gov.cn/2026-11/06/c_1795720746219974.htm",
+    "https://news.cctv.cn/2026/11/06/ARTIW7no1UK7eDpEHqzXBWpg261106.shtml",
+    "http://www.stdaily.com/web/gdxw/2026-11/06/content_609615.html",
+    "http://www.nrta.gov.cn/art/2026/11/6/art_114_74410.html",
+    "https://news.southcn.com/node_47a8059d6c/e6b2a5507c.shtml",
+    "http://www.xinhuanet.com/politics/20261105/b1ca375ebade4e049920243032aff783/c.html",
+    "https://android-mobiles.co.uk/news/google-rolls-out-android-intelligence-system-and-new-gemini-ai-tools-for-smarter-apps",
+    "https://ultimatepocket.com/from-in-app-agents-to-the-android-intelligence-system-whats-new-in-intelligent-apps-at-the-android-developer-summit/",
+    "https://www.wireisrael.com/news/kolbo-ai-zohar-vanunu-06"
+  ],
+  "next_watch": [
+    "各平台在网信办通报后是否上线强制的AI内容标识与授权上传入口，决定AI合规服务是临时生意还是长期生意",
+    "两个月微短剧专项治理结束后，AI短剧审核口径是否固化为常态规则，查重与授权核验需求能否持续",
+    "安卓MCP适配需求是否先由出海App起量，国内厂商跟进的时间差窗口有多长",
+    "模型厂商持续降价背景下，多模型聚合订阅站的毛利空间还剩多少"
+  ]
+}

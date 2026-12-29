@@ -1,0 +1,46 @@
+[
+  {
+    "events": [
+      {
+        "event": "火思动力（Pyromind）开源 token 级大小模型协同推理框架 PyroDash（4B 小模型+冻结大模型+协同引擎，小模型先答、判断接不住时仅一次交接大模型）：五项数学推理基准上节省模式把总成本从纯大模型的 49.36 美元降到 1.78 美元（约 1/30、推理成本暴降约96%），准确度优先模式组合准确率 64.04% 反超纯大模型 57.68% 且成本还低两成，超过 RouteLLM/GlimpRouter 等主流路由方案；项目起源是团队自己 Vibe Coding 自动化测试 loop token 成本指数增长，已开源权重、训练配方与代码（GitHub/HuggingFace/魔搭）",
+        "event_time": "2026-09-13 10:20",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合'AI开放平台/开源项目带来的新机会窗口'：在 GPT-6 Astra 等前沿模型调用费高涨（输入$10-20/百万token）背景下，给一人公司/小团队直接提供一套可自建的'大小模型智能路由/降本中间层'，可封装成给中小团队的 API 成本优化服务或 FDE 交付包，落地路径清晰、无需大资金，且由真实 Vibe Coding 痛点驱动、有量化降本数据支撑。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://news.qq.com/rain/a/20260913A04BGJ00?adChannelId=tech",
+      "https://github.com/Pyromind-Dynamics/PyroDash"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "快手可灵 AI 升级创作者计划至 Creator Program 3.0 并推出'灵感聚光灯计划（Inspiration Spotlight Plan）'：单条爆款 AI 视频（发在抖音/B站/小红书等平台）最高奖励 6000 元、每位创作者月度封顶 1.2 万元，月度现金池达数百万元、配套千万级'灵感值'，另提供不限量创作算力、快手系数十亿曝光和千万元专项推广预算，目标批量孵化可被识别的 AI 创作者 IP，标志可灵从工具方转向社区化/产业化创作者生态",
+        "event_time": "2026-09-12 12:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合'AI新玩法、AI变现新模式'与'大厂平台带来的新机会窗口'：这是平台真金白银补贴一人创作者的当下红利窗口，零门槛起步、当月可见现金收入，配合此前已验证的 AI 短剧/短视频出海与账号运营，适合一人公司矩阵化批量生产内容领取激励+沉淀 AI 创作者 IP，变现路径和金额明确。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://ai-damn.com/kling-ai-rolls-out-major-creator-incentives-to-boost-video-innovation-1777418938874"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "河北（雄安/廊坊）系统落地 AI 一人公司（OPC）扶持矩阵：雄安5月已集中揭牌4家AI OPC创业社区、开放超6万平方米产业空间，对初创OPC提供6个月免费算力和词元（Token）、AI工具与垂类智能体，并配套算力券/Token券/语料券、'算力贷''数据贷'及创业担保贷款、2小时办结营业执照；廊坊走'算力底座+OPC孵化'路线、投运服务器超120万台；9月13日雄安举办数字贸易大会跨境电商专场，以'AI新跨境·OPC新势力'为主题推介跨境电商+OPC创新创业系列扶持政策",
+        "event_time": "2026-09-13 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合'AI相关监管政策变化催生的新赛道'：是继郑州、天津之后又一新地域（河北/雄安）的 OPC 系统性落地，新增量在于'6个月免费算力+Token直接补给+跨境电商OPC专场'，对资金周转敏感的一人公司是实打实的成本洼地和跨境落地选址机会，可用于注册主体、薅免费算力、切入跨境AI服务，落地动作具体。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202609/13/bcb23dfc-9138-49c5-994e-9064cd19aa2a.html",
+      "https://m.sohu.com/a/1075565375_727582/"
+    ]
+  }
+]

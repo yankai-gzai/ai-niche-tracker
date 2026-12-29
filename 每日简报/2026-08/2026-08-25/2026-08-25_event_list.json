@@ -1,0 +1,47 @@
+[
+  {
+    "events": [
+      {
+        "event": "阿里巴巴于8月24日正式上线视频生成大模型Wan3.0，首推文档转视频能力，支持doc/xls/ppt/pdf/md等办公文档直接作为输入，单次可生成30秒视频，输出分辨率达1080p，已上线千问AI平台、阿里云百炼等渠道",
+        "event_time": "2026-08-24 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Wan3.0是视频生成领域的重大版本升级，首次实现办公文档直接转视频的差异化功能，为短视频代做、企业培训视频制作、产品演示视频等变现路径提供新工具，一人公司可直接使用",
+    "source_type": "official",
+    "support_urls": [
+      "https://help.aliyun.com/zh/model-studio/wan3-video-generation-api-reference",
+      "https://www.eweek.com/news/alibaba-wan3-ai-video-documents-apac-china/",
+      "https://ainave.com/tech-news/alibaba-wan3-0-a-30-second-ai-video-tool-targets-marketing-and-corporate-comms-with-closed-weights-and-staged-access"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "GitHub Trending项目ai-job-search于8月23日上榜，基于Claude Code构建的AI求职框架，支持评估职位、定制简历、撰写求职信、准备面试全流程，本地运行，开源免费",
+        "event_time": "2026-08-23 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "垂直AI应用案例，展示如何用AI编程工具构建具体场景解决方案，为求职服务、简历优化、面试辅导等变现方向提供开源参考，一人公司可基于类似框架做求职服务",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://github.com/explore",
+      "https://github.com/topics/job-hunting"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "8月24日行业报告显示Claude Code工作场所使用率从2025年初的3%跃升至2026年中期的39%，超越GitHub Copilot(21%)成为开发者首选AI编程工具，18个月内增长约13倍",
+        "event_time": "2026-08-24 13:46",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI编程工具生态格局重大变化，Claude Code成为主流意味着相关服务市场扩大，为基于Claude Code的开发服务、培训教程、插件开发等变现方向提供市场验证信号",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.digitaltoday.co.kr/en/view/95769/claude-code-overtakes-github-copilot-to-top-developers-ai-coding-tools"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "events": [
+      {
+        "event": "Anthropic把AI设计工具Claude Design向所有付费订阅用户全量开放：对话生成设计系统、网站原型、幻灯片和单页，可导出PDF/PPT并一键交接给Claude Code写代码，Figma股价闻讯下跌7.7%",
+        "event_time": "2026-09-26 12:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂AI设计能力突然全量放开且直接交接代码，一人公司/小团队可以用它把'设计+落地'环节成本压到接近零，催生模板化交付、垂直行业原型速做、Claude Code配套技能等小切口变现机会，严格符合'大厂AI开放平台带来新机会窗口'和用户要的小团队可落地标准。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.ai-stat.ru/news/2026-09-28-weekend-claude-design-gemini-tts",
+      "https://www.aibreakingwire.com/news/anthropic-unifies-claude-chat-and-cowork-in-major-workspace-overhaul"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Anthropic把用了近两年的开发者工具Workbench砍掉改名为Playground：参数滑块化、工具调用/结构化输出/联网勾选即用、网页调通后一键导出Python/TypeScript/cURL代码，普通人不写代码也能把Claude API跑起来",
+        "event_time": "2026-09-27 08:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "API验证门槛被官方抹平后，非技术背景的小团队也能先在网页里试出业务想法再拿代码，'帮中小企业试模型、调提示词、导原型'本身就是可接单的AI服务，符合'AI开放平台新机会'和真实落地变现偏好。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://finance.sina.com.cn/wm/2026-09-27/doc-initfpar4907128.shtml",
+      "https://tech.ifeng.com/c/8wkqkJLG3Nx"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "博纳影业宣布国内首部获国家电影局公映许可的AI原生动画电影《三星堆：未来往事》定档10月23日全国院线上映：100分钟全片角色画面由AI生成、无真实演员数字复制，AI制作内容正式走通院线审批通道",
+        "event_time": "2026-09-27 10:27",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI原生内容第一次拿到院线公映许可，等于监管把'AI做长片'这条路开了口子，小团队可以围绕AI长片承制、文化IP改编、AI影视工作流打包找到新位置，符合'监管/审批变化催生新赛道'且有明确事实节点。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://wap.cj.sina.cn/pc/7x24/5114603",
+      "https://www.donews.com/news/detail/8/6724893.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "央视《每周质量报告》调查AI医生形象带货卖药并定性：AI数字人不具备民事主体资格不能当代言人，出问题责任穿透到屏幕背后的广告主、数字人制作机构和运营方，广东已有涉案公司被处罚乃至移送刑事",
+        "event_time": "2026-09-27 16:38",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "官媒定调+已有刑事案例，大量在用数字人带货的商家和制作方面临合规整改，'数字人广告合规审查、肖像声音授权链路、话术红线审核'成为刚需新赛道，一人公司即可提供轻量合规服务，符合监管催生新机会和务实变现偏好。",
+    "source_type": "official",
+    "support_urls": [
+      "https://ysxw.cctv.cn/article.html?channelId=1119&item_id=1399576844229834983&toc_style_id=feeds_default",
+      "https://m.sohu.com/a/1081527648_121138606/"
+    ]
+  }
+]

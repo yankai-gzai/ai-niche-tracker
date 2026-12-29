@@ -1,0 +1,20 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-21",
+  "event_count": 5,
+  "key_events": [
+    "OpenAI于8月20日正式宣布将Codex从编程工具扩展为通用Agent引擎平台，开源Codex Harness框架，开发者可将Agent集成到客服、运维、安全等自有产品",
+    "稀宇科技8月20日推出MiniMax Design多模态创作Agent工作台，基于H3模型，一句话完成从素材处理到成片交付全流程",
+    "Block公司8月19日开源Berd桌面AI Agent管理应用（Apache 2.0），登顶ProductHunt日榜第一",
+    "Meta于8月20日正式向美国用户推出AI小游戏创作应用Pocket，文字提示即可生成互动小游戏",
+    "开源AI渗透测试工具Strix登顶GitHub Trending周榜第一，本周新增10759星，总星标达55717"
+  ],
+  "sources": ["OpenAI官方", "InfoQ", "RobActu", "速途网", "同花顺", "观点网", "Gigazine", "CoinDesk", "ProductHunt", "Engadget", "Unite.AI", "中华网", "GitHub"],
+  "next_watch": [
+    "Codex Harness开源后首批垂直Agent产品出现速度",
+    "MiniMax Design在电商商品视频场景的实际出片质量和用户反馈",
+    "Berd开源后Skills插件生态发展速度",
+    "Meta Pocket是否扩展到其他市场及国内对标产品跟进情况",
+    "AI安全工具（Strix等）是否出现SaaS化产品或服务标准化趋势"
+  ]
+}

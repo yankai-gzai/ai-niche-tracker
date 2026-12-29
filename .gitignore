@@ -1,4 +1,6 @@
-*
-!.gitignore
-!index.html
-!README.md
+# 仅忽略系统与临时文件；项目源码、数据与文档全部纳入版本管理
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+~$*

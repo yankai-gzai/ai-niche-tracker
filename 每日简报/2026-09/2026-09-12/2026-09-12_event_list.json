@@ -1,0 +1,75 @@
+[
+  {
+    "events": [
+      {
+        "event": "支付宝9月11日在外滩大会升级AI支付体系，推出Vibe Pay、Skill Pay、Machine Pay三大「AI收」能力和AI钱包智能体：Vibe Pay让AI网站/小程序按次收款（类似在店门口贴收款码），Skill Pay为Skill提供保护、定价和持续收款（被Agent调用即可产生收入，支持一次性付费和按月订阅），Machine Pay实现Agent调用服务按用量自动计费；同步推出AI周期购、AI帮你抢、AI帮你订场景，官方数据显示最近5个月智能体代买任务量增长7倍、用户月均支付次数增长3倍",
+        "event_time": "2026-09-11 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "属于「大厂AI开放平台带来的新机会窗口」：Skill Pay和Vibe Pay让一人公司/独立开发者给自己的AI应用、扣子Skill、小程序一键挂上收款能力，AI生成的网站/应用可直接按次收费、Skill被Agent调用即可分成变现，不用懂支付开发也能闭环收款，是小团队AI产品变现的基础设施级红利",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://c.m.163.com/news/a/L6IEVOTE051180F7.html",
+      "https://news.aibase.com/news/30986"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "天津市9月11日发布《关于加快打造「一人公司」创新创业生态的若干措施》，从开办、平台、载体、场景、订单、培训、金融、运营、活动9个方面支持OPC（一人公司），支持以知识产权、股权等出资并给予开办便利；同日南开区发布8项专项举措，建OPC生态社区提供共享办公空间、引导银行定制OPC专项信贷、配置专属服务专员提供注册/政策/知识产权/融资一对一陪跑，成为继郑州高新区后又一地方政府系统性扶持AI一人公司的政策落地",
+        "event_time": "2026-09-11 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "属于「AI监管政策变化催生的新赛道」且与用户自身状态高度吻合：用户严总本身就是一人公司（宁波市硅智科技）模式创业，天津从市级到区级给出开办便利、专项信贷、免费办公空间、订单对接、一对一陪跑等实打实的扶持，一人公司可对照申报补贴/入驻生态社区，政策窗口期的先发红利明确",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.tj.gov.cn/sy/zwdt/bmdt/202609/t20260911_7371962.html",
+      "http://m.chinanews.com/wap/detail/chs/zw/10694858.shtml",
+      "http://tj.news.cn/20260911/19237095f448460f98de16a176e64fa1/c.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "「AI找人」应用Deepsearch AI近30天全球下载量419.6万（环比+100.8%）、内购收入189.5万美元（同比+171.6%），其中近一半收入来自巴西、拉美市场付费超100万美元；该应用由土耳其「App工厂」HubX旗下产品工作室TapSuite开发，HubX于8月28日宣布获得Point72领投的7500万美元首笔外部融资用于批量孵化AI应用，验证「工作室批量复制AI小工具+主攻新兴市场付费」的变现模式",
+        "event_time": "2026-09-11 09:37",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "属于「AI创业真实案例和变现数据」：月流水百万人民币级、小团队工作室模式可复制，验证了AI小工具（找人/背景调查等刚需查询类）在拉美等新兴市场的付费意愿，且背后App工厂批量孵化打法对一人公司/小团队有直接参考价值，数据具体可验证",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3978208406321924"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "闲鱼披露2026年上半年平台AI服务订单量达981.6万单、同比激增157%，近500万人在平台购买AI服务（买家数同比增长近一倍），AI编程、AI漫剧制作两大细分品类需求最旺、订单数分别同比暴增17倍和14倍；平台超150万轻创业者中服务类交易增长显著，AI服务成为增长最快赛道，闲鱼凭此入选服贸会服务消费示范案例",
+        "event_time": "2026-09-10 11:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "属于「AI变现新模式+真实交易数据」：闲鱼是用户严总当前AI获客工具/AI商品图的核心销售渠道（39.9体验版打法），官方大盘数据证明AI编程和AI漫剧是订单增速最快的两个品类，直接指导选品和上架方向，是离用户变现最近的一手市场信号",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://k.sina.com.cn/article_1667983181_636b674d02701mdzq.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI广告克隆Agent产品Wisry于9月11日登陆ProductHunt并以187票登上当日榜单前列（日榜第4）：Agent自动扫描Meta和TikTok广告库中已在跑赢市场的广告，将其克隆改写成用户自己品牌的图文和视频广告，并一键投放至Meta和Google、按ROAS自动优化，主打「不用猜创意，直接复制已验证的赢家广告」，面向效果营销和跨境电商卖家",
+        "event_time": "2026-09-11 15:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "属于「ProductHunt新上榜AI产品+AI新玩法」：把投手最贵的「找爆款创意」环节Agent化，一人公司可直接用它接跨境电商代投/广告素材代做的单子，也可照此模式在国内平台做同类工具或代运营服务，变现路径清晰且产品刚上线、国内尚无对标",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://hunted.space/dashboard/wisry"
+    ]
+  }
+]

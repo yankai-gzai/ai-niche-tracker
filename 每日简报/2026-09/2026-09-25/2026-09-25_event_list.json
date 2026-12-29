@@ -1,0 +1,60 @@
+[
+  {
+    "events": [
+      {
+        "event": "Meta在Connect大会推出Horizon Create（手机App，提示词快速生成游戏雏形）和Horizon Studio（浏览器编辑器精细打磨）两款AI工具，支持把想法做成含成长系统、难度平衡、多人模式的2D/3D手机游戏；游戏发布后可在Facebook、Instagram信息流直接点开即玩、获平台推荐，创作者可通过游戏内变现和Horizon创作者基金赚钱，目前抢先体验、开放候补注册",
+        "event_time": "2026-09-24 13:06",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂开放平台新机会窗口：Meta把AI生成小游戏的生产门槛降到零，并第一次给AI小游戏配上FB/IG十亿级信息流分发入口和官方变现/基金通道，一人团队可直接在新平台早期抢注玩法，严格符合'大厂AI开放平台带来新机会窗口'方向。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.digitaltrends.com/gaming/meta-will-let-you-create-games-from-simple-ai-prompts-right-on-your-phone/",
+      "https://finance.sina.com.cn/tech/digi/2026-09-25/doc-inisyywf7815797.shtml",
+      "https://www.unite.ai/meta-introduces-horizon-create-and-horizon-studio-ai-game-tools/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI法律一人公司深度案例披露：一名OPC用AI做法律案件并按结果收费（没赔到钱不收），两个月营收6万元、承接40多付费案件，客单价1000-5000元、中位1488元，获客成本仅10元（行业投流200-500元），毛利率65%",
+        "event_time": "2026-09-24 11:18",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI创业真实案例和变现数据：给出完整收入结构、客单价、获客成本、毛利率，且'按结果收费'是可复制的新收费模式，一人可落地，完全符合用户对真实案例+数据支撑+明确变现路径的筛选标准。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.cloud.tencent.com/article/2750483"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "抖音创始团队成员创办的数美万物亮相：旗下'造好物'与海外平台Hitems为AI创作者提供社区和作品交易平台，自研图生3D模型、基于开源模型精调图片生成工具，并在广东自建供应链，打通AI创意从设计到实物生产、交易的变现闭环",
+        "event_time": "2026-09-24 08:52",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI新玩法/变现新模式：AI创作者出设计、平台出3D工具+供应链+交易市场，个人无需工厂就能把AI图变成实物商品销售，是小团队可直接入驻变现的新平台窗口，符合小众但不冷门、有明确变现路径标准。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://letschuhai.com/72ea5b13"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Meta超级智能实验室负责人Friedman公开回应Muse抄袭质疑：承认Muse产品设计深受开源智能体框架OpenClaw启发（今年1月为MSL团队采购数百台Mac mini使用OpenClaw），但称底层代码从零搭建；同期数据显示OpenClaw上线首周GitHub破10万星、累计超38.7万星，为GitHub史上增长最快代码库之一",
+        "event_time": "2026-09-24 16:25",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "开源项目带来的机会窗口被Meta官方背书：OpenClaw的Markdown工作区+SOUL人格+自托管架构被验证为C端Agent范式，生态早期的技能/模板/部署服务存在空白，小团队可围绕该开源框架做二次封装、托管和垂直方案，符合'开源项目带来新机会'方向。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3997075859935105"
+    ]
+  }
+]

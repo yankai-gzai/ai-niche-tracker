@@ -1,0 +1,17 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-14",
+  "event_count": 3,
+  "key_events": [
+    "DeepSeek开源Agent运行框架Harness(v0.1)，MIT协议，\"一切皆插件\"架构，支持将大模型接入文件系统/终端/网页/代码工具及其他Agent",
+    "Genspark发布并开源GenOffice Alpha本地AI办公套件，一名工程师一周完成开发，字节级保留原始文件",
+    "开源AI可见性追踪工具Lettertrace上线ProductHunt获第2名，追踪品牌在ChatGPT/Claude/Gemini/Perplexity等AI平台回答中的出现频率"
+  ],
+  "sources": ["36氪", "澎湃新闻", "PyTorch社区", "ScriptByAI", "ProductHunt"],
+  "next_watch": [
+    "DeepSeek Harness生态发展速度，是否有开发者marketplace上线",
+    "GenOffice Alpha用户反馈和Office兼容性迭代",
+    "Lettertrace实际使用效果和AI平台覆盖扩展",
+    "DeepSeek V4 Pro正式版+API峰谷定价对开发者成本影响"
+  ]
+}

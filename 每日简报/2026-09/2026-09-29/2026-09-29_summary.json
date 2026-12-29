@@ -1,0 +1,25 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-29",
+  "event_count": 4,
+  "key_events": [
+    "智灵新境Neowow获华策数千万元天使轮：十余人团队8月单月收入数千万、较3月增长超100倍，付费转化率16%，主打AI创作画布+帮创作者IP化（游戏/影视）",
+    "英伟达发布开放智能体安全平台并开源OpenShell 0.1.0（Apache 2.0）：沙箱+形式化策略+凭证管理限制Agent权限，Sentry DPU毫秒级隔离越界Agent，Anthropic接入",
+    "Manus发布2.0（Cascade框架降本32%）并推出个人助理Cue：Agent自带邮箱/电话/钱包/电脑可自主付款办事、多Agent群聊接力，抢先体验邀请码免费",
+    "AI外语剧出海规模化：7月TikTok本土AI剧分成同比增34%，8月VibeShort内购890万美元/StoryReel 830万美元，《Make Him Grovel》播放破亿分账13万美元，工具链模板化"
+  ],
+  "sources": [
+    "https://36kr.com/p/4001258625994626",
+    "https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/",
+    "http://news.qq.com/rain/a/20260929A0000H00",
+    "https://manus.im/blog/introducing-manus-2-0",
+    "https://www.thurrott.com/a-i/342133/manus-2-0-arrives-with-a-new-architecture-and-impressive-new-capabilities",
+    "https://36kr.com/p/4002878002614149"
+  ],
+  "next_watch": [
+    "Neowow 9月AI原生IP Demo品质与Steam上线数据，创作者IP化模式真伪",
+    "OpenShell中文生态与首批安全实施接单玩家出现情况",
+    "Cue自主支付稳定性、安全边界及iOS审核通过时间",
+    "AI外语剧平台分账政策是否随供给放量缩水，MCN 80账号规模进场后个人玩家窗口"
+  ]
+}

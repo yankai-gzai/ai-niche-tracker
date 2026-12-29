@@ -1,0 +1,30 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-03",
+  "event_count": 4,
+  "key_events": [
+    "智谱9月2日正式入驻天猫开设官方旗舰店，成为首家登上主流电商平台的大模型厂商，销售GLM Coding Plan订阅套餐（Lite 118元/月、Pro 538元/月、Max 1078元/月），算力Token正式进入电商零售渠道",
+    "谷歌9月2日正式发布Gemini 3.8 Flash及Flash Cyber双模型（比预告的9月4日提前），API定价$0.7/百万Token输入，Flash Cyber专为网络安全防御设计，具备Agent工作流安全审计能力",
+    "Meta 9月2日发布Muse Spark 1.3模型，DeepSWE编码得分75.4%超越Gemini 3.8 Flash和Claude Fable 5.1，推出'Contributor'定价方案：允许数据用于训练则Token价格直降20倍至$0.05/百万Token",
+    "Perplexity 9月3日宣布开源Lily轻量级本地推理引擎，专为Apple Silicon打造，针对Qwen3.6-35B-A3B深度优化，支持云端+本地混合计算无缝切换"
+  ],
+  "sources": [
+    "tech.ifeng.com",
+    "m.sohu.com",
+    "cnstock.com",
+    "blog.google",
+    "deepmind.google",
+    "unite.ai",
+    "vercel.com",
+    "aireleasetracker.com",
+    "m.weibo.cn",
+    "applemagazine.com"
+  ],
+  "next_watch": [
+    "智谱天猫旗舰店后续是否会有其他大模型厂商跟进电商渠道，以及双十一大促对Token零售价格的冲击",
+    "Gemini 3.8 Flash Cyber实际安全审计效果和误报率，是否催生AI安全审计服务新赛道",
+    "Meta Contributor定价的数据隐私边界具体怎么划定，对隐私敏感客户的说服力",
+    "Lily开源后社区生态发展、实际推理速度和稳定性，以及本地AI部署服务的市场验证",
+    "各大模型厂商6周内第三个Flash版本的速度竞争对开发者成本的实际影响"
+  ]
+}

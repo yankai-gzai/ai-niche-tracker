@@ -1,0 +1,61 @@
+[
+  {
+    "events": [
+      {
+        "event": "11月5日晚DeepSeek Harness团队发文：截至11月4日，按官方API用户统计，Harness日活已达154万、日消耗Token约92万亿，第三方插件数量增至约3.5万个；团队表示将提升插件API稳定性与兼容性、完善插件安全机制，并建设官方插件市场，同时正在筹备面向插件作者的支持计划",
+        "event_time": "2026-11-05 21:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "插件生态从「野生仓库」进入「官方市场+作者支持计划」阶段，是典型的一人公司可落地窗口：单个垂直插件即可上架，平台有154万日活的现成流量，且官方明确要给作者分成与支持；用户要的正是这种有现成流量、无需自建渠道的小众变现口。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://news.qq.com/rain/a/20261106A03H4L00"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月5日早间OpenAI悄然上线ChatGPT Images 2.6：首次支持一句话直出循环GIF动图（用3×2序列帧实现），可逐帧查看与单帧修改、调节播放速度，出图速度提升约50%，并原生支持SVG矢量直出与API端局部重绘标记；同步上线Flare（最快6秒出图）与Sunburst（主打编辑一致性与SVG导出）两款API模型",
+        "event_time": "2026-11-05 08:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "动图与矢量素材过去是设计与动画工作室的活，现在一句话就能批量出，直接打开三条一人可做的生意：表情包/动态贴纸上架（LINE、微信、TikTok）、品牌吉祥物小动画外包、SVG图标素材包售卖；同时6秒出图把批量试错的算力成本压到可以忽略。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4056245120521090",
+      "https://developer.cloud.tencent.com/article/2777024"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月6日早间GitHub日榜（近24小时Star增量）出现一批可直接接单或做产品的新项目：morluto/rea逆向工程MCP框架（总星43.4万、单日+3585）、JuneYaooo/rea-video视频逐镜头逆向拆解工具（自动输出画面构成、字幕、剪辑节奏、配音来源并生成复刻方案与HTML报告，单日+982）、NVIDIA/auto-ontology企业语义图谱框架（单日+2240）、mattpocock/skills面向真实工程的AI编程技能集（单日+2092）、ccch1mneyyy/dsh-Go在安卓手机本机跑DeepSeek Harness的客户端（单日+1783）",
+        "event_time": "2026-11-06 07:43",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "这几个项目都是「装上就能接活」的类型：rea-video可直接做成爆款视频拆解与复刻服务，auto-ontology对应企业知识库/问数交付项目，mattpocock/skills可包装成团队AI编程规范咨询，dsh-Go则让手机端成为随时可用的AI工作台；全部零授权成本、单人可交付。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cloud.tencent.com/developer/article/2777337",
+      "https://github.com/JuneYaooo/rea-video"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月4日下午在2026世界互联网大会乌镇峰会「智能体互信互联互操作全球合作创新」论坛上，中国信通院、华为、阿里、腾讯、蚂蚁、抖音等20家单位联合发布《智能体发展自律公约》，提出八条自律措施，明确要建立分层次、可验证的智能体身份标识，共建智能体注册与解析、能力描述与发现、协议兼容与互认等互联基础设施，并发展规则表达与内嵌、合规性测试技术，保障模型与插件来源可靠",
+        "event_time": "2026-11-04 16:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "标准一落地就会产生合规交付的活：智能体身份标识接入、能力描述与协议适配、插件来源与安全审计、合规性测试报告，都是小团队能按项目收费的细分服务，且发起方是20家大厂，需求方（要接入生态的中小企业）会跟着标准走。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://cpc.people.com.cn/n1/2026/1106/c64387-40828828.html",
+      "https://news.china.com/socialgd/10000169/20261104/49839750.html"
+    ]
+  }
+]

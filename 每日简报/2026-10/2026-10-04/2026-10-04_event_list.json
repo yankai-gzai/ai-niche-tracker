@@ -1,0 +1,46 @@
+[
+  {
+    "events": [
+      {
+        "event": "Anthropic宣布投入1亿美元启动Claude Frontier Academy：目标到2027年底培养1万名Frontier Deployed Engineers（FDE，前沿部署工程师），首批项目FDE Residency采用住院医师模式——先参加多天线下培训和虚拟企业部署模拟评分，通过者回所属组织完成为期12周驻场实习、领导真实Claude项目落地，考核通过获认证（首批2027年初认证）；首批学员来自埃森哲、贝恩、凯捷、德勤、麦肯锡、摩根士丹利、诺和诺德、澳洲联邦银行；Draup数据显示截至今年5月五大咨询公司FDE岗位空缺逆势升至1404个，同期七大咨询整体招聘广告同比降约24%",
+        "event_time": "2026-10-03 01:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "头部AI厂商第一次为FDE（前沿部署工程师）这个角色建立培养标准和认证体系，而严总的新业务方向正是FDE模式——从传统外包转向业务结果导向的驻场交付。这是小团队/一人公司最值得关注的信号：FDE被市场正式定义，12周驻场+真实项目的方法论可直接参考，咨询巨头已在批量囤人，独立FDE抢中小企业市场的窗口期可能只有1-2年。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.anthropic.com/news/claude-frontier-academy"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "杭州余杭良渚96年创业者（范佳琪，圈内称“埃及”）用AI工作流把高端婚庆定制方案从3-7天压缩到1.5小时，10万以内小型婚礼方案十几分钟生成，百万级方案从约一个月缩短至3-4天；中式婚礼泡雕建模从外包500-1500元、耗时两三天变为AI约2分钟、2元成本并支持360度输出；她的收入主体不是卖婚庆方案而是教同行用AI：2025年12月办首场商业培训，一年内办到第七期、仅培训营收即突破200万元，学员遍布全国并接到企业内训邀请",
+        "event_time": "2026-10-03 17:38",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "“垂直行业老炮+AI工作流+转身培训同行”变现公式的又一跨行业完整闭环案例，且收入来自B端同行而非C端客户；降本数字具体可引用（3-7天→1.5小时、1500元→2元）。婚庆是非标、重设计、高客单的传统行业，这个案例对严总的FDE业务和课程内容都是直接可用的素材，与此前AI漫剧培训等案例同模式但属全新行业。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://finance.sina.com.cn/jjxw/2026-10-03/doc-initxwvx3886852.shtml",
+      "https://news.china.com/socialgd/10000169/20261004/49777174.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "韩国法律科技公司Law&Company宣布为旗下AI法律服务平台SuperLawyer新上线判例全文检索：整合其2022年推出的AI法律信息库Big Case，用户可在同一服务内检索534万份法院判例全文，并直接基于检索结果继续AI问答等后续法律工作；该公司已持续建设判例数据库多年并近期扩大覆盖范围",
+        "event_time": "2026-10-02 19:10",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "法律垂直赛道的AI产品进入“自有权威数据库+大模型问答”一体化阶段，和通用法律AI聊天机器人形成差异化——判例库门槛正是小团队在垂直行业可以复刻的护城河逻辑：先攒行业专属数据资产，再接大模型。对严总做FDE面向专业服务行业（律所、财税、咨询）交付有直接参考价值，且有韩国权威媒体英文源可追溯。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.chosun.com/english/industry-en/2026/10/02/GV7RTRXGKBBLJBR2UVVWGUDGWY/",
+      "https://en.sedaily.ai/technology/2026/10/03/lawcompany-adds-search-of-534-million-court-rulings-to"
+    ]
+  }
+]

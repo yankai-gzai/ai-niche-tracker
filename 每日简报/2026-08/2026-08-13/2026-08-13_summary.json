@@ -1,0 +1,16 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-13",
+  "event_count": 3,
+  "key_events": [
+    "闲鱼2026上半年AI服务报告：981.6万单(+157%)，AI编程+1732%、AI漫剧+1425%、AI PPT+264%增速最快，四线城市卖家占比32.2%全国第一",
+    "开源并行编程Agent环境Orca登上GitHub Trending(43.7k星)，YC支持，支持同时运行多个AI编程代理并行工作",
+    "英伟达开源Nemotron 3.5 Lightning(30B MoE)，单块消费级GPU可运行，免费开放，Agent任务完成速度提高30%"
+  ],
+  "sources": ["36氪", "GitHub"],
+  "next_watch": [
+    "闲鱼AI编程赛道增速持续性，平台流量分配变化",
+    "Orca生态是否形成技能/插件市场新品类",
+    "Nemotron 3.5 Lightning企业场景部署案例和社区反馈"
+  ]
+}

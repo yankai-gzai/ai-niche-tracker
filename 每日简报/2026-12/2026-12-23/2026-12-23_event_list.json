@@ -1,0 +1,97 @@
+[
+  {
+    "events": [
+      {
+        "event": "12月23日上午上海市政府新闻办举行新闻通气会，市经信委副主任蒲亚鹏介绍公开发布的《上海市关于加快人工智能驱动创新创业生态建设的实施意见》（市政府办公厅落款12月18日）及市经信委同步印发的「沪十条」：市区两级依托OPC社区，以「免申即享、即用即补」方式在市级数智云端社区服务平台发放词元补贴额度，每月为OPC提供最高5000元基础额度、每家OPC总计最高5万元；对培育成效显著的社区每年给予最高500万元奖励；支持OPC在社区以工位登记方式注册，依托「上海企业登记在线」平台开设「OPC主体登记服务专区」，企业开办全程网办1天办结；分类培育工具研发型、服务即软件型、内容生成型三类OPC，通过场景对接、供需撮合、创业大赛提供首场景、首订单；鼓励政府机关、事业单位和国企使用OPC产品，鼓励社区自建或引入第三方专业服务团队提供企业登记、财税代理、政策申报等基础服务。",
+        "event_time": "2026-12-23 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "补贴从「事后申报」改为「免申即享、即用即补」，把服务点挪到社区与OPC的额度消耗环节，付款方是OPC和拿最高500万元奖励的社区；与11月12日河北30%算力补贴代办、12月19日张家口算力券、12月23日杭州70%体验券均不同切口，本次讲额度账本与社区配套。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.news.cn/local/20261223/b19ae844ff73446ba2b5a8f96fb0d874/c.html",
+      "https://www.shanghai.gov.cn/zhengce/detail?businessId=57b7e1f7214842e1b39cb06ede790937&siteId=0001",
+      "https://www.ssme.sh.gov.cn/public/news!loadNewsDetail.do?id=2c9e8831a27c900901a2a17826e12084"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月23日，百度智能云超级智能体大会在上海举行。百度搭子发布企业级主动服务助理「小搭」（PC客户端开放内测申请），百度搭子×百度秒哒联合版在桌面端、Web端、App端全面上线；会上披露百度搭子已覆盖金融、制造、教育、零售等70多个行业场景、7000余家企业，与160多家伙伴合作、接入1800多项专业能力，支持私有化及混合云部署。生态侧公布智能体超级伙伴计划进展：开发者可通过Skill、MCP等方式接入专业工具和数据服务，最快3天上线；行业软件厂商可通过Mate+复用百度搭子能力，保留自身品牌开发智能体产品并自主定价。伙伴案例包括杭州知书联合打造图书馆智能体平台LibMate、奥塔维亚基于Mate+将即时零售运营能力接入百度搭子服务猫人/安踏/特步等品牌门店。",
+        "event_time": "2026-12-23 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂把「Skill/MCP最快3天上线 + Mate+保留品牌自主定价」做成公开通道，付款方是十几人规模的行业软件厂，可承接单模块上架与贴牌代建；与12月21日银联APOP/KYA（身份与支付责任）、12月23日PlugKit（客户自带模型订阅的MCP桥）换用「行业能力上架与贴牌」关键词。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.yzwb.net/news/ch/202612/t20261223_425319.html",
+      "https://www.cnstock.com/commonDetail/846792"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月23日GitHub日榜（githubtrending.today于07:43 UTC读取）上，google/GNM排第2，单日新增2,312星、总星8,538；NVIDIA/NOCA排第1，单日新增2,518星、总星9,624；openhackai/OpenHack单日新增1,089星、MengTo/Skills单日新增920星、NVIDIA/garak单日新增1,025星。google/GNM官方仓库写明：GNM是参数化人体模型与感知生态，当前开源GNM Shape（GNM Head高精度统计3D头部模型、12月21日放出的GNM Body全身预览版）与GNM Head Prediction（把无约束RGB图片和单目视频转成可驱动3D GNM Head网格），支持NumPy/JAX/PyTorch/TensorFlow，要求Python 3.12+、LLVM与Mitsuba；README明确写「Apache 2.0 permissive license suitable for both non-commercial and commercial applications」。",
+        "event_time": "2026-12-23 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "底层3D人体模型以Apache 2.0明确允许商用，中小游戏/影视/XR团队愿为「真人照片→可驱动3D资产」的后处理与合规交付付钱，1到3人可接单；与12月23日AI带货素材合规体检、11月11日淘宝官方数字人订阅均不同切口，本次讲可商用3D资产定制。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://githubtrending.today/archive/2026-12-23",
+      "https://github.com/google/GNM"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月23日新疆网/乌鲁木齐晚报报道乌鲁木齐一人公司铁虎的新疆金戈铁马智能科技有限公司：实体员工只有铁虎1人，另有5名「数字员工」分担产品规划、UI、前端、API服务与运维部署；办公室不到20平方米。今年3月乌鲁木齐高新区（新市区）出台《支持OPC与OpenClaw发展的十条措施（征求意见稿）》，政府部门对接算力大企业发放算力优惠券、按Token实际使用量给予支持。铁虎为训练玻璃瓶异物检测模型前后标注、学习10万张样本图像，算力补贴压低了使用成本；其系统让人工检测每分钟约20瓶提升到单点识别每分钟60瓶、整条产线联动每分钟480瓶。报道称公司从注册成立到8个月时间实现收益超过20万元（媒体报道，未见第三方核验）；铁虎本人称单点技术很难形成绝对壁垒，头部科技企业随时可能追赶。",
+        "event_time": "2026-12-23 00:00",
+        "relevance_level": "相关"
+      },
+      {
+        "event": "12月23日河北新闻网报道邢台培育OPC新业态：太行数创空间OPC社区专注孵化AIGC领域OPC，通过对外招募已筛选入驻37家OPC，坚持免费入驻原则并提供税务、法律支持；邢视影业创始人赵珂称AI承担80%基础性工作，其团队月均出品8部60集短剧、月收入较一年前提升50%以上（受访者自述、无第三方核验）。近日井邑互娱与北京赖耶精灵科技有限公司达成合作意向，将承接6000部海外转绘AI剧并被确定为赖耶精灵短剧业务河北唯一制作方，社区运营总监邢波称该视频工厂系统能帮助降低50%以上制作成本；该社区已将孵化模式复制到全国其他9个城市，累计孵化200多个OPC、带动3000余人就业。",
+        "event_time": "2026-12-23 00:00",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "作为赛道二的需求与社区样本：真实一人公司为10万张样本标注训练承担Token/算力成本，对「每月5000元额度怎么花」有明确付费动机；邢台37家免费入驻OPC构成社区台账外包的对象。与12月20日祁梓洋小工厂四步集成、12月21日AI视频抽卡账换用「Token额度账本」切口，不作为工业改造或漫剧赛道重复收录。",
+    "source_type": "media",
+    "support_urls": [
+      "https://www.xinjiangnet.com.cn/yclm/202612/t20261223_37769916.html",
+      "https://hebei.hebnews.cn/2026-12/23/content_9595630.htm"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月23日08:01 UTC（北京时间16:01），Mistral AI在X官宣Vibe Max订阅档。据Mistral官方定价页，Max标价74.99美元/月（不含税），是Pro档14.99美元/月的5倍，提供5倍Pro使用量、更快的响应与高峰时段优先访问，覆盖Vibe CLI、IDE、Web与移动端，含Mistral 5 Flash与Nano访问、自定义MCP连接器（测试版）、远程编码智能体及按量付费额度扩展；另有Free档与Team档24.99美元/用户/月。MakerGain对24个AI产品11月9—10日与12月3日两期Stripe/TrustMRR支付快照的同口径对比显示，合计MRR从934,982美元增至937,156美元（+0.23%），11个上涨、13个回落。",
+        "event_time": "2026-12-23 16:01",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "作为冷静信号：重度编码Agent订阅档位抬到74.99美元/月且带按量透支，24个同窗口AI产品超过一半MRR回落，「不限量包月代运营」的报价结构先被成本吃掉；与12月19日Helium单任务成本、12月20日计价单位切换换用「订阅档位与按量透支」关键词。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://aicoder.com/news/news-20261223-mistral-vibe-max-plan-74-99-5x-pro-usage",
+      "https://makergain.com/zh/studies/mrr-cohort-2026-11-to-12/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "12月23日多知报道：24岁前高盛分析师Nate Herkelman（Nate Herk）据本人透露，2026年前11个月业务收入超过500万美元，预计全年530万至540万美元，大部分收入来自付费会员和赞助。其YouTube频道今年9月达百万订阅，AI Automation Society社区超49.2万名成员，基础会员免费、高级会员Plus每月129美元、约3100名付费会员；2026年推出12周AI咨询认证项目收费6000美元，学员大多40至65岁，部分毕业生据《财富》报道获得企业每月1万至2.5万美元的长期服务合同。报道同时明确：项目网站说明完成课程不保证获得工作、也不承诺特定收入，这项证书尚未得到雇主广泛认可；另其自述此前咨询公司True Horizon在2025年12月退出时月收入20万美元，同样无第三方核验。",
+        "event_time": "2026-12-23 00:00",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "作为冷静信号：收入高度依赖百万订阅的自有流量与社区，证书不被雇主广泛认可且课程不保证就业，反驳「做AI培训/认证就能收高客单价」的判断；收入为当事人自述、无第三方核验。",
+    "source_type": "self_report",
+    "support_urls": [
+      "http://www.duozhi.com/industry/insight/2026122319071.shtml"
+    ]
+  }
+]

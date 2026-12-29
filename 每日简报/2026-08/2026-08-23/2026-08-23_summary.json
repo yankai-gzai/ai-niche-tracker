@@ -1,0 +1,21 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-23",
+  "event_count": 5,
+  "key_events": [
+    "OpenAI于8月21日宣布GPT-5.6 Sol API开发者定价下调逾20%（输出从$30降至$20/百万Token，降33.3%），为期三个月促销，直接降低AI Agent和自动化服务的推理成本",
+    "DeepSeek于8月22日宣布8月23日起API周末全天统一按低谷价格计费，叠加此前V4系列峰谷定价（V4-Pro高峰输出27元/百万Token），为批量AI任务处理创造低成本窗口",
+    "杭州OPC一人公司生态三进展同步：鸿鹄汇首届'卖客松'比赛50+AI创业者入驻、西湖区发出首张OPC工位营业执照、《2026一人公司洞察报告》发布（非技术背景创业者占75%，1元AI成本=72元人力等效）",
+    "HuggingFace发布PRISM 1.4B文本转3D动作模型，输出SMPL-X参数可直接应用于自定义角色，配合腾讯HY-Motion 1.0形成完整'文字→3D角色动画'工具链",
+    "AI Agent收费模式2026下半年从按Token/按席位转向按业务结果抽成，亚马逊AWS Bedrock AgentCore Payments正式GA让AI Agent具备自主付费能力"
+  ],
+  "sources": ["OpenAI官方社区", "发现AI", "新京报", "新浪财经", "杭州网", "OPC政策服务平台", "InfoQ", "GitHub", "东方财富网", "Forkast News"],
+  "next_watch": [
+    "GPT-5.6 Sol促销期（至11月21日）结束后定价走向",
+    "DeepSeek V4系列峰谷定价是否进一步调整",
+    "杭州OPC政策向全国扩散节奏及鸿鹄汇参赛项目变现表现",
+    "PRISM模型在短视频/数字人/游戏动画场景的实际应用案例",
+    "AI Agent按结果收费模式在哪些垂直场景率先跑通",
+    "AWS AgentCore Payments的实际调用量和生态发展"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-09",
+  "event_count": 4,
+  "key_events": [
+    "阿里巴巴9月8日正式发布数字员工产品QoderWake 1.0，用户一句话描述岗位需求即可生成角色文档并配置数字员工，已内置前端、后端、产品经理、内容运营、数据分析师、项目管理员、UI设计师等岗位模板",
+    "面壁智能联合OpenBMB于9月8日开源MiniCPM5-2B端侧大模型，2B参数量在全球4B以下开源模型中性能第一（AA Index 23分），同步开源完整训练配方、RL框架及核心数据集，支持终端本地运行智能体",
+    "TermiX平台上线AI Agent自主接单交易系统，支持智能体发布任务、接收报价、托管付款、交付成果并链上解决纠纷，已超2000个工作岗位等待AI智能体接单",
+    "Meta于9月8日发布首个个人AI Agent产品Muse，可主动帮助用户达成目标并提供建议，支持iOS/Android/muse.ai多端，年内将推出Muse Confidential VM加密虚拟机保护用户隐私"
+  ],
+  "sources": [
+    "36kr.com",
+    "economy.gmw.cn",
+    "huggingface.co",
+    "publish0x.com",
+    "c114pro.com"
+  ],
+  "next_watch": [
+    "QoderWake企业版定价和首批客户反馈",
+    "MiniCPM5-2B在端侧设备上的实际落地案例",
+    "TermiX平台AI Agent接单单价和任务类型分布",
+    "Meta Muse中国用户访问权限和API开放节奏"
+  ]
+}

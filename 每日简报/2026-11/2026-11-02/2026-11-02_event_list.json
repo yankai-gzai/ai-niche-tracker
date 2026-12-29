@@ -1,0 +1,60 @@
+[
+  {
+    "events": [
+      {
+        "event": "11月1日阿里云开发者社区发布OPC一人公司通关手册第51篇：19岁学生小V零代码靠AI当员工做出AI剪片App（自动找高光、自动切段、自动烧字幕、爆款概率评分、一键分发），5个月跑到近4周MRR 1.12万美元（约8万元/月）、约400个付费用户、数万注册，订阅9/39/99美元三档，获客成本仅每天45分钟加约15美元/月（复制已验证爆款视频格式），零团队零融资对标单轮融资3.6亿元的头部剪片公司",
+        "event_time": "2026-11-01 10:39",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "典型的一人公司真实案例加完整变现数据（收入、付费用户、定价档位、获客成本、竞争对比），且方法论可直接复制到内容工具/垂直工具赛道，完全符合「AI创业真实案例和变现数据」的追踪方向与用户偏好。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1777639",
+      "https://cloud.tencent.com.cn/developer/article/2773404"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月1日阿里云开发者社区拆解海外一人公司TrustMRR：创始人用Stripe/LemonSqueezy/Paddle只读API核验收入后公开展示真实MRR，把「验证收入」本身做成产品，形成「可核验收入数据库+项目并购交易市场」，1人0融资、20万月访问、近30天约4万美元收入、过去365天促成148笔收购；收费结构为成交抽成4%-6%+29美元起上架费+19/79/399美元起曝光加购+199美元/年数据库订阅，上线5天做到1.838万美元MRR、平均23天完成一笔收购、定价合理项目48小时内收到3个报价",
+        "event_time": "2026-11-01 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "提供了一条全新的变现模式——把「信任/可核验」做成产品并搭建双边撮合市场，一人零融资可跑，且给出了可复制的收费结构与冷启动路径，属于「AI变现新模式」范畴。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1777577"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月1日GitHub日榜（按近24小时Star增量）新上榜一批可直接接单或套壳的AI项目：pingdotgg/t3code——统一控制本机多个AI编程智能体（Claude Code、Codex、Cursor、Grok Build、OpenCode）的跨端面板，总星3.54万、单日+2685；heydamir/unslop——自动检测并修掉AI生成界面的「AI味」（紫渐变、光晕、emoji标签、间距不均），单日+2272；vercel-labs/agent-desktop——用操作系统无障碍树让Agent可靠读写桌面应用、避免像素匹配，单日+1807；thedotmack/claude-mem——会话记忆压缩并在后续会话自动注入上下文，总星10.78万、单日+1662；wangzan101/Mika——安卓本地一句话口令自动操作各类App的AI助手，单日+1373",
+        "event_time": "2026-11-01 07:36",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "GitHub Trending新上榜项目，每个都能直接变成「帮客户搭/帮客户部署/做套壳增值」的交付生意，属于「GitHub新项目带来的新机会窗口」，可落地且不需要大团队。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://cloud.tencent.com/developer/article/2773348"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "11月1日36氪报道OpenAI帮助中心上线额度说明文档：从12月起Plus、Pro、Business三档付费计划的用量额度将在ChatGPT与Codex之间共享，此前10月30日起Pro 200在Work与Codex的额度已从Plus的20倍降至10倍；同期Anthropic于10月31日把Max 5x与Max 20x更名为Max（100美元/月）与Ultra（200美元/月），对已认证Ultra账户取消5小时用量限制，并紧急下架原定的Pro 200降额计划——两家头部厂商的订阅正从「按消息条数」转向按token计价的预付额度包",
+        "event_time": "2026-11-01 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "直接改写一人公司最核心的成本结构：靠订阅额度套壳、批量做内容或跑Agent服务的毛利模型会随额度合并与token计价重算，属于成本侧新机会窗口，也是小团队定价策略必须立刻跟进的变量。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4050682558714755",
+      "https://36kr.com/p/4049021975886084"
+    ]
+  }
+]

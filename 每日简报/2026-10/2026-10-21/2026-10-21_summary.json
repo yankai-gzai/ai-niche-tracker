@@ -1,0 +1,26 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-21",
+  "event_count": 5,
+  "key_events": [
+    "AI模拟推特产品Status月流水破100万美元、收入较年初增长35倍、年化数千万美元，增长靠订阅权益+代币设计拉动老用户付费而非新增下载；同期字节猫箱以低知名度拿下2026Q1中国iOS收入榜第一、累计内购超2200万美元，单MAU收入约为即梦AI的5倍，验证AI陪伴赛道高ARPU",
+    "视频Content Agent产品Pexo（北京极致上下文）完成超千万美元天使轮，7月上线至今覆盖80多国、近百万注册、ARR破100万美元、复购率超50%、80%流量来自英美澳加，登顶Product Hunt日榜，定位直接交付成片替代代理商制作预算",
+    "虎嗅披露一人公司新样本：黄有璨一人公司年入千万并发起超级OPC/OPT联盟做个体协作网络；徐翀靠深度内容吸引45家头部机构、用AI数字员工交付机构投研服务，首年盈利第二年营业额增长3倍；11月21-22日虎嗅F&M创新节设OPC专场",
+    "2人团队Treg（Agent数据/API市场，按用量整合找人、SEO/AEO、爬虫及上百个AIGC模型端点）发布三周营收达此前产品数倍，增长拐点来自零宣发上架早期Codex Plugin Marketplace；判断6-12个月0人公司不成立、人+Agent协同寄生Claude Code/Codex生态是机会，同生态ChatCut、Orca/ADE（8万star）、Vibe Island已跑出"
+  ],
+  "sources": [
+    "https://m.36kr.com/p/4034269240775816",
+    "https://m.huxiu.com/article/4898877.html",
+    "http://news.qq.com/rain/a/20261020A0A7XJ00",
+    "https://www.woshipm.com/ai/6481261.html",
+    "https://www.huxiu.com/article/4898912.html",
+    "http://news.qq.com/rain/a/20261020A0BGRV00"
+  ],
+  "next_watch": [
+    "Status代币/订阅付费点细节及下载回落后的留存，AI信息流陪伴玩法能否被国内小团队复制",
+    "国内大厂（猫箱/星野/字节）是否开放陪伴人设与世界观UGC创作分成",
+    "Codex/Claude Code Plugin Marketplace排序与分成规则变化，扣子等国内Agent平台是否出现同类插件市场红利",
+    "视频Agent按成片交付模式在中文电商、本地生活垂直场景的复购表现",
+    "超级OPC/OPT联盟准入与分单机制，是真协作网络还是培训包装"
+  ]
+}

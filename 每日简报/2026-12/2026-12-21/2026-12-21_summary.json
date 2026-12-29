@@ -1,0 +1,24 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-12-21",
+  "event_count": 6,
+  "key_events": [
+    "12月21日中国银联启动智能体支付开放合作计划，APOP框架进入商业落地，上线智能体支付业务专区与KYA认证中心（机构代码、Agent ID、数字证书三者绑定、注册即核验）",
+    "12月20日钛媒体报道计价单位从token转向按结果成交：Meta Muse Ember 1.1每百万输入0.07美元、输出0.35美元降30%，IDC预测2028年70%软件供应商转向结果定价",
+    "12月21日解放日报调查：九成以上OPC入驻零订单、工位五成以上没人，颜天造物靠企业定制片月入2万—3万元（自述），算力占项目八成支出",
+    "12月21日光明日报引中国经济信息社报告：一人公司行业整体存活率不足10%，超六成创业者对OPC模式存在认知偏差",
+    "12月21日SoloBiz复盘Vsub：核验累计约30万美元、11月30469美元，因Lemon Squeezy 2027年3月31日停业而挂售，要价一小时内30万抬到50万美元",
+    "12月21日AI Bacon报道MissumAI研究：36个周末产品仅1个支付验证月入过万美元，其周末只是2025年3月第一版、之后又迭代21个月"
+  ],
+  "sources": [
+    "https://www.news.cn/money/20261221/49103f02ebbf419a89a3072dd891b3ac/c.html",
+    "https://www.163.com/dy/article/LEMHJRHT0519BND1.html",
+    "https://news.qq.com/rain/a/20261220A0A1X600",
+    "https://www.chinanews.com.cn/cj/2026/12-21/10752281.shtml",
+    "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33449.html",
+    "https://solobiz.cc/stories/ethan-nguyen",
+    "https://theaireceipts.com/case-studies/vsub/",
+    "https://aibacon.net/posts/missumai-weekend-build-study-1-of-36-verified-10k-dec-19.html",
+    "https://missumai.com/research/built-in-a-weekend-is-a-launch-story"
+  ]
+}

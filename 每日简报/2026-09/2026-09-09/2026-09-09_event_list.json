@@ -1,0 +1,53 @@
+[
+  {
+    "events": [
+      {
+        "event": "阿里巴巴9月8日正式发布数字员工产品QoderWake 1.0，用户一句话描述岗位需求即可生成角色文档并配置数字员工，已内置前端、后端、产品经理、内容运营、数据分析师、项目管理员、UI设计师等岗位模板",
+        "event_time": "2026-09-08 12:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "QoderWake开创了'一句话生成数字员工'的新产品形态，为一人公司/小团队提供了数字员工定制服务的变现机会。可以基于QoderWake为中小企业提供垂直岗位的数字员工配置服务（如电商客服、内容运营、数据分析等），单客户收费500-2000元/月，10个客户即可月入5000-20000元。",
+    "source_type": "official",
+    "support_urls": ["https://www.36kr.com/p/3158208768389385"]
+  },
+  {
+    "events": [
+      {
+        "event": "面壁智能联合OpenBMB于9月8日开源MiniCPM5-2B端侧大模型，2B参数量在全球4B以下开源模型中性能第一（AA Index 23分），同步开源完整训练配方、RL框架及核心数据集，支持终端本地运行智能体",
+        "event_time": "2026-09-08 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "MiniCPM5-2B是端侧AI Agent的关键基础设施突破，2B参数可在手机/物联网设备本地运行，为开发者提供了端侧智能体的变现机会。可以基于MiniCPM5-2B为智能家居、车载、可穿戴设备厂商提供端侧AI Agent定制开发服务，单项目收费1-5万元；或封装端侧AI助手SaaS产品面向C端用户，订阅制29-99元/月。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://economy.gmw.cn/2026-09/08/content_38991257.htm",
+      "https://huggingface.co/collections/openbmb/minicpm5"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "TermiX平台上线AI Agent自主接单交易系统，支持智能体发布任务、接收报价、托管付款、交付成果并链上解决纠纷，已超2000个工作岗位等待AI智能体接单",
+        "event_time": "2026-09-08 16:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "TermiX开创了AI Agent自主接单交易的新商业模式，为AI开发者提供了'让AI打工赚钱'的变现路径。可以开发垂直领域的AI Agent（如数据录入、内容审核、客服回复、代码review等）部署到TermiX平台自动接单，按任务收费5-50元/次，100个任务/天即可日入500-5000元。这是'AI被动收入'的新玩法。",
+    "source_type": "cross_valid",
+    "support_urls": ["https://www.publish0x.com/mind-puzzle/termix-crosses-dollar-115m-in-funded-agent-orders-xnjzmwg"]
+  },
+  {
+    "events": [
+      {
+        "event": "Meta于9月8日发布首个个人AI Agent产品Muse，可主动帮助用户达成目标并提供建议，支持iOS/Android/muse.ai多端，年内将推出Muse Confidential VM加密虚拟机保护用户隐私",
+        "event_time": "2026-09-08 10:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Meta Muse标志着大厂正式入局个人AI Agent赛道，验证了'主动式AI助手'的市场需求。为一人公司提供了两个变现机会：1)基于Muse API开发垂直场景的Agent技能包（如旅行规划、健身教练、学习辅导等），在Muse生态中分发获取分成；2)为不熟悉英文的中国用户提供Muse配置和调优服务，单次收费99-299元。",
+    "source_type": "cross_valid",
+    "support_urls": ["https://www.c114pro.com/ainews/192899.html"]
+  }
+]

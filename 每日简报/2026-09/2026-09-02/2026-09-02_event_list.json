@@ -1,0 +1,59 @@
+[
+  {
+    "events": [
+      {
+        "event": "影眸科技9月1日正式发布世界生成模型Hyper3D WorldGen，实现单图生成完整可编辑3D场景（基于SIGGRAPH 2025最佳论文CAST技术），同步VAST完成约30亿元B/B+轮融资并发布Tripo P2.0旗舰模型，AI 3D AIGC赛道从单物体生成迈入场景级生成产业化分水岭",
+        "event_time": "2026-09-01 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "3D AIGC世界生成是典型小众但非冷门的AI赛道：技术门槛已跨过（单图即可生成可编辑3D场景），应用端涵盖游戏资产、室内设计、XR内容、电商3D展示、具身智能仿真等，一人公司可切入的细分场景明确（如电商3D商品展示代工、游戏UGC资产包、室内设计快速出图等），竞争格局处于早期，影眸/VAST两家头部尚未形成垄断，变现路径清晰（按场景/资产计费或订阅制）",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.donews.com/news/detail/4/6693225.html",
+      "https://www.163.com/tech/article/L5OH2LJ100098IEO.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "字节跳动开源桌面自动化项目UI-TARS-desktop上线GitHub即获38k+星标，基于多模态视觉模型实现看懂屏幕+自主操控桌面软件，Apache 2.0协议完全免费，个人商用均可，主要面向Windows桌面全软件兼容，标志大厂开源Computer Use能力从云端下沉到本地桌面",
+        "event_time": "2026-09-02 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "桌面自动化是AI Agent落地的'最后一公里'，UI-TARS-desktop开源直接降低一人公司做RPA替代服务的门槛：不用自己训练视觉模型，直接基于开源项目包装为'企业桌面自动化解决方案'。小众但需求真实——财务对账、电商批量上架、数据录入等重复性办公场景，客单价高(企业私有化部署1-5万/套)且可订阅制收维护费，竞争格局上OpenClaw/豆包工作都聚焦通用场景，垂直行业自动化方案仍是蓝海",
+    "source_type": "official",
+    "support_urls": [
+      "https://github.com/bytedance/UI-TARS-desktop"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Anthropic 9月1日发布Claude Fable 5.1模型并实施'性能跃迁+成本腰斩'组合拳：缓存读取价格从1美元/百万Token直降到0.25美元/百万Token(-75%)，典型任务总成本降25%、复杂Agent任务最高降45%，8项公开基准测试全部夺冠，同步推出反蒸馏安全机制；OpenAI同期宣布下一代模型Astra达到'关键级'网安能力门槛但将限制功能发布",
+        "event_time": "2026-09-01 22:00",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "谷歌宣布将于9月4日(周三)正式发布Gemini 3.8 Flash模型(内部代号skimaki)，8月已在内部编程工具Jetski完成测试，工程师反馈在编码能力上优于Anthropic Opus；此前Gemini 3.7 Flash已实施限时半价促销(年底前输入$0.75/百万Token、输出$3.75/百万Token)",
+        "event_time": "2026-09-02 08:00",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "Manus 9月1日正式宣布恢复独立公司运营，原创始团队(肖弘/张涛/季逸超)重新掌舵，此前经历运营主体变更和数据迁移阵痛；公司将以独立AI Agent实验室形式继续推进通用AI智能体产品，标志中国AI Agent创业公司走过一轮资本整合周期",
+        "event_time": "2026-09-01 13:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "三大事件共同指向'大模型能力平民化'趋势对小众赛道的结构性利好：1)Fable 5.1缓存成本降75%让长会话Agent服务的成本结构大幅改善，一人公司做垂直Agent（法律/医疗/客服）的毛利空间被打开；2)Gemini 3.8 Flash半价+竞品降价让'模型调用成本'不再是创业门槛，竞争焦点转向场景理解和用户体验；3)Manus恢复独立证明Agent赛道资本整合完成、生态走向成熟，围绕Agent的周边服务（Agent部署/定制/培训）机会窗口正在打开。这不是大模型本身的机会，而是大模型'便宜+好用+安全'之后催生出的'Agent服务化'周边小众赛道",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3965506148652681",
+      "https://tech.ifeng.com/c/8w5712brU9C",
+      "https://www.coindesk.cc/google-to-unveil-gemini-3-8-flash-on-wednesday-108791.html",
+      "https://m.thepaper.cn/newsDetail_forward_33982655",
+      "https://global.chinadaily.com.cn/a/202609/01/WS6a96940be4b06d4aa055bb70.html"
+    ]
+  }
+]

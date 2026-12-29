@@ -1,0 +1,22 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-14",
+  "event_count": 3,
+  "key_events": [
+    "火思动力Pyromind开源token级大小模型协同推理框架PyroDash，4B小模型自己决定何时一次性交接大模型，五项数学基准上省钱模式把成本从49.36美元降到1.78美元（推理成本约降96%），准确率优先模式64.04%反超纯大模型57.68%且成本低两成，已开源权重/配方/代码。",
+    "快手可灵AI升级创作者计划至Creator Program 3.0并推出灵感聚光灯计划，单条爆款AI视频最高奖6000元、单创作者月封顶1.2万元，月度现金池数百万+千万级灵感值，另配不限量算力、海量曝光和千万元专项推广，目标孵化AI创作者IP。",
+    "河北雄安/廊坊做实AI一人公司OPC扶持矩阵：雄安揭牌4家OPC社区、开放6万平米空间，给初创OPC提供6个月免费算力和Token、AI工具/垂类智能体，配套算力券/Token券/语料券、算力贷/数据贷和创业担保贷；9月13日办AI新跨境·OPC新势力跨境电商专场。"
+  ],
+  "sources": [
+    "http://news.qq.com/rain/a/20260913A04BGJ00?adChannelId=tech",
+    "https://github.com/Pyromind-Dynamics/PyroDash",
+    "https://ai-damn.com/kling-ai-rolls-out-major-creator-incentives-to-boost-video-innovation-1777418938874",
+    "https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202609/13/bcb23dfc-9138-49c5-994e-9064cd19aa2a.html",
+    "https://m.sohu.com/a/1075565375_727582/"
+  ],
+  "next_watch": [
+    "跟踪开源大小模型智能路由（PyroDash类）是否被快速封装成面向中小团队的API降本网关SaaS或FDE交付包，及其在编程外场景的降本复现。",
+    "观察可灵Creator Program 3.0达标规则、激励持续性和标杆AI创作者IP的商单/分成二次变现，以及即梦等竞品是否加码对打。",
+    "核实雄安/廊坊OPC社区免费算力申报门槛、额度细则和跨境电商资源对接成色，判断是否值得迁址注册。"
+  ]
+}

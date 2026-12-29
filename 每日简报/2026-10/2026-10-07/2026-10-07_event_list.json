@@ -1,0 +1,79 @@
+[
+  {
+    "events": [
+      {
+        "event": "真实OPC案例被拆解披露：一个人在柏林操盘、AI全程介入、生产交给中国供应链的普拉提防滑袜品牌，拿货价1.5美元售价16-18美元，首月30天销售额270万美元、毛利率68%、订单超10万，一条3秒痛点视频拿下210万播放、广告转化率7.19%（约为行业均值3倍）",
+        "event_time": "2026-10-06 10:29",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「AI创业真实案例和变现数据」方向：一人公司+AI内容生产+中国柔性供应链的完整闭环，含具体定价、毛利、转化率数据，直接支撑AI选品+短视频投流这一小团队可复制赛道。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://developer.aliyun.com/article/1768126",
+      "https://cloud.tencent.com/developer/article/2755763"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "OpenAI公布应对欧盟AI Act透明度义务的文本水印方案textGrain：全球API客户即日起可为部分模型主动开启水印（默认关闭），未来数周欧盟境内各档ChatGPT和Codex文字输出将默认加入不可见统计水印，检测工具向经审核研究者开放，技术方法与宾夕法尼亚大学、耶鲁大学联合发布并计划开源；约10%词语被同义替换后检测率从92%降至66%",
+        "event_time": "2026-10-05 23:36",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「AI监管政策变化催生的新赛道」和「大厂开放平台带来新机会窗口」：欧盟AI Act透明度条款已生效，AI内容溯源/检测从概念变成合规刚需，小团队可做检测工具、合规代写与水印接入服务。",
+    "source_type": "official",
+    "support_urls": [
+      "https://help.openai.com/zh-hans-cn/articles/12141645-eu-ai-act-openai-resources-and-customer-guidance",
+      "https://36kr.com/p/4013699052588937",
+      "https://www.techzine.eu/news/security/144764/openai-introduces-ai-watermark-for-texts-in-the-eu/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "信任与安全初创公司Musubi开源（Apache-2.0）PolicyLM-1.7B决策模型：运营者用自然英语写下内容政策，模型直接对消息按条目打分、无需随政策变更重新训练，NVIDIA L4上35毫秒、H100上22毫秒（官方称50毫秒内）输出判断，17亿参数，效果对标传统分类器",
+        "event_time": "2026-10-06 23:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「大厂AI开放平台/开源项目带来的新机会窗口」：开源小模型让小团队零训练成本给社区、论坛、小型UGC平台做可自定义规则的实时审核服务，属于判断型模型能力零件化售卖趋势的新工具。",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.musubilabs.ai/blog/introducing-policylm-1-7b",
+      "https://worldnl.com/musubi-unveils-policylm-1-7b-for-real-time-content-moderation-516042.html",
+      "https://www.tokenpost.kr/news/ai/419075"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "OpenAI「28天连续发布」第二天四连更：Auto-review（独立Agent自动审批越权操作，中断频率约为手动审批1/200）对ChatGPT登录用户免费、不再消耗套餐额度；API付费层级由五档简化为Build/Launch/Grow三档、最高档累计付费门槛从1000美元降至500美元；GPT-6 Luna驱动的Decisions API开放公测（条件判断/选项分类/标准评分，特定判断任务最高提速10倍）；Meetings插件上线会议记录",
+        "event_time": "2026-10-07 06:27",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「AI新工具发布与变现机会」：Decisions API把判断型任务变成低成本可调用零件，API高档门槛减半让小开发者更容易拿到高限速，直接降低小团队做垂直判断类产品（投诉分流、图片检查、风险筛查）的启动成本。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://news.qq.com/rain/a/20261007A02F1V00",
+      "https://tech.ifeng.com/c/8x1HFZ0af7d"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Sierra与Meta联合Genesys、Instinct、Rocket、Shopify、Stripe、沃尔玛发布开放标准Personal Agent Protocol：规定个人AI代理如何与企业互动，企业可验证访问者是真人还是代理、完成身份认证并看清代理在站内的动作，Sierra将提供设计工作坊和参考实现；背景是亚马逊等企业已屏蔽Muse等代理的抓取访问",
+        "event_time": "2026-10-06 21:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "符合「AI新玩法、AI变现新模式」：个人代理流量正在成为继搜索、社交之后的新入口，企业需要按新协议做适配和身份接入，小团队可做代理可发现性/接入适配咨询与代实施服务，窗口期刚开启。",
+    "source_type": "official",
+    "support_urls": [
+      "https://sierra.ai/blog/introducing-personal-agent-protocol",
+      "https://www.unite.ai/sierra-unveils-personal-agent-protocol-built-with-meta-and-partners/"
+    ]
+  }
+]

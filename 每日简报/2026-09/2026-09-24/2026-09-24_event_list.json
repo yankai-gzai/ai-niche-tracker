@@ -1,0 +1,74 @@
+[
+  {
+    "events": [
+      {
+        "event": "36氪9月23日披露Manus最新收入数据：截至2026年6月底ARR从2025年12月Meta收购时约1亿美元攀升至4亿至5亿美元区间，不到一年翻4到5倍，日收入从约30万美元涨到近150万美元，通用Agent的真实付费市场被验证",
+        "event_time": "2026-09-23 21:12",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI创业真实案例和变现数据，展示通用Agent产品从小体量做到数亿美元ARR的真实曲线，为一人公司/小团队判断Agent方向的付费天花板提供硬数据，符合用户对真实收入数据的偏好",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/3995933413003140"]
+  },
+  {
+    "events": [
+      {
+        "event": "Forbes 9月23日报道25岁创始人Ali Ansari的Micro1完成超1亿美元融资、估值40亿美元：从年入700万美元的AI招聘小公司转型为AI训练数据供应商，当前收入run rate已超5亿美元，xAI两名联合创始人参与本轮投资，验证为大模型提供训练数据这门小切口生意的爆发力",
+        "event_time": "2026-09-23 02:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "小团队从招聘服务切入AI训练数据，一年多做到数亿美元收入，属于AI开放生态催生的新机会窗口和真实变现案例，小团队可参考其从垂直服务到数据供给的转型路径",
+    "source_type": "cross_valid",
+    "support_urls": ["https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/", "https://www.forbes.com.tr/ekonomi/25-yasindaki-ali-ansari-nin-girisimi-micro1-4-milyar-dolarlik-degerlemeye-ulasti"]
+  },
+  {
+    "events": [
+      {
+        "event": "南京汇智智能9月23日发布国内首个FDE直连企业客户的智能体服务平台Hellome：企业发布需求、认证FDE带统一桌面智能体Hzhermes承接，交付周期压缩到周级；FDE在项目中打磨成熟的方案可封装成技能包上架复用，一次劳动多次变现，项目交付费之外赚技能资产长尾收益",
+        "event_time": "2026-09-23 17:58",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "FDE是用户明确关注的新业务方向，Hellome把FDE从卖人时变成卖资产、提供接单平台和技能包变现通道，个人工程师可直接注册承接订单，属于一人公司可落地的新机会窗口",
+    "source_type": "cross_valid",
+    "support_urls": ["https://news.qq.com/rain/a/20260923A0AHUI00", "https://36kr.com/p/3995707364692097"]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪9月22日报道叁仟科技推会思考的AI数字人帮中小商家做直播：60秒克隆形象、综合成本降约90%，已服务超1000家商家、覆盖30余个县域市场，头部家纺客户数字人直播月GMV破1000万元、转化率提升35%、成本降70%，公司正启动3000万元天使轮融资",
+        "event_time": "2026-09-22 18:33",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI数字人直播代运营是小团队可直接复制的服务型赛道，报道给出1000家付费商家、县域市场和千万月GMV的真实数据，明确了中小商家付费意愿和成本结构，符合有真实案例支撑的筛选标准",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/3993937392024582"]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪9月23日报道外贸AI工具贸海鲸上线：把中小外贸企业找客户、写开发信、判断买家可信度三件手工活收进同一套AI助手，按账号收订阅费，已有40余家稳定付费用户、1家意向合作企业，团队正寻求天使轮或孵化器合作；背景是45.47万亿元外贸盘子里这些环节仍主要靠业务员手工",
+        "event_time": "2026-09-23 11:56",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "垂直外贸场景的小团队AI工具创业样板，产品已上线并有40余家真实付费用户，证明细分行业SaaS订阅模式可行，一人公司可照此路径切其他传统行业的手工流程",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/3988780887571205"]
+  },
+  {
+    "events": [
+      {
+        "event": "Indie Hackers 9月23日专访：斯洛文尼亚独立开发者Jure Sotošek把周末项目ParakeetAI在两年内bootstrap做到月收入超100万美元、用户超150万，产品是实时AI通话助手（面试、销售等高 stakes通话边听边给答案），小团队靠月约10亿次播放的短视频自然流量做分发，早期即开始收费",
+        "event_time": "2026-09-23 09:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "教科书级的一人/极小团队AI变现案例：无融资、10次失败后从面试助手单点切入，靠软件+AI+短视频分发做到百万美元MRR，直接回应小团队做什么产品、怎么获客、何时收费的问题",
+    "source_type": "cross_valid",
+    "support_urls": ["https://www.indiehackers.com/post/tech/from-weekend-project-to-1m-mrr-in-two-years-YRaa1QlGTjaqh0XgzWkc"]
+  }
+]

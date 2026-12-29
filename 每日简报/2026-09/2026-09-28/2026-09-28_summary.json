@@ -1,0 +1,27 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-28",
+  "event_count": 4,
+  "key_events": [
+    "Anthropic把Claude Design向所有付费用户全量开放：对话生成设计系统/网站原型/幻灯片并一键交接Claude Code，Figma股价下跌7.7%",
+    "Anthropic砍掉Workbench改名Playground：API能力滑块化、勾选即用、网页调通一键导出代码，不写代码也能跑Claude API",
+    "国内首部获公映许可的AI原生动画电影《三星堆：未来往事》定档10月23日，AI长片走通院线审批通道",
+    "央视定性AI数字人不能当代言人：AI医生带货责任穿透到广告主、制作机构和运营方，已有判例处罚乃至移送刑事"
+  ],
+  "sources": [
+    "https://www.ai-stat.ru/news/2026-09-28-weekend-claude-design-gemini-tts",
+    "https://www.aibreakingwire.com/news/anthropic-unifies-claude-chat-and-cowork-in-major-workspace-overhaul",
+    "https://finance.sina.com.cn/wm/2026-09-27/doc-initfpar4907128.shtml",
+    "https://tech.ifeng.com/c/8wkqkJLG3Nx",
+    "https://wap.cj.sina.cn/pc/7x24/5114603",
+    "https://www.donews.com/news/detail/8/6724893.html",
+    "https://ysxw.cctv.cn/article.html?channelId=1119&item_id=1399576844229834983&toc_style_id=feeds_default",
+    "https://m.sohu.com/a/1081527648_121138606/"
+  ],
+  "next_watch": [
+    "Claude Design全量后是否出现模板/代做服务，以及生成页面同质化带来的差异化设计溢价",
+    "Playground零门槛试用是否催生帮中小企业先试模型再交付的轻量接单玩家",
+    "《三星堆：未来往事》10月23日票房口碑，验证AI长片赛道真伪",
+    "数字人带货责任穿透后平台商家的整改动作及合规审查服务付费意愿"
+  ]
+}

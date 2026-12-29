@@ -1,0 +1,65 @@
+[
+  {
+    "events": [
+      {
+        "event": "海外AI社交产品「Status」（AI模拟推特：用户选Kpop/游戏/小说等世界观自建身份，刷AI生成信息流并与AI角色互动）异军突起，月流水突破100万美元，创始人披露收入较年初增长35倍、年化收入已达数千万美元；其5月流水抬升时下载量几乎没变，增长主要来自订阅权益和代币付费设计拉动的老用户转化",
+        "event_time": "2026-10-21 07:23",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "虎嗅10月20日披露Sensor Tower数据：字节旗下低知名度AI陪伴App「猫箱」拿下2026年Q1中国iOS市场收入榜第一（超过即梦AI、Kimi），仅iOS内购累计吸金超2200万美元；按8月单MAU的iOS收入口径，其赚钱效率约为即梦AI的5倍、星野和筑梦岛的4倍，7月人均单日使用时长14.8分钟高于豆包11.6分钟",
+        "event_time": "2026-10-20 12:06",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI陪伴/角色扮演是一人团队可切入、付费意愿被反复验证的小众赛道：海外Status证明'AI信息流+世界观沉浸+代币/订阅'的新玩法不靠买量也能做到千万美元级年化，国内猫箱证明AI陪伴用户ARPU远超工具类产品，且大厂之外仍有大量垂类人设/圈层空白，符合'有真实收入数据、小团队可落地'的筛选标准",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.36kr.com/p/4034269240775816",
+      "https://m.huxiu.com/article/4898877.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "视频Agent产品Pexo母公司北京极致上下文完成超千万美元天使轮融资（达泰资本、松禾创投、视觉中国、深圳天使母基金等），Pexo自7月上线覆盖80多个国家、近百万注册用户、ARR突破100万美元、付费用户复购率超50%、约80%流量来自英美澳加，近期登顶Product Hunt日榜；产品用实时规划替代预设Workflow，支持圈选画面自然语言改视频（Mark to Fix），定位直接交付成片、替代代理商制作预算而非卖软件订阅",
+        "event_time": "2026-10-20 19:53",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Content Agent'承接完整任务而非卖工具'的方向被资本和早期收入双重验证，小团队可照抄其定位逻辑：不卷生成功能，而是面向营销/电商客户按成片交付收费；Pexo四个月百万美元ARR和50%复购率给出了明确的变现路径和天花板参照",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://news.qq.com/rain/a/20261020A0A7XJ00",
+      "https://www.woshipm.com/ai/6481261.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "虎嗅10月20日集中披露多个一人公司真实样本：连续创业14年的黄有璨实践一人公司做到年入千万，并发起「超级OPC/OPT联盟」把单人成功经验拓展为超级个体协作网络；徐翀靠深度内容吸引近45家头部机构主动上门，用一组AI数字员工协作完成机构投研服务，创业首年盈利、第二年营业额增长3倍；另有叶志伟做AI记忆助理、00后设计师小鹅做AI打印桌宠等案例，11月21-22日虎嗅F&M创新节设OPC专场",
+        "event_time": "2026-10-20 15:04",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "两个案例分别给出'AI投研内容获客+数字员工交付'和'OPC联盟协作'两条可复制路径：徐翀模式适合有行业经验的个人零成本起步（内容即获客、AI即交付团队），超级OPC/OPT联盟预示单人公司之间分包协作正在组织化，对一人公司定位和FDE业务有直接参考价值",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.huxiu.com/article/4898912.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "「十字路口」播客10月20日对谈Treg团队：这家2人小公司9个月三次pivot后定位'给Agent用的数据和API市场'（OpenRouter for data and tooling），一个key按用量调用Apollo/RocketReach找人、SEO/AEO、Apify爬虫及上百种AIGC视频模型等vendor，发布三周营收即达此前产品SuperDesign的数倍；其增长拐点是把CLI+Skill发布到早期Codex Plugin Marketplace（零宣发涌入海量用户、churn更低），团队明确判断'6-12个月0人公司不成立，人+Agent协同+寄生Claude Code/Codex生态才是机会'，同生态ChatCut（Codex里剪视频）、Orca/ADE（8万GitHub star）、Vibe Island（黑客松冠军付费小工具）等均已跑出",
+        "event_time": "2026-10-20 17:23",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Claude Code/Codex生态插件/数据中转是刚被验证的新小众赛道：早期Plugin Marketplace有流量红利、无需自研模型、按用量抽成，2人团队三周做出数倍营收，对技术出身的一人公司是可立即动手的方向；访谈还给出具体打法（CLI包Skill上架、字母排序蹭早期流量、Agent评价数据飞轮）",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "http://news.qq.com/rain/a/20261020A0BGRV00"
+    ]
+  }
+]

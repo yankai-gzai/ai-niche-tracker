@@ -1,0 +1,33 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-07",
+  "event_count": 5,
+  "key_events": [
+    "柏林单人操盘的普拉提防滑袜OPC案例：AI全程介入+中国供应链，拿货1.5美元售16-18美元，30天销售270万美元、毛利率68%，3秒痛点视频210万播放、转化率7.19%",
+    "OpenAI公布欧盟AI Act合规文本水印textGrain：API客户可主动开启，数周内欧盟ChatGPT/Codex默认加不可见水印，方法联合宾大耶鲁发布并计划开源，10%同义替换后检测率92%降至66%",
+    "Musubi以Apache-2.0开源PolicyLM-1.7B：自然语言写政策即按条目打分、改规则无需重训，50毫秒内输出，17亿参数对标传统分类器",
+    "OpenAI四连更：Auto-review免费（中断频率约手动1/200）、API五档并三档最高档门槛1000降至500美元、GPT-6 Luna驱动Decisions API公测（判断任务最高提速10倍）、Meetings插件上线",
+    "Sierra与Meta联合沃尔玛/Stripe/Shopify等发布开放标准Personal Agent Protocol，规定个人代理如何与企业互动、完成身份验证与动作可见性"
+  ],
+  "sources": [
+    "https://developer.aliyun.com/article/1768126",
+    "https://cloud.tencent.com/developer/article/2755763",
+    "https://help.openai.com/zh-hans-cn/articles/12141645-eu-ai-act-openai-resources-and-customer-guidance",
+    "https://36kr.com/p/4013699052588937",
+    "https://www.techzine.eu/news/security/144764/openai-introduces-ai-watermark-for-texts-in-the-eu/",
+    "https://www.musubilabs.ai/blog/introducing-policylm-1-7b",
+    "https://worldnl.com/musubi-unveils-policylm-1-7b-for-real-time-content-moderation-516042.html",
+    "https://www.tokenpost.kr/news/ai/419075",
+    "https://news.qq.com/rain/a/20261007A02F1V00",
+    "https://tech.ifeng.com/c/8x1HFZ0af7d",
+    "https://sierra.ai/blog/introducing-personal-agent-protocol",
+    "https://www.unite.ai/sierra-unveils-personal-agent-protocol-built-with-meta-and-partners/"
+  ],
+  "next_watch": [
+    "PolicyLM类策略审核模型是否出现中文版、在国内合规审核场景落地接单",
+    "textGrain检测器开放范围与开源进度，国内是否跟进AI文本溯源标准",
+    "Decisions API实际定价与准确率，垂直判断类小产品（投诉分流/图片检查/风险筛查）变现验证",
+    "个人代理协议首批接入企业与参考实现，代理适配代实施服务是否出现真实报价",
+    "AI选品+痛点短视频投流+中国供应链模式是否出现更多单人品类复制案例"
+  ]
+}

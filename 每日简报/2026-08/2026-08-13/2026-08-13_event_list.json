@@ -1,0 +1,38 @@
+[
+  {
+    "events": [
+      {
+        "event": "闲鱼发布2026上半年AI服务报告：AI服务订单达981.6万单同比增157%，近500万人购买AI服务；增长最快三赛道为AI编程与建站(+1732%)、AI漫剧(+1425%)、AI PPT与办公(+264%)；四线城市卖家占比32.2%居全国第一",
+        "event_time": "2026-08-12 09:27",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "闲鱼首次发布AI服务细分赛道增速数据，直接揭示一人公司/小团队可落地的最快变现渠道和具体赛道排名，AI编程+1732%、AI漫剧+1425%等数据提供了市场验证，四线城市卖家占比第一说明下沉市场机会巨大",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/3935841549450374"]
+  },
+  {
+    "events": [
+      {
+        "event": "开源并行编程Agent开发环境Orca(stablyai/orca)登上GitHub Trending，累计43.7k星标，YC支持，MIT许可；支持同时运行多个AI编程代理(Claude Code/Codex/OpenCode等)，每个代理独立git工作区",
+        "event_time": "2026-08-12 14:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Orca为独立开发者开辟多Agent并行编码服务新品类——用Orca可同时调度5个AI编程代理干活，效率数倍于单Agent，程序员背景的一人公司可基于此提供批量代码重构/测试/迁移服务，市场几乎零竞争",
+    "source_type": "official",
+    "support_urls": ["https://github.com/stablyai/orca"]
+  },
+  {
+    "events": [
+      {
+        "event": "NVIDIA开源Nemotron 3.5 Lightning(30B参数MoE)面向Agent任务，8月11日发布，单块消费级GPU可运行，免费开放下载/使用/修改，输出速度达同类4倍，Agent任务完成速度提高30%",
+        "event_time": "2026-08-12 11:21",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "开源+免费+消费级GPU可运行=独立开发者构建私有Agent服务的成本降至接近零。可针对数据敏感客户(律所/诊所/会计所)提供零API成本的私有Agent部署，与依赖付费API的竞争者拉开成本差距",
+    "source_type": "cross_valid",
+    "support_urls": ["https://36kr.com/p/3935933902945411"]
+  }
+]

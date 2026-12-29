@@ -1,0 +1,23 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-04",
+  "event_count": 3,
+  "key_events": [
+    "Anthropic投入1亿美元启动Claude Frontier Academy，计划2027年底培养1万名FDE，首批采用12周驻场实习模式，学员来自埃森哲/麦肯锡/摩根士丹利等巨头",
+    "杭州96年创业者范佳琪用AI把婚庆方案从3-7天压至1.5小时、泡雕建模从1500元降至2元，靠培训同行一年营收200万",
+    "韩国Law&Company为SuperLawyer接入534万份判例全文检索，形成自有权威数据库+AI问答的一体化法律服务"
+  ],
+  "sources": [
+    "https://www.anthropic.com/news/claude-frontier-academy",
+    "https://finance.sina.com.cn/jjxw/2026-10-03/doc-initxwvx3886852.shtml",
+    "https://news.china.com/socialgd/10000169/20261004/49777174.html",
+    "https://www.chosun.com/english/industry-en/2026/10/02/GV7RTRXGKBBLJBR2UVVWGUDGWY/",
+    "https://en.sedaily.ai/technology/2026/10/03/lawcompany-adds-search-of-534-million-court-rulings-to"
+  ],
+  "next_watch": [
+    "Claude Frontier Academy课程大纲与认证标准是否公开、是否向独立从业者开放",
+    "FDE模式在国内的人才与定价变化，独立FDE窗口期进展",
+    "更多传统非标行业出现AI提效后培训同行的变现闭环",
+    "国内法律/财税领域出现专有数据库+大模型的垂直产品"
+  ]
+}

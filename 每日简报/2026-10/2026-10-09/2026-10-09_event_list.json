@@ -1,0 +1,95 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI宣布GPT-6搭载智能界面（Intelligent UI）向全球所有ChatGPT用户推出：Plus/Pro/Business/Enterprise用户10月7日起用上，Free和Go免费用户10月8日起陆续用上GPT-6 Luna；智能界面让模型自己决定答案呈现方式，可生成图形、可点按按钮和即时交互小工具",
+        "event_time": "2026-10-08 11:52",
+        "relevance_level": "强相关",
+        "time_duplicate_confirmed": true,
+        "time_duplicate_note": "与历史2026-10-08期的Anthropic Claude Haiku 5.5发布完全不是同一事件：本事件是OpenAI GPT-6向免费用户全量开放并上线Intelligent UI，主体（OpenAI vs Anthropic）、产品（GPT-6 vs Haiku 5.5）和事实进展均不同。"
+      }
+    ],
+    "relevance_with_topic": "GPT-6下沉到12亿免费用户意味着最强底座全民可用，且Intelligent UI让AI即时生成可用小工具，小团队基于新能力做垂直产品、模板和服务的门槛和成本进一步降低，属于明确的新机会窗口，符合小众赛道筛选标准。",
+    "source_type": "official",
+    "support_urls": [
+      "https://openai.com/zh-Hans-CN/index/gpt-6-for-everyone/",
+      "https://36kr.com/p/4016873226113158"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "谷歌云在Gemini at Work 2026发布通用工作智能体Gemini Agent：给个目标即可自主工作数天，有独立企业身份，可直接集成Gmail/Drive/Docs/Sheets等Workspace和Microsoft 365，支持创建独立权限的“同事代理”，可在谷歌模型和Claude等模型间动态选择，官方将开放API供第三方集成；当前私人预览，金融和法律有专业版",
+        "event_time": "2026-10-08 20:32",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "企业级Agent平台开放第三方API和多模型动态选择，给小团队留出在平台上做垂直行业“同事代理”、技能包和部署服务的窗口，和用户关注的大厂开放平台新机会、FDE驻场落地方向直接吻合。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/newsflashes/4017205156171651",
+      "https://www.cls.cn/detail/2499939"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "逆向工程MCP项目morluto/rea（Reverse Engineer Anything，MIT协议）爆火并登上GitHub Trending榜首：4.1.0版本10月6日发布后单日新增数千星、几天内从约1.3万冲到2万星；它把Ghidra/Hopper/IDA等逆向工具包成一个MCP服务，41个原生检查工具和14套调查流程，让Claude Code、Codex、Cursor等12个编程代理无源码分析二进制、APK、Electron应用和网站，新增无头JADX APK分析和固件分析，全程本地运行且结论强制带证据和置信度",
+        "event_time": "2026-10-08 08:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "给AI编程代理装上逆向能力的开源新基建，一人团队可直接拿来做竞品功能复刻、闭源SDK行为分析、恶意样本初筛、安全审计接单等付费服务，是典型的小切口、可快速落地的卖铲/服务型机会。",
+    "source_type": "official",
+    "support_urls": [
+      "https://github.com/morluto/rea",
+      "https://www.aicoder.com/news/news-20261008-rea-reverse-engineer-anything-mcp-agents"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI网络电影《灵魂摆渡》“浮生梦”系列（《蝴蝶梦》《天女之梦》《公主之梦》）国庆上新后累计分账票房跨过1000万元：前两部8月22日上线爱奇艺3天分账超300万、首周回本，截至9月23日分账破800万，第三部10月1日上线，三部总时长超197分钟、从立项到完成仅四个半月，由长信传媒用AI全流程制作，被复盘为成熟IP的AI化生产样板",
+        "event_time": "2026-10-08 10:57",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "首次有AI长内容靠平台分账跑出首周回本、千万分账的真实账，验证“成熟IP+AI制作+平台分账”模式可复制，小团队可从承接IP方AI制作、做AI长片工作流服务切入，有真实数据支撑。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4016475517325440",
+      "http://news.qq.com/rain/a/20261008A04CNJ00"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "韩国Growing Lab的LLM金融数据平台Butler订阅用户突破10万：用AI自动采集结构化上市公司业务、业绩和管理层数据并实时更新，2025年8月付费上线后80%用户选年付、留存率80%，付费12个月B2C营收6亿韩元，已向NH投资证券Namu应用供数，下一步做MCP数据市场让AI直接调用经核验的企业数据",
+        "event_time": "2026-10-09 06:06",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "真实小团队案例：靠AI把非结构化垂域数据做成订阅产品跑出10万用户，再升级为MCP数据供给，证明“垂直数据结构化+订阅+MCP卖数据”路径小团队可做且变现数据明确，国内同类市场（A股/港股公司数据）仍是空白。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.chosun.com/english/industry-en/2026/10/09/RHX3JCIZYJH5PAKE5UH24K77C4/"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "GEO平台Limelit开源Apache 2.0项目Limelit Open：自托管的AI搜索可见性追踪器，监控品牌和内容在ChatGPT、Perplexity、Gemini等AI搜索引擎里是否被引用及排名变化，并提供工具和插件让AI代理直接读取这些数据，代码已在github.com/limelit-co/open放出",
+        "event_time": "2026-10-08 09:00",
+        "relevance_level": "强相关",
+        "time_duplicate_confirmed": true,
+        "time_duplicate_note": "与历史2026-10-08期Claude Haiku 5.5发布完全不同：本事件是Limelit开源AI搜索可见性监测工具（GEO赛道），主体、产品、事实均独立。"
+      }
+    ],
+    "relevance_with_topic": "流量入口从传统搜索转向AI答案，AI搜索优化（GEO）是刚起量的小众新赛道，开源工具让一人团队零成本搭建监测能力，可给商家做AI引用监测月报、内容优化代运营，变现路径清晰且尚未饱和。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.abnewswire.com/pressreleases/agentfirst-platform-limelit-releases-limelit-open-an-opensource-ai-search-visibility-tracker_840204.html",
+      "https://www.webanditnews.com/2026/10/08/agent-first-platform-limelit-releases-limelit-open-an-open-source-ai-search-visibility-tracker/"
+    ]
+  }
+]

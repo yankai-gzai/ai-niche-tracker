@@ -1,0 +1,21 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-28",
+  "event_count": 2,
+  "key_events": [
+    "K2 Lab（攀峰智能）旗下Moras公测首季度在TikTok跑出1000万美元+GMV，半年完成三轮融资——纯CPS按成交分佣模式，不向达人收订阅费/Token费，AI全权接管选品、脚本、数字分身视频生成与分发，达人仅需授权账号即可参与分佣",
+    "谷歌DeepMind发布Genie 4世界模型：文字提示→可交互虚拟世界，支持键盘操控、实时自然语言改写、音视频同步生成，模拟时长翻倍至2分钟，底层基于Gemini 3.8 Flash，为游戏原型快速验证和影视场景预演提供新工具"
+  ],
+  "sources": [
+    "https://36kr.com/newsflashes/4042354643571842",
+    "https://www.jiemian.com/article/15238813.html",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+    "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+  ],
+  "next_watch": [
+    "K2 Lab/Moras的CPS模式是否会被国内平台复制，中腰部达人接受度如何",
+    "Genie 4 API全面开放时间，国内世界模型竞品是否跟进",
+    "AI短剧/漫剧赛道在红果分账暴跌后是否有新变现模式突破（本周暂无新动态）",
+    "GPT-6.1 Terra computer use真实交付成本账单：小团队接单价与毛利率变化"
+  ]
+}

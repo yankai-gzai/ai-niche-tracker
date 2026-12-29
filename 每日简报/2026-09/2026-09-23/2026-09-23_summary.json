@@ -1,0 +1,27 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-23",
+  "event_count": 5,
+  "key_events": [
+    "OpenAI美东时间9月22日发布GPT-6 Sol和GPT-6 Luna，承接中阶与轻量任务，即日上线ChatGPT Work/Codex/API，API价格较GPT-5.6促销价下调50%（Sol 2/10美元、Luna 0.10/0.50美元每百万token）",
+    "MiniMax以MIT协议开源MiniMax Code CLI v0.4.12，覆盖终端TUI/无头CLI/ACP，Frontier Harness Eval任务通过率76.7%，可自由使用修改分发",
+    "代码跳动面向商协会等社会组织推AI组织中台，用Agent接管活动、续费、商机撮合，获种子轮；三层收入结构（中台年费订阅毛利55%-75%+增值提点+生态分成），计划2026年签约100家",
+    "新华日报9月23日报道全国首个OPC加速社区鸿鹄汇：59支团队参加销售额定胜负的销售型编程马拉松，单人最高卖1.8万元、团队三天卖2万多元，产品含9.9元恋爱分析师、父母分身等",
+    "噜咔博士9月22日云栖大会发布面向3-18岁的AI Agent平台与终端品牌CapaLeap卡灵，主打儿童灵感创造（Vibe Creating）"
+  ],
+  "sources": [
+    "https://community.openai.com/t/announcing-gpt-6-sol-and-gpt-6-luna/1399925",
+    "https://tech.ifeng.com/c/8we4qKtiuu1",
+    "https://technode.com/2026/09/21/minimax-open-sources-minimax-code-terminal-coding-agent/",
+    "https://36kr.com/p/3982948172495876",
+    "https://www.xhby.net/content/s6ab30ff9e4b04ba60ca5211c.html",
+    "https://36kr.com/p/3994354392267529"
+  ],
+  "next_watch": [
+    "Sol/Luna降价后是否出现高调用量爆款小工具，旧套壳产品毛利与定价变化",
+    "基于MiniMax Code CLI的私有化编码Agent服务和首批付费客户",
+    "代码跳动签约进度、中台年费实际定价及商协会续费情况",
+    "OPC销售型加速社区是否复制到其他城市，成为新的获客渠道",
+    "CapaLeap平台生态是否对第三方内容和技能开放"
+  ]
+}

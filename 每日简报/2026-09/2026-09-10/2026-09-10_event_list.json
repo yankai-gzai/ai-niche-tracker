@@ -1,0 +1,63 @@
+[
+  {
+    "events": [
+      {
+        "event": "OpenAI正式发布GPT Image 2.5图像生成模型及Sketch功能，用户可在ChatGPT内直接画草图作为视觉引导生成图片，同步推出Flare（高速批量）和Sunburst（高精度）两款API变体，API定价较Image 2.0翻倍，延迟降低50%，每周用户生成超30亿张图片",
+        "event_time": "2026-09-09 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Sketch功能直接改变AI商品图可控性——电商智造核心痛点就是精确控制产品图布局和构图，草图引导比纯提示词精准得多；Flare适合批量出图、Sunburst适合高端精修，API分层定价给不同价位的服务商留了空间；30亿张/周的体量说明AI生图已从尝鲜进入规模化生产阶段",
+    "source_type": "official",
+    "support_urls": [
+      "https://openai.com/zh-Hans-CN/news/product-releases/",
+      "https://www.datastudios.org/post/openai-chatgpt-images-2-5-flare-sunburst-api-pricing"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI短剧肖像授权从明星扩展到普通人形成完整供应链：成都出现专门录脸门店日均超10人，平台标价200元/年至500元/终身，代理公司批量收脸打包销售（1万/2万选50人肖像），中老年群体成为最大需求方，9月1日起短剧上线需提交作品登记证书和可信时间戳推动合规化",
+        "event_time": "2026-09-09 10:23",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "这是一个从0到1的新生意：普通人通过授权肖像给AI短剧制作方赚钱，500元终身授权、代理公司批量收脸打包卖给制作方，形成收脸-定价-打包销售的完整供应链；与8月30日已报道的明星数字分身不同，这次是面向普通人的平台化、标准化变现路径，一人公司可以做肖像授权中介或录脸服务",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3975493946143241",
+      "https://www.jiemian.com/article/15073223.html"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI社交陪伴赛道收入数据集中披露：2026年Q1 AI Companion类App移动端内购收入约1.5亿美元是2023年同期12倍以上，中国公司Crushie AI半年赚880万美元进入全球Top4，LoveyDovey放弃美国市场专注亚洲月流水76万美元超Character.AI同期14万美元，非NSFW应用下载量是恋爱类2倍但收入几乎持平",
+        "event_time": "2026-09-09 08:49",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI社交陪伴是已验证的超级变现赛道（半年全球收入3.27亿美元），中国团队在亚洲市场展现出差异化竞争力；LoveyDovey放弃美国专攻亚洲的策略值得关注——说明非英语市场同样能跑出高流水产品，一人公司用现成API+本地化运营有切入空间",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3974690189423104",
+      "https://letschuhai.com/1a672662"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "智象未来（HiDream.ai）旗下内容创作智能体vivago R1于9月8日正式面向全球用户上线，定位全球首个无限时长视频生成与编辑能力的多模态创作智能体，国内版本够搭同步升级发布",
+        "event_time": "2026-09-08 10:00",
+        "relevance_level": "强相关",
+        "time_duplicate_confirmed": true,
+        "time_duplicate_note": "与2026-09-09期阿里巴巴QoderWake 1.0发布(09-08 12:00)时间接近但完全不同事件：vivago R1是智象未来的无限时长视频创作智能体全球上线，QoderWake是阿里巴巴数字员工产品，两者主体、产品、事实均无关"
+      }
+    ],
+    "relevance_with_topic": "无限时长视频生成意味着AI短剧/长视频制作不再受时长限制，从5秒片段到完整短剧可以一站式完成；对一人公司内容创作者来说，这是从片段拼接升级为连贯创作的质变工具，结合之前海艺剧场等平台形成完整AI影视制作生态",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/newsflashes/3975552186102020"
+    ]
+  }
+]

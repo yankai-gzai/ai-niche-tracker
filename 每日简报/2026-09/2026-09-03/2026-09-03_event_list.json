@@ -1,0 +1,65 @@
+[
+  {
+    "events": [
+      {
+        "event": "智谱9月2日正式入驻天猫开设官方旗舰店，成为首家登上主流电商平台的大模型厂商，在线销售GLM Coding Plan订阅套餐（个人版Lite月付118元/Pro月付538元/Max月付1078元），算力Token正式进入电商零售渠道，消费者可像充话费一样按周期订阅",
+        "event_time": "2026-09-02 17:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大模型Token进入电商零售渠道是全新的变现基础设施变化。一人公司可以：1)在淘宝/拼多多开设AI Token代售店或代充服务；2)围绕Coding Plan套餐做开发者服务（帮企业选档、代开通、配置优化）；3)结合天猫渠道做AI编程培训+套餐捆绑销售。这是AI产品ToC分销的标志性事件。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://tech.ifeng.com/c/8w6xYlwOvkZ",
+      "https://m.sohu.com/a/1071048785_121046892/",
+      "http://www.cnstock.com/commonDetail/784699"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "谷歌9月2日正式发布Gemini 3.8 Flash及Gemini 3.8 Flash Cyber双模型，比此前预告的9月4日提前两天上线，API定价$0.7/百万Token输入/$3.75/百万Token输出，DeepSWE编码测试得分73.7%；Flash Cyber是专为网络安全防御设计的变体，具备Agent工作流安全审计能力，已通过Gemini API开放",
+        "event_time": "2026-09-02 23:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Gemini 3.8 Flash的低价高性能为一人公司降低AI服务成本提供新选择；Flash Cyber变体开辟AI安全审计新赛道——一人公司可以基于此API构建自动化代码安全审计服务、Agent行为合规检测工具，按次/按月收费。六周内第三个Flash版本也意味着开发者可以快速跟进最新能力做增值服务。",
+    "source_type": "official",
+    "support_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+      "https://tech.ifeng.com/c/8w6be4RKBqo",
+      "https://deepmind.google/models/model-cards/gemini-3-8-flash/?ref=upstract.com"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Meta 9月2日正式发布Muse Spark 1.3模型，DeepSWE编码得分75.4%超越Gemini 3.8 Flash和Claude Fable 5.1，1M上下文窗口，支持文本/图像/PDF输入；最大商业创新是推出'Contributor'定价方案：用户允许Meta使用其数据训练，Token价格直降20倍（降至$0.05/百万Token），不开源但API已上架Vercel等平台",
+        "event_time": "2026-09-02 23:30",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Meta的'数据换折扣'定价模式是AI行业全新商业模式创新。一人公司可以利用Contributor定价以极低成本（$0.05/百万Token）构建数据密集型的AI服务（如批量文档处理、内容生成），成本仅为常规价格的1/20。这创造了'帮客户选择最优模型定价方案'的咨询服务机会，也意味着内容生成类服务成本进一步大幅下降。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://www.unite.ai/meta-launches-muse-spark-1-3-citing-gains-in-coding-and-agentic-tasks/",
+      "https://vercel.com/changelog/muse-spark-1-3-now-available-on-ai-gateway",
+      "https://aireleasetracker.com/model/meta/muse-spark-1.3"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "Perplexity AI联合创始人兼CTO Denis Yarats 9月3日宣布开源Lily轻量级本地推理引擎，专为Apple Silicon打造并针对Qwen3.6-35B-A3B（MoE架构）深度优化，支持Perplexity Computer的混合计算（Hybrid Compute）功能——任务可在云端前沿模型与本地模型之间无缝切换",
+        "event_time": "2026-09-03 08:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Lily开源让Mac用户零成本跑起35B参数级MoE模型，为一人公司开辟了'本地AI服务'新可能：1)为注重隐私的客户（律所、医疗机构、金融机构）部署本地AI处理敏感文档；2)结合Perplexity混合计算架构，搭建'云端大模型做复杂任务+本地模型做简单任务'的自动切换服务，帮客户省钱；3)基于Apple Silicon本地推理做离线AI工具包售卖。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://m.weibo.cn/detail/5338982126982287",
+      "https://applemagazine.com/perplexity-hybrid-compute-mac/"
+    ]
+  }
+]

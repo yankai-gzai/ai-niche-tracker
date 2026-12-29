@@ -1,0 +1,31 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-10",
+  "event_count": 4,
+  "key_events": [
+    "Manus母公司蝴蝶效应完成超5亿美元（约33.5亿元）融资：博裕投资、IDG资本领投，腾讯、红杉中国、真格基金加持，国内AI Agent原生公司最大单笔融资，目标估值约40亿美元",
+    "TypeSafe AI融资约8.7亿美元、估值75亿美元：a16z领投，20人团队的非文本决策模型Jev单次调用0.114秒、0.000081美元，自称三分之一财富500强在用、已盈利，LangChain用作Agent评估器",
+    "4人团队用Claude Opus 5.5+Rust开发ArtCraft开源7款Adobe替代品（对标Photoshop/Premiere/Illustrator等），MIT/Apache-2.0，登上GitHub热榜，Alpha阶段",
+    "95后解散4人团队单干做AI作文批改：注册用户2万、付费率13-14%，月入近5万元，主打K12语文/英语老师刚需"
+  ],
+  "sources": [
+    "https://36kr.com/p/4017148924350598",
+    "http://news.qq.com/rain/a/20261008A09BO400",
+    "https://cj.sina.com.cn/articles/view/1887344341/707e96d502001we5u",
+    "https://runtimewire.com/article/typesafe-jev-reported-870m-financing",
+    "https://superintelligencenews.com/ai-fields/large-language-models/non-text-ai-jev-raises-870m/",
+    "https://cloud.tencent.com/developer/article/2756623",
+    "https://github.com/storytold/artcraft",
+    "https://36kr.com/p/4018489962565769",
+    "https://developer.aliyun.com/article/1768450",
+    "https://cloud.tencent.com/developer/article/2756430"
+  ],
+  "next_watch": [
+    "Manus独立后技能/开发者市场是否对第三方分成",
+    "Jev类决策模型国内对标及基于其API的垂直封装接单服务",
+    "ArtCraft成熟度进展及开源周边教程增值机会",
+    "AI作文批改向其他K12刚需场景复制情况",
+    "GPT-6 Intelligent UI垂直小工具起量案例",
+    "GEO/AI搜索优化真实付费客户与报价"
+  ]
+}

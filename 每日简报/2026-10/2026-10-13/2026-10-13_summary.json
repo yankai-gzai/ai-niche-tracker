@@ -1,0 +1,29 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-10-13",
+  "event_count": 6,
+  "key_events": [
+    "情感博主曲曲大女人AI对话App美人支招上线6个多月iOS下载约21万、七麦估算收入约362万元，私域导流+分销变现",
+    "前Kimi AI搜索技术负责人曾歆勋AI婚恋App良配上线两个月注册3.5万、付费率近9%、1000元以上会员贡献75%营收、2000元会员三年未领证全额退款",
+    "中国青年报整版报道AI轻创业：陈永仁闲鱼卖3000多条AI视频（品牌片200-300元/秒）、彬彬LoRA代训单日最高1000元；AI短剧企业2.43万家、闲鱼轻创业者超150万、AI服务订单半年增157%、AI编程/漫剧订单增约17/14倍",
+    "新西兰Harkness AI毕业两年bootstrapped每月盈利：50多家付费客户、FY27前5个月六位数纽币收入、月收入较年初增超4倍，固定价帮中小企业接入Xero/Shopify并培训员工（FDE样板）",
+    "Perplexity CEO Sourcery访谈披露一人公司客户年付Perplexity Computer超100万美元、靠自动化newsletter年入约300万美元",
+    "36氪失败复盘：程序员300多天做AI信息图工具InfographsAI投入2万美元、0用户0收入，教训是闭门造新品类未验证需求"
+  ],
+  "sources": [
+    "https://36kr.com/p/4022493934604166",
+    "https://www.sina.cn/news/detail/5353244370143493.html",
+    "http://news.cyol.com/gb/news/articles/2026-10/13/content_qbj0Q6CZbg.html",
+    "http://m.chinanews.com/wap/detail/chs/zw/10712358.shtml",
+    "https://ecommercenews.co.nz/story/harkness-ai-tops-50-clients-as-revenue-surges-in-nz",
+    "https://www.sourcery.vc/p/breaking-aravind-srinivas-perplexity",
+    "https://www.36kr.com/p/3351170233133696"
+  ],
+  "next_watch": [
+    "垂直IP+AI陪伴App的合规风险（情感/婚恋）与更多小团队复制案例及付费率",
+    "闲鱼高增速服务LoRA代训、AI编程建站的报价、交付流程与获客方式",
+    "FDE式固定价AI落地服务在国内中小企业的客单价、交付周期和复购数据",
+    "AI代运营（newsletter/公众号/私域内容）单人公司模式的国内对应案例",
+    "Step 5在10月15日开源后的实测、部署成本与垂直封装机会"
+  ]
+}

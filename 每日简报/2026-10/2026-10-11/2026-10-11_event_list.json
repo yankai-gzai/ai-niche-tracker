@@ -1,0 +1,47 @@
+[
+  {
+    "events": [
+      {
+        "event": "AI猫狗主演的短剧/短视频批量起号并跑出真实商单：小红书博主@川岛小猪靠AI猫猫跳舞视频单条笔记报价4500元、已接肯德基/海底捞/全家等8笔商单，头部账号@LT小狗日记凭《比熊殿下她权倾天下》等宠物宫斗剧涨粉，海外Batyshtr二十条AI猫咪视频一个月涨粉77万、播放破亿",
+        "event_time": "2026-10-09 18:48",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "AI宠物短剧是一人可做、零拍摄成本、有明确商单和流量分成变现路径的新内容赛道，且有具体报价和涨粉数据支撑；用户对AI内容账号变现高度关注，符合小众但不冷门、小团队可落地的筛选标准，与历史已覆盖的妙脆角猫热梗IP不是同一事实",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/4018431072833664",
+      "https://m.thepaper.cn/newsDetail_forward_34219013",
+      "https://finance.sina.com.cn/roll/2026-10-08/doc-iniupafi3788309.shtml"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "GEO（生成式引擎优化）平台ReSO AI登陆ProductHunt并以约316票、22条评论拿下当日第一：产品定位为负责品牌有机搜索增长的AI智能员工，帮品牌监测自己在ChatGPT等AI回答中的可见性、找出推荐缺口并自动采取行动争取被AI推荐",
+        "event_time": "2026-10-10 15:01",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "ProductHunt日榜第一的AI新品首发，对应AI搜索取代传统搜索后品牌GEO优化这一新兴付费需求，一人公司可做代理代运营或基于其思路做垂直行业GEO服务，符合新工具发布与变现机会方向；与历史覆盖的Limelit/Lettertrace等监测工具是不同产品和新事实",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.producthunt.com/p/reso",
+      "https://hunted.space/dashboard/reso"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "青岛本地一人公司（OPC）真实落袋案例被集中披露：高一军创办元渔智能做水产养殖数字化产品、在小棚虾养殖场景验证后每月稳定订阅收入近8000元；合智盒子提供软件和AI智能体服务、上半年营收150万元",
+        "event_time": "2026-10-09 20:04",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "有具体营收数字的AI创业真实案例，证明垂直行业（水产养殖）AI订阅小产品和AI智能体外包两条路径一人公司即可跑通，符合用户对真实案例和数据支撑的偏好，与此前披露的云服务卖铲人、柏林防滑袜等案例是不同主体、不同事实",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://news.qingdaonews.com/wap/2026-10/09/content_23760511.htm"
+    ]
+  }
+]

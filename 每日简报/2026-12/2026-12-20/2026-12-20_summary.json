@@ -1,0 +1,30 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-12-20",
+  "event_count": 6,
+  "key_events": [
+    "12月20日报道：23岁祁梓洋把模具厂订单到CNC编程四步集成到一套系统，耗时从至少5小时降到不超过3分钟，一人统筹60多个项目，新事业部4个月新增营业额460万元；德国AI生活平台月入2000到3000欧元为当事人自述。",
+    "12月20日报道：雄安荀硕洋给制鞋厂做AI供货单核对，十几分钟出结果；社区工位年租金5000元、6个月免费算力，项目毛利率70%但5个月只落地3单。",
+    "12月18日至20日武汉数命SPU全球AI大赛：赛题全部来自本地企业真实订单，108名选手16小时交付，赛后3个月市场验证期可谈签约。",
+    "12月19日浦东发布AIGC视听内容接单广场，整合张江科学城2.4万家企业宣传片、产品推广、文旅出海需求；基地已入驻18家企业，计划3年培育1000家AIGC领域OPC。12月20日新华网披露山东OPC措施要求开放应用场景清单、鼓励对接政企订单。",
+    "12月19日支付宝在魔搭上线 /alipay-subscription AI订阅付费组件，支持按次数、按时长计价并以MCP/ADK接入百宝箱、百炼；支付宝AI付官网同时列出Machine Pay、Skill Pay、Agent Pay三种收费方式。",
+    "截至12月20日，cuedesign自述上线16天收款900美元以上，但TrustMRR支付数据为月经常性收入29美元、活跃订阅1个；GitHub同类审美技能 Leonxlnx/taste-skill 以MIT许可免费开放，一周新增2537星。"
+  ],
+  "sources": [
+    "https://finance.sina.cn/2026-12-20/detail-inkeufmt8255157.d.html",
+    "https://news.qq.com/rain/a/20261220A07CZC00",
+    "https://www.stdaily.com/web/gdxw/2026-12/20/content_633223.html",
+    "https://www.sd.news.cn/20261220/2ceb5f52aefe46ad86463c03fc349c5d/c.html",
+    "https://www.modelscope.cn/mcp/servers/Alipay/alipay-subscription",
+    "https://aipay.alipay.com/community?chinfo=oschina",
+    "https://trustmrr.com/startup/cuedesign",
+    "https://github.com/Leonxlnx/taste-skill",
+    "https://meetnewai.com/github-ai"
+  ],
+  "next_watch": [
+    "武汉大赛赛后3个月验证期（约2027年3月）有多少选手真和出题企业签约（判断条件：主办方公示或企业采购记录）。",
+    "浦东接单广场已入驻的18家企业，非大促期每月拿到多少订单（判断条件：基地披露或企业公开流水）。",
+    "支付宝 /alipay-subscription 在12月底前是否增加第三种计价方式，以及接入商户数（判断条件：魔搭组件页与支付宝公告更新）。",
+    "cuedesign 下个月月经常性收入能否从29美元回到三位数（判断条件：TrustMRR下次同步）。"
+  ]
+}

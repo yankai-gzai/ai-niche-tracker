@@ -1,0 +1,29 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-24",
+  "event_count": 6,
+  "key_events": [
+    "Manus ARR从2025年12月约1亿美元升至2026年6月底4-5亿美元，日收入从30万美元涨到近150万美元，不到一年翻4-5倍",
+    "Micro1从年入700万美元AI招聘公司转型AI训练数据，收入run rate超5亿美元，完成超1亿美元融资、估值40亿美元，xAI两名联创参投",
+    "汇智智能发布国内首个FDE直连平台Hellome，周级交付，FDE方案可封装技能包上架复用赚长尾收益",
+    "叁仟科技60秒克隆AI数字人、成本降90%，服务超1000家商家覆盖30余县域，家纺客户月GMV破1000万，正融3000万元天使轮",
+    "外贸AI工具贸海鲸上线，覆盖找客户/写开发信/验买家，40余家稳定付费用户，寻求天使轮",
+    "独立开发者ParakeetAI实时AI通话助手无融资两年做到月收入超100万美元、150万用户，靠短视频自然流量"
+  ],
+  "sources": [
+    "https://36kr.com/p/3995933413003140",
+    "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/",
+    "https://news.qq.com/rain/a/20260923A0AHUI00",
+    "https://36kr.com/p/3995707364692097",
+    "https://36kr.com/p/3993937392024582",
+    "https://36kr.com/p/3988780887571205",
+    "https://www.indiehackers.com/post/tech/from-weekend-project-to-1m-mrr-in-two-years-YRaa1QlGTjaqh0XgzWkc"
+  ],
+  "next_watch": [
+    "Hellome首批FDE接单数据与技能包实际分成比例",
+    "叁仟科技天使轮落地情况及县域本地代理体系",
+    "贸海鲸付费用户增长与续费情况",
+    "Manus后续客单价、毛利结构等财务细节披露",
+    "Micro1之后AI训练数据小供应商是否出现跟随者"
+  ]
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "events": [
+      {
+        "event": "判断型模型Jev 9月21日结束内测向所有人开放，官方免费送1.2亿token，并被质疑是否只是分类器；当天slop-grader、Milliseconds.ai、Jevtown等一批基于Jev生态的工具集中上线Product Hunt，Jev官方产品页以近400票登上Product Hunt日榜前列",
+        "event_time": "2026-09-21 18:00",
+        "relevance_level": "强相关"
+      },
+      {
+        "event": "全天候科技用190次财报任务实测Jev：单任务便宜到惊人但也能连错10次，验证判断能力正被拆成可单独售卖的零件",
+        "event_time": "2026-09-21 20:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Jev正式开放意味着此前内测的判断型能力变成人人可调用的基础设施，免费token+生态工具集中爆发是小团队做垂直应用层（规则审核/文本质检/财报判断）的明确时间窗口，严格符合AI新工具发布带来的变现机会",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.producthunt.com/products/jev-2"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "小米9月22日凌晨正式发布并开源MiMo-V2.6系列，含Pro和Flash两个原生全模态模型，Pro在AA综合智能指数拿到46分，沿用V2.5定价，同等智能水平下价格仅为海外模型1/20至1/60，刷新国产模型性价比纪录",
+        "event_time": "2026-09-22 01:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "大厂开源旗舰级全模态模型且价格打到海外1/20，是小团队用国产底座搭建多模态产品、做API转售/封装套壳的新机会窗口，符合AI开放平台/开源项目带来新机会方向",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://tech.ifeng.com/c/8wcMkoqYmJc"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "AI Agent运行时安全平台Arcjet 9月22日登陆Product Hunt并以336票位列日榜第3：可在Agent动作发生前实时检测提示注入、授权工具调用、脱敏敏感数据并拦截机器人滥用，定位嵌入AI代码里的运行时安全模块",
+        "event_time": "2026-09-22 08:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "Agent大规模干活后提示注入和越权操作成为真实痛点，运行时安全是刚冒头的细分赛道，国内同类方案空白，小团队可做国产Agent的安全中间件和合规审计服务，有明确付费方",
+    "source_type": "official",
+    "support_urls": [
+      "https://www.producthunt.com/products/arcjet"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "36氪9月21日整理RSI（递归式自我改进）赛道头部观点：创业者机会不在和大厂拼通用智能而在通用智力之外的专业知识，数据和环境是当下一门好生意，为模型厂提供垂域数据、训练环境和验证测评成为被点名的创业方向",
+        "event_time": "2026-09-21 23:42",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "给一人公司指出了不用烧钱训模型、靠卖垂域数据和测评环境服务模型厂的具体赛道，属于AI新玩法/新变现模式且有头部机构观点背书，符合用户找小团队可落地方向的核心诉求",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://36kr.com/p/3993088800848645"
+    ]
+  }
+]

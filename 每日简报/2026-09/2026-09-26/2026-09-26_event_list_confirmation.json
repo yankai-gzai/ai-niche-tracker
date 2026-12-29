@@ -1,0 +1,12 @@
+{
+  "confirmed": true,
+  "reason": "近48小时内符合'小众但不冷门、一人团队可落地、有明确变现路径'三重标准的新事实只有2组；其余候选（ChatGPT Pro Max 500美元套餐、Muse零日漏洞、Creao/WorkMagic融资、Qwen-Image-2.1）分别属于大厂定价新闻、安全事件、纯融资消息或超出48小时窗口的旧事件，硬凑会降低交付质量。用户偏好本身就是每天2-3个，2个高质量赛道符合要求。",
+  "search_summary": [
+    "中文AI新工具/变现/小众赛道方向多关键词检索（含9月25、26时间过滤）",
+    "Product Hunt 9月25日上榜产品完整榜单（Floot MCP/NOAN/Hookest/jev-seo等）",
+    "GitHub Trending AI agent方向（The Agency、google/ax、cc-switch等）",
+    "量子位/aibase/36氪近两日新品与创业营收报道",
+    "indie hacker MRR小团队独立开发者最新进展",
+    "对Gemini 3.8 TTS、Qwen-Image-2.1、Pocket FM三个候选做了二次溯源核实"
+  ]
+}

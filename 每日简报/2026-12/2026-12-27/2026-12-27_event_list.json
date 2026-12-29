@@ -1,0 +1,93 @@
+[
+  {
+    "events": [
+      {
+        "event": "2026年12月27日央视新闻客户端报道广州互联网法院近期发布的一起涉AI生成内容网络侵权责任纠纷案（判决已生效）：曹某运营财经类微信公众号，2025年8月将一份1700字、无法核实来源的文档输入生成式AI，指令扩写不少于1万字，AI经7次深度思考、联网搜索67个来源后产出约1.5万字文章《某集团公司某高管的3.2亿犯罪细节曝光》；曹某未核验、未标AI生成合成内容，反而标注「原创」直接发布，截至下架累计阅读量超1.1万次、转发量超1000次。法院援引《人工智能生成合成内容标识办法》第十条第一款，认定其未尽标识与主动声明义务、对素材输入到发布的全流程负有审核义务，一审判令公开赔礼道歉并赔偿经济损失1万元（原告原诉请50万元）。",
+        "event_time": "2026-12-27 00:00",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "生效判决把「AI扩写也要主动标识并逐条核验」落到了具体赔偿数字，财经/企业公众号与代运营团队有清晰的合规检查付费需求，一人可交付发稿前核验清单。",
+    "source_type": "media",
+    "support_urls": [
+      "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=779515208636558562&channelId=1215"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "2026年12月26日增肌AI饮食追踪应用 BULKR 首次在 TrustMRR 挂牌出售，要价34,900美元。TrustMRR 经 RevenueCat API 核验（12月26日快照）：MRR 1,550美元、472个活跃订阅、近30天收入1,090美元、累计16,754美元；应用2026年5月上线 iOS 与 Android，免费档加 Pro 6.99欧元/月或39.99欧元/年（含14天试用），31,900次安装、App Store 4.7分（233个评分）、Google Play 4.6分，试用转付费38%，每周约5小时维护，用户主要在德国、奥地利、瑞士。创始人 Malte 自述18岁、零广告投放、靠约560万次自然短视频播放增长，并称「以目前规模养不活一个全职创始人」，净利未独立核验；TrustMRR 页面12月27日06:54更新为MRR 1,544美元、471订阅、累计16,766美元。",
+        "event_time": "2026-12-26 18:54",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "作为反对信号：38%试用转付费、472个订阅仍只对应1,550美元MRR，且创始人自述养不活全职，说明消费级低价订阅要先算够多少付费用户才能覆盖个人成本。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://trustmrr.com/startup/bulkr",
+      "https://startupa.ge/opportunities/bulkr-startup-for-sale-34f74a5d"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "2026年12月26日北京时间晚，集换式卡牌AI评级与估值工具 figoca 首次在 TrustMRR 挂牌出售，要价35,000美元。TrustMRR 经 Stripe API 核验（12月27日09:26更新）：MRR 616美元、47个活跃订阅、累计7,880美元；页面另列7,600注册用户、68,000次AI评级、1,300万条归档成交价、近30天28,959访客。产品拍照估计PSA式等级、对照eBay各等级裸卡与评级卡真实成交价，给出「值不值得送评」的判定；免费档每月2次AI评级，Pro 19美元/月含200次，另售4.99美元起评级包；单人自2024年9月运营，获客靠SEO与博客。MakerGain 12月26日18:51记录为近30天606美元、累计7,861美元，与TrustMRR更新存在时间差。",
+        "event_time": "2026-12-26 18:51",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "「送评前算回本」的定价与支付核验数据齐备，球星卡与宝可梦卡收藏者、倒卖者付款方清楚，一人可用公开成交数据加现成视觉API交付。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://trustmrr.com/startup/figoca",
+      "https://makergain.com/zh"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "2026年12月26日 MakerGain 更新法国门店背景音乐工具 PlaySafe（运营方 SOUNDIA SAS）的 Stripe 核验账本：累计收款44,672美元、当前MRR 756美元、67个活跃订阅；早期以一次性约450欧元买断起步，后转为按门店地址订阅，Essentiel 10.90欧元/月、Premium 19.90欧元/月（不含税，年付省20%），Signature档79欧元/月见定价页但条款未列。获客动作是拍下旧合同、收约15欧元代寄带回执的 SACEM 挂号解约信，并在旧约到期前免费提供音乐；按官网示例，一家50座咖啡餐厅2026年单SACEM一项约829欧元。条款明确不担保免除SPRE邻接权，硬件合作方Tshoko提醒店主索要书面担保，合同排除律师费与败诉赔付；买断与订阅的累计收入拆分未披露。",
+        "event_time": "2026-12-26 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "旧版权账单金额与「退约代办+替换曲库」的收费方式都有核验数字，法国餐厅、沙龙与零售店主是明确付款方，一人可先从合同核对与代办回执切入。",
+    "source_type": "media",
+    "support_urls": [
+      "https://makergain.com/en/reports/playsafe-analysis",
+      "https://makergain.com/en/cases/playsafe"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "2026年12月26日 Google Antigravity 负责人 Varun Mohan 发文称，所有 Antigravity 用户现可从 Google Cloud 远程代理直接部署应用。Google 官方文档写明 Antigravity Apps 在聊天中自动配置 Cloud Run 托管、.cloud.run HTTPS 地址、Cloud Firestore 数据库（默认按登录用户隔离访问）与 Firebase Authentication Google 登录，符合条件的个人 Google AI Pro 或 Ultra 账号每个 Starter Tier 项目最多10个免费线上应用、无需信用卡，配额与 Google AI Studio 等工具共享；免费档、Google AI Plus 及工作/学校账号不在范围内，仅支持 Remote Agents（App 切到 Remote 或 CLI 运行 agy --remote-agent），不支持本地会话。发布帖「所有用户」与文档资格口径存在分歧，文档未标注发布日期。",
+        "event_time": "2026-12-26 00:00",
+        "relevance_level": "强相关"
+      }
+    ],
+    "relevance_with_topic": "平台把托管、数据库与登录收进一个开关，一人公司可面向小店与培训师提供「表单设计+权限配置+导出与维护」的搭建服务，付款方为具体门店经营者。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://antigravity.google/docs/apps",
+      "https://news.qq.com/rain/a/20261227A08BNQ00",
+      "https://supercrzy.com/news/ten-live-apps-no-card-one-catch"
+    ]
+  },
+  {
+    "events": [
+      {
+        "event": "2026年12月26日 OpenRouter 公开模型表出现一组价格变动：DeepSeek V4.1 Flash 无日期版输入 $0.13→$0.05、输出 $0.59→$0.24、缓存输入 $0.002→$0.018（每百万 tokens）；1214 版同日输入 $0.013→$0.02、输出 $0.21→$0.10、缓存输入 $0.006→$0.018；1017 版输入 $0.098→$0.045、输出 $0.294→$0.25。12月27日复核显示，OpenRouter 无日期版的 $0.05/$0.24 与 $0.018 缓存为托管方 Wafer 的挂牌价，CoreWeave 等仍挂旧价；DeepSeek 官方直连页谷时为 $0.15/$0.60、缓存 $0.003，峰时翻倍。",
+        "event_time": "2026-12-26 00:00",
+        "relevance_level": "相关"
+      }
+    ],
+    "relevance_with_topic": "作为反对信号：输入单价降约62%的同时缓存输入涨约9倍，且渠道挂牌价与官方直连价差数倍，给Agent算成本不能只看单一降价数字。",
+    "source_type": "cross_valid",
+    "support_urls": [
+      "https://usagebox.com/tools/ai-price-tracker",
+      "https://newruntime.com/tools/openrouter",
+      "https://aiagentswatch.com/posts/deepseek-v4-1-flash-pricing"
+    ]
+  }
+]

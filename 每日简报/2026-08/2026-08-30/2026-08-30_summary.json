@@ -1,0 +1,23 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-08-30",
+  "event_count": 3,
+  "key_events": [
+    "开源AI视频制作系统OpenMontage登顶GitHub Trending(32k星/本周+10k)，12条制片管线+100+工具，100%本地免费运行，将AI编程助手转变为完整视频制作工作室",
+    "AI短剧市场饱和信号集中爆发：Q1上线12.8万部(95%为AI内容)，90%公司亏损，破亿率不足0.1%，内容生产层已彻底饱和",
+    "智谱正式开放GLM-5.3完整版(744B/40B MoE)模型权重，许可证从MIT改为分层模式(年营收超10亿需审核)，主打Agent编程与网络安全"
+  ],
+  "sources": [
+    "github.com",
+    "m.weibo.cn",
+    "36kr.com",
+    "huanqiu.com",
+    "finance.sina.com.cn"
+  ],
+  "next_watch": [
+    "OpenMontage国内社区跟进度(扣子生态是否出类似工具)",
+    "9月TikTok/红果AI短剧分账数据是否出现下滑(验证饱和趋势)",
+    "GLM-5.3量化版在消费级GPU上实际表现(决定本地部署服务可行性)",
+    "Anthropic MHS(机器人版MCP)后续开源计划及硬件集成生态发展"
+  ]
+}

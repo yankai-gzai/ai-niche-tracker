@@ -1,0 +1,31 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-09-17",
+  "event_count": 6,
+  "key_events": [
+    "OpenAI 9月16日推出首个付费广告形态Sponsored Agents：用户可在ChatGPT内与品牌赞助AI代理对话，HubSpot首家CRM合作、Shopify首家电商合作（商家App 9月23日起国际推广），Best Buy等测试；同日GEO公司Profound宣布完成1.8亿美元D轮、估值18亿美元（红杉/Kleiner Perkins领投，距C轮仅7个月），日本QueryLift获1亿日元种子轮、geoSurge获Pre-Seed轮，AI搜索可见性优化赛道资本密集押注",
+    "生数科技9月16日发布并全量开放Vidu S2双模型：S2-Avatar实时交互数字人720P/25-42FPS支持大幅动作和随时加入参考图，S2-Editing支持视频流实时换风格/穿搭/主体/背景，探索VR实时空间视频，发布当天网页端可体验",
+    "vivo 9月16日开发者大会宣布应用商店开放个人开发者通道：仅需个人实名认证、无需企业资质，有序开放AI应用/蓝河应用/IoT应用上架，蓝心开放平台支持Agent/Skill/MCP接入并开放端侧推理训练引擎",
+    "36氪9月16日报道AI韩剧跑通私域付费闭环：《漂亮的恶意》两集播放超8000万、点赞550万、账号涨粉107万（OST传媒、单集成本约4000元）；《错位人生》16集3220万播放已开启粉丝群超前点映付费，AI短剧首次验证平台分账之外的直接付费模式",
+    "腾讯云在官方GitHub开源MIT协议自托管AI助手Octop：多用户多Agent并行、独立工作区/模型/角色、私有知识库、多平台IM接入、ACP协议对接CLI Agent、数据全本地，提供Windows安装包，定位团队/家庭私有化AI中枢，与SaaS版WorkBuddy双线"
+  ],
+  "sources": [
+    "https://www.aichatdaily.com/ai-business/openai-unveils-sponsored-agents-first-paid-advertising-format",
+    "https://netguide.io/news/en/2026/09/16/openai-tests-sponsored-ai-agents-in-chatgpt-with-best-buy-and-shopify/",
+    "https://36kr.com/newsflashes/3986736353819396",
+    "https://tech.ifeng.com/c/8wSe0osjxtI",
+    "https://news.qq.com/rain/a/20260916A06AO400",
+    "https://www.ithome.com/1/003/146.htm",
+    "https://www.c114pro.com/terminalnews/195659.html",
+    "https://36kr.com/p/3985794347013766",
+    "https://m.36kr.com/p/3986712042322947",
+    "https://c.m.163.com/news/a/L6SA3LDK0556I5F3.html"
+  ],
+  "next_watch": [
+    "Sponsored Agents 9月23日国际推广后的商家门槛、CPM价格与转化数据，国内大模型广告入口是否跟进；GEO代运营国内定价与交付效果案例",
+    "Vidu S2商用授权/API计费细则及实时换装在电商直播的稳定性",
+    "vivo个人开发者通道首批AI应用审核尺度与流量扶持，个人AI小应用付费数据",
+    "《错位人生》超前点映付费人数/客单价数据，AI韩剧批量复制团队的入局密度",
+    "腾讯Octop GitHub星标与社区进展，是否出现基于Octop的私有化部署服务商"
+  ]
+}

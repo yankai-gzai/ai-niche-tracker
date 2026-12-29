@@ -1,0 +1,25 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-11-02",
+  "event_count": 4,
+  "key_events": [
+    "11月1日阿里云开发者社区披露OPC案例第51篇：19岁学生零代码靠AI当员工做AI剪片App（自动找高光/切段/烧字幕/爆款评分/一键分发），5个月做到近4周MRR 1.12万美元（约8万元/月）、约400付费用户、数万注册，订阅9/39/99美元三档，获客仅每天45分钟+约15美元/月（复制已验证爆款格式），0团队0融资对标单轮融资3.6亿元的头部剪片公司",
+    "11月1日阿里云开发者社区拆解海外一人公司TrustMRR：用Stripe/LemonSqueezy/Paddle只读API核验收入后公开展示真实MRR，把「验证收入」做成产品（可核验收入数据库+项目并购交易市场），1人0融资、20万月访问、近30天约4万美元、过去365天促成148笔收购；收费为成交抽成4%-6%+29美元起上架费+19/79/399美元曝光加购+199美元/年数据库订阅，上线5天1.838万美元MRR、平均23天成交一笔",
+    "11月1日GitHub日榜（近24小时Star增量）新上：pingdotgg/t3code统一控制本机多个AI编程智能体跨端面板（3.54万星、单日+2685）；heydamir/unslop自动检测修掉AI生成界面「AI味」（+2272）；vercel-labs/agent-desktop用系统无障碍树让Agent可靠读写桌面应用（+1807）；thedotmack/claude-mem会话记忆压缩自动注入（10.78万星、+1662）；wangzan101/Mika安卓本地口令操作App的AI助手（+1373）",
+    "11月1日36氪报道OpenAI帮助中心明确12月起Plus/Pro/Business三档额度在ChatGPT与Codex间共享（10月30日起Pro 200在Work/Codex额度已从Plus的20倍降至10倍）；同期Anthropic于10月31日将Max 5x/Max 20x更名为Max（100美元）与Ultra（200美元）、对已认证Ultra取消5小时限额、并下架原定Pro 200降额计划——两家头部订阅从按消息条数转向按token计价的预付额度包"
+  ],
+  "sources": [
+    "https://developer.aliyun.com/article/1777639",
+    "https://cloud.tencent.com.cn/developer/article/2773404",
+    "https://developer.aliyun.com/article/1777577",
+    "https://cloud.tencent.com/developer/article/2773348",
+    "https://36kr.com/p/4050682558714755",
+    "https://36kr.com/p/4049021975886084"
+  ],
+  "next_watch": [
+    "OpenAI额度合并与Anthropic套餐改名后，哪些档位实际变贵、哪些变便宜，套壳与Agent服务的毛利怎么重算",
+    "19岁AI剪片案例的订阅流失率能否撑住「2-3倍增长空间」的判断，以及平台分发规则变化对这类工具的影响",
+    "agent-desktop无障碍树方案在真实企业流程中的稳定性，是否出现第三方把「桌面/手机Agent落地」做成标准化交付包",
+    "国内「收入核验+小产品撮合」到底有没有真实需求，还是只能做成小圈子熟人服务"
+  ]
+}

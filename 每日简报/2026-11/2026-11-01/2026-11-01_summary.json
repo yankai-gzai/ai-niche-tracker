@@ -1,0 +1,26 @@
+{
+  "topic": "AI小众赛道",
+  "run_label": "2026-11-01",
+  "event_count": 5,
+  "key_events": [
+    "10月30日Xmax AI发布实时视频模型X2.1：30FPS、1080p、200ms延迟，直播流中实时换角色/换服装/换环境，官方口径1080p调用成本0.0056元/秒、约为海外竞品Decart的1/20，一小时实时交互成本约20元；官方同步给出三条变现路径——电商虚拟试穿WearNow、互动直播XLive Studio、视频通话换脸FaceNow",
+    "10月30日钛媒体、新浪财经披露Anthropic今年7月收购的Mithril Medicine：全公司仅创始人Cody Tranbarger一名全职员工，靠Claude协调11家外部实验室，不到18个月推进两种罕见遗传病药物研发、一项已在小鼠实验取得初步成果，被命名为「一人管线」Pipeline-in-a-Person，被收购后继续负责原有两条管线",
+    "10月30日晚商汤开源SenseNova Loop-9B-Preview：Looped Transformer架构，32层中24层连续跑两遍形成56次层计算，9B参数媲美27B，Apache 2.0许可，权重放Hugging Face、代码放GitHub，面向长文档理解、编程与外部工具交互",
+    "10月31日晚DeepSeek公开Super-agent架构探索并开源原型dsh-superagent：Router与Worker双层架构，面向单个GitHub仓库，可监听GitHub与飞书消息、建工作项、用独立会话和目录执行、回原对话反馈结果，带人工处理节点面板；内部已有实例持续跑问题复现与代码审查，该原型仅验证技术路线非正式产品",
+    "10月31日每日经济新闻/长江云报道武汉光谷传神语联用自研TaiHow Video做短剧出海译制：已译制超2万部短剧输往北美、东南亚、中东，六环节链路+一键自动化，1小时出多语言版本，测试版1-2天、精品3-5天（传统纯人工至少两周）；海外单部剧付费几美元到二三十美元，部分爆款北美播放上亿，北美偏言情奇幻、东南亚偏家庭剧、中东偏爱情与遗产继承"
+  ],
+  "sources": [
+    "https://36kr.com/p/4048091562703361",
+    "https://www.tmtpost.com/8186498.html",
+    "https://finance.sina.com.cn/roll/2026-10-30/doc-iniwysmz4690828.shtml",
+    "http://finance.sina.cn/2026-10-30/detail-iniwziir8135422.d.html",
+    "http://news.qq.com/rain/a/20261031A0D9IB00",
+    "https://cj.sina.com.cn/articles/view/5953190046/v162d6789e06703vytc"
+  ],
+  "next_watch": [
+    "X2.1 规模化并发下的画质稳定性，以及虚拟试穿能否真实降低服饰电商退货率",
+    "传神语联类译制服务的定价是否被纯机翻团队压低，人工审校+文化合规溢价能否守住",
+    "商汤9B循环架构与DeepSeek Super-agent原型是否出现第三方封装服务（本地部署、多Agent编排标准化）",
+    "一人管线模式是否从生物医药外溢到其他知识密集+可外包的重行业"
+  ]
+}
